@@ -1,0 +1,105 @@
+{
+  "n_traces": 20,
+  "n_positions": 28518,
+  "n_top1_positions": 26149,
+  "inst_global_scale": 0.48905253410339355,
+  "jvp_vs_finite_diff": {
+    "min_cosine": 0.9967749714851379,
+    "max_rel_err": 0.28077933192253113
+  },
+  "H1_depth_vs_inst": {
+    "spearman": -0.008903001903105187,
+    "p": 0.1499712015969732,
+    "partial_spearman_ctrl_confidence": -0.007397412388370295,
+    "partial_p": 0.2316306050842766
+  },
+  "H1b_depth_vs_max_inst_among_candidates": {
+    "spearman": 0.04496540620073253,
+    "p": 3.476254995731501e-13
+  },
+  "H3_mid_disagree_vs_inst": {
+    "n_disagree": 24126,
+    "median_inst_disagree": -0.007918156622717533,
+    "median_inst_agree": -0.002334203540793717,
+    "mannwhitney_p_greater": 0.9997980322150583,
+    "partial_spearman_ctrl_confidence": -0.01054803356489224
+  },
+  "depth_bins": [
+    {
+      "bin": 0,
+      "n": 176,
+      "inst_mean": -0.3394520722891968,
+      "inst_se": 0.25716186128336105,
+      "final_prob_mean": 0.9511774933356274
+    },
+    {
+      "bin": 1,
+      "n": 504,
+      "inst_mean": 0.3051899301489335,
+      "inst_se": 0.29222908615354853,
+      "final_prob_mean": 0.9495157861944589
+    },
+    {
+      "bin": 2,
+      "n": 574,
+      "inst_mean": -0.289759019273245,
+      "inst_se": 0.3938351034079434,
+      "final_prob_mean": 0.9348781945982991
+    },
+    {
+      "bin": 3,
+      "n": 4352,
+      "inst_mean": -0.07727335111109596,
+      "inst_se": 0.222403119562373,
+      "final_prob_mean": 0.9140394665916389
+    },
+    {
+      "bin": 4,
+      "n": 20543,
+      "inst_mean": 3.331467293566556,
+      "inst_se": 0.6836366385174947,
+      "final_prob_mean": 0.8804063074748197
+    }
+  ],
+  "H2_removal": {
+    "overall_break_rate": 0.0,
+    "bins": [
+      {
+        "bin": 0,
+        "n": 10,
+        "break_rate": 0.0,
+        "control_rate": 0.0,
+        "excess": 0.0
+      },
+      {
+        "bin": 1,
+        "n": 10,
+        "break_rate": 0.0,
+        "control_rate": 0.0,
+        "excess": 0.0
+      },
+      {
+        "bin": 2,
+        "n": 10,
+        "break_rate": 0.0,
+        "control_rate": 0.0,
+        "excess": 0.0
+      },
+      {
+        "bin": 3,
+        "n": 10,
+        "break_rate": 0.0,
+        "control_rate": 0.0,
+        "excess": 0.0
+      },
+      {
+        "bin": 4,
+        "n": 10,
+        "break_rate": 0.0,
+        "control_rate": 0.0,
+        "excess": 0.0
+      }
+    ],
+    "control_break_rate": 0.0
+  }
+}

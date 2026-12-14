@@ -1,0 +1,19 @@
+% requires \usepackage{booktabs}
+\begin{tabular}{@{}lr@{}}
+\toprule
+Quantity & Estimate [95\% CI] \\
+\midrule
+H1: $\rho_s$(commit depth, instructiveness) & $-$0.009 [$-$0.024, 0.008] \\
+H1: same, partial on teacher confidence & $-$0.007 [$-$0.025, 0.011] \\
+$\rho_s$(commit depth, teacher log-prob) & $-$0.150 [$-$0.187, $-$0.114] \\
+H3: partial $\rho_s$(mid/final disagree, instructiveness) & $-$0.011 [$-$0.024, $-$0.000] \\
+H3: median instructiveness, disagree $-$ agree & $-$0.006 [$-$0.010, $-$0.001] \\
+H2: break rate, earliest $-$ latest depth bin & 0.000 [0.000, 0.000] \\
+H2: break rate $-$ control, all positions & 0.000 [0.000, 0.000] \\
+H2: break rate $-$ control, earliest bin & 0.000 [0.000, 0.000] \\
+H2: break rate $-$ control, latest bin & 0.000 [0.000, 0.000] \\
+\midrule
+Traces / tokens & 20 / 28,518 \\
+Removal tests & 50 \\
+\bottomrule
+\end{tabular}
