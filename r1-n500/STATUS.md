@@ -1,11 +1,11 @@
 # r1-n500
 
-Last update: 2026-12-14 13:20:09 UTC
+Last update: 2026-12-14 13:22:11 UTC
 
 | Stage | Progress |
 |---|---|
-| Prompts generated (step 1) | running |
-| Per-prompt reports (step 2) | 0 |
+| Prompts generated (step 1) | 500 |
+| Per-prompt reports (step 2) | 263 |
 | Instructiveness (step 3) | - |
 | Removal tests (step 4) | - |
 | Figures (step 6) | - |

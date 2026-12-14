@@ -1,6 +1,6 @@
 # test-2 — ❌ wrong (hit token limit)
 
-**Gold** `70000` · **Predicted** `8` · **Tokens** 2048 · **Layers** 28 · [token table](test-2.csv) · [all prompts](README.md)
+**Gold** `70000` · **Predicted** `70000` · **Tokens** 4096 · **Layers** 28 · [token table](test-2.csv) · [all prompts](README.md)
 
 **Question**
 
@@ -11,87 +11,183 @@
 | | |
 |---|---|
 | Middle layer | 14 of 28 |
-| Middle layer's top-1 = final top-1 | 8.3% of tokens |
+| Middle layer's top-1 = final top-1 | 8.2% of tokens |
 | Median commitment layer | 25.0 |
-| Tokens committing in the last 25% of layers | 86.5% |
-| Sampled tokens that were not the teacher's top-1 | 204 |
+| Tokens committing in the last 25% of layers | 87.6% |
+| Sampled tokens that were not the teacher's top-1 | 383 |
 
 ### Agreement with the final layer, by layer
 
 | Layer | L7 | L14 | L21 | L28 (final) |
 |---|---|---|---|---|
-| Top-1 = final top-1 | 4.8% | 8.3% | 18.5% | 100% |
+| Top-1 = final top-1 | 5.4% | 8.1% | 16.8% | 100% |
 
 ## What the model wrote (final layer)
 
 ```text
-Okay, so Josh is flipping a house, right? He buys it for $80,000 and spends another $50,000 on repairs. Then, the house's value goes up by 150%. I need to figure out how much profit he made. Hmm, let's break this down step by step.
+Okay, so Josh is trying to flip a house, right? He buys it for $80,000 and then spends another $50,000 on repairs. After that, the value of the house increases by 150%. I need to figure out how much profit he made. Hmm, let's break this down step by step.
 
-First, the initial cost. He buys the house for $80,000. Then, he adds $50,000 for repairs. So, the total amount he spent is $80,000 plus $50,000. Let me add those together: 80,000 + 50,000 is $130,000. So, Josh's total investment is $130,000.
+First, let's think about the initial cost. Josh buys the house for $80,000. Then he puts in $50,000 in repairs. So, the total amount he spent on the house is the purchase price plus the repair costs. Let me add those together.
 
-Now, the value of the house increased by 150%. I need to figure out what that means in dollar terms. Increasing by 150% means the value goes up by 150% of the original price, right? But wait, is it 150% of the original purchase price or after the repairs? Hmm, the problem says the value increased by 150%, so I think it's based on the original value before repairs. Let me check.
+$80,000 (purchase) + $50,000 (repairs) = $130,000.
 
-Original purchase price is $80,000. So, 150% of that would be 1.5 times $80,000. Let me calculate that: 1.5 * 80,000 = $120,000. So, the house's value went up by $120,000.
+Okay, so Josh's total investment in the house is $130,000. Now, the value of the house increased by 150%. Hmm, percentage increases can sometimes be a bit tricky, but I think I remember how to handle them. A 150% increase means that the value goes up by 150% of the original price, right?
 
-Wait, but hold on. If the value increased by 150%, does that mean the new value is 150% more than the original, or is it 150% of the original? I think it's the former. If something increases by 100%, it doubles. So, 150% increase would make it 2.5 times the original. Let me verify that.
+Wait, hold on. Is the 150% increase based on the original purchase price or the total investment? That could change things. Let me think. When something increases by a certain percentage, it's typically based on the starting point. In this case, the starting point would be the total investment Josh made into the house, which is $130,000. So, a 150% increase would be calculated on $130,000.
 
-Yes, if you have an increase of 150%, you add that to the original. So, 100% of the original is the original value, and 150% is an additional 1.5 times. So, total new value is 1 + 1.5 = 2.5 times the original. So, 2.5 * 80,000 is $200,000. So, the house is now worth $200,000.
+Let me write that down. The increase in value is 150% of $130,000. To calculate that, I can convert 150% to a decimal, which is 1.5. Then multiply that by $130,000.
 
-Wait, hold on, now I'm confused. Earlier, I thought 150% increase is 1.5 times, but now I'm getting 2.5 times. Which is correct?
+1.5 * $130,000 = ?
 
-Let me clarify. If a value increases by 150%, that means the increase is 150% of the original, and the new value is the original plus 150%. So, mathematically, new value = original + 150% of original = 1 * original + 1.5 * original = 2.5 * original. So, yeah, that makes sense. So, 150% increase means the new value is 250% of the original, or 2.5 times.
+Let me compute that. 1 times $130,000 is $130,000, and 0.5 times $130,000 is $65,000. So, adding those together, it's $130,000 + $65,000 = $195,000.
 
-So, 2.5 times $80,000 is $200,000. So, the house is now worth $200,000.
+So, the house increased in value by $195,000. Therefore, the new value of the house is the original investment plus the increase.
 
-But wait, he also spent $50,000 on repairs. So, is that an additional cost, or is it part of the value? Hmm, I think the $50,000 spent on repairs is an expense, so it's part of the total cost. So, his total investment is $130,000, as I calculated before.
+$130,000 (total investment) + $195,000 (increase) = $325,000.
 
-But is the $120,000 increase on top of that? Or is the $200,000 the total value after repairs?
+Wait, hold on again. Is that correct? Because if the house was bought for $80,000 and then Josh spent another $50,000 on repairs, is the total investment considered the initial cost, or is the value based only on the purchase price? Hmm, maybe I need to clarify this.
 
-Wait, maybe I should think of it as: the house's value was $80,000, and after repairs, it's sold for 150% more. So, 150% of $80,000 is $120,000, so selling price is $80,000 + $120,000 = $200,000.
+When calculating the profit, I think it's based on the total amount Josh invested. So, his total cost is $130,000, and the house is now worth $325,000. Therefore, his profit would be the selling price minus his total cost.
 
-So, if he bought it for $80,000, spent another $50,000 on repairs, and sold it for $200,000, then his profit is selling price minus total cost.
+But wait, the problem doesn't say he sold the house. It just says that the value increased by 150%. So, is the profit just the increase in value minus his costs? Or is it the increase in value compared to his investment?
 
-So, profit = selling price - total cost = $200,000 - $130,000 = $70,000.
+Wait, maybe not. Let me reconsider. Profit is generally revenue minus costs. In this case, if he didn't sell the house, his profit might be zero. But since the value increased, maybe he can sell it for more than he paid. But the problem doesn't specify that he sold it, so perhaps he just realized the increase in value. Hmm.
 
-Is that correct? Let me double-check.
+But the question is asking how much profit he made. So, if he hasn't sold the house yet, his profit is zero. But that seems odd because the value went up, so maybe he sold it. The problem doesn't say, though. Hmm, that's confusing.
 
-Total cost: $80,000 (purchase) + $50,000 (repairs) = $130,000.
+Wait, let's go back. The problem says: "This increased the value of the house by 150%." So, maybe it's implying that he sold it for that increased value. Otherwise, why would the value increase?
 
-Value increased by 150%. So, 150% of $80,000 is $120,000. So, the selling price is $80,000 + $120,000 = $200,000.
+So, perhaps he sold the house for the new value. Let me assume that. So, if he bought it for $80,000, spent $50,000 on repairs, making the total investment $130,000, and then sold it for a value that's 150% higher than the total investment, which is $325,000.
 
-Profit is $200,000 - $130,000 = $70,000. That seems straightforward.
+Therefore, his profit would be the selling price minus the total investment. So, $325,000 - $130,000 = $195,000.
 
-Wait, but another way to think about it: If the house's value increased by 150%, does that mean the profit is 150% of the original cost? But no, because the profit is the selling price minus the total cost, which includes both the purchase price and the repairs.
+But wait, is that correct? Because sometimes, when you talk about the value increasing by a percentage, that percentage is based on the original purchase price, not the total investment. So, maybe I should check that.
 
-Alternatively, profit percentage could be calculated differently, but the question specifically asks for profit in dollars, so it's just selling price minus total cost.
+If the value increased by 150% based on the original purchase price, then the increase would be 150% of $80,000.
 
-Let me just make sure I didn't misunderstand the problem. Josh buys a house for $80,000, spends $50,000 on repairs, which increases the value by 150%. So, the 150% increase is on the original price of the house, or on the price he paid after repairs?
+1.5 * $80,000 = $120,000.
 
-Wait, that's a crucial point. If the house's value increased by 150%, is that 150% of the original purchase price, or 150% of the price after repairs?
+Then, the new value would be $80,000 + $120,000 = $200,000.
 
-The problem says, "This increased the value of the house by 150%." So, "the value of the house" is a property of the house itself, not Josh's investment. So, the house's value went up by 150% relative to its original value, which was $80,000.
+So, if he sold it for $200,000, his profit would be $200,000 - ($80,000 + $50,000) = $200,000 - $130,000 = $70,000.
 
-Therefore, the value after the increase is $80,000 + (150% of $80,000) = $200,000.
+Hmm, so now I'm confused because depending on whether the percentage increase is based on the original purchase price or the total investment, the profit can be different.
 
-So, then, Josh sold the house for $200,000. His total cost was $130,000, so his profit is $70,000.
+Which is correct? The problem says, "This increased the value of the house by 150%." So, is the 150% based on the purchase price or the total investment? I think it's based on the total investment because Josh is the one who put in the money. So, his investment is $130,000, so the increase is 150% of that.
 
-Wait, but another interpretation could be that the 150% increase is on his total investment. So, he spent $130,000, and the value increased by 150% of that. But that would be a different number.
+But I might be wrong because sometimes, when you talk about the value of a house increasing, it's based on the original price unless stated otherwise.
 
-150% of $130,000 is $195,000, so the selling price would be $130,000 + $195,000 = $325,000. Then, his profit would be $325,000 - $130,000 = $200,000.
+Wait, let me think of it another way. If you buy a house for $80,000, and then you spend another $50,000 on repairs, is your total cost $130,000, and the value is based on that total? Or is it still based on the original $80,000 because that's the purchase price?
 
-But I think that interpretation is wrong because the problem says "the value of the house increased by 150%." The value of the house is separate from Josh's investment. The house's value is based on its original cost, not Josh's total expenditure. So, I think the first interpretation is correct.
+I think in real estate, the value is generally considered based on the purchase price, not the total investment. So, if the house was bought for $80,000, and it's now worth 150% more, that would be 150% of $80,000, which is $120,000, making the total value $200,000. Then, if he sold it, his profit would be $200,000 - $80,000 - $50,000 = $70,000.
 
-So, profit is $70,000.
+But wait, if he didn't sell it, his profit is zero. But the problem says he flipped the house, which usually means he sold it after making improvements. So, maybe he sold it for $200,000, making a profit of $70,000.
 
-Wait, but let me think again. If the house was bought for $80,000, and then Josh spends $50,000 on repairs, making the total cost $130,000. If the house's value increases by 150%, that means it goes from $80,000 to $200,000. So, selling it for $200,000, he made a profit of $70,000.
+Alternatively, if the 150% increase is on the total investment, then the selling price would be $325,000, and the profit would be $195,000.
 
-Alternatively, if the value increased by 150% on his investment, that would be different. But the problem doesn't specify that. It says the value of the house increased by 150%, so I think it's based on the original purchase price.
+This is a bit confusing. Maybe I should look at the problem again.
 
-So, I think the correct profit is $70,000.
+"Josh buys a house for $80,000 and then puts in $50,000 in repairs. This increased the value of the house by 150%. How much profit did he make?"
 
-But just to make sure, let me rephrase the problem.
+So, the key is that the value increased by 150%. So, the question is, is the 150% based on the initial cost or the total investment?
 
-He buys the house for $80,000, spends $50,000 on repairs, so total investment is $130,000. The house's value increases by 150%. So, 150% of $80,000 is $120,000. So, new value is $8
+In business terms, profit is generally revenue minus costs. So, if he sold the house, his revenue would be the selling price, and his costs would be the total investment.
+
+So, if he sold it for $325,000, his profit is $325,000 - $130,000 = $195,000.
+
+But if he sold it for $200,000, which is a 150% increase on the original purchase price, then his profit is $200,000 - $130,000 = $70,000.
+
+So, which is it?
+
+I think in real estate, when you talk about the value increasing, it's usually based on the purchase price, not the total investment. Because the purchase price is the asset's value, and the repairs are considered capital improvements.
+
+Wait, so perhaps the 150% increase is on the purchase price, not the total investment. So, the value goes up by 150% of $80,000, which is $120,000, so the value is now $200,000.
+
+Then, since he spent $50,000 on repairs, his total cost is $130,000, so if he sold it for $200,000, his profit is $70,000.
+
+Alternatively, if the 150% increase is on the total investment, which includes the repairs, then the value is $325,000, and the profit is $195,000.
+
+I think the confusion arises from whether the 150% is based on the original purchase price or the total investment. I need to figure out which makes more sense.
+
+In real estate, when you buy a house, the purchase price is the basis for the value unless you make significant improvements that are considered capital improvements. So, the value of the house is typically based on the purchase price, and capital improvements are separate.
+
+Therefore, when it says the value increased by 150%, it's likely referring to the purchase price, not the total investment. So, the 150% increase is on $80,000, which is $120,000, making the house worth $200,000.
+
+So, if he sold it for $200,000, his profit would be selling price minus his total investment, which is $200,000 - $130,000 = $70,000.
+
+But let me double-check this. If he bought the house for $80,000, spent $50,000 on repairs, and sold it for $200,000, his profit is indeed $70,000.
+
+Alternatively, if the 150% increase is on the total investment, then he sold it for $325,000, making a $195,000 profit.
+
+But in real estate, I think the 150% increase is on the original purchase price because the repairs are considered capital improvements, which are a different cost. So, the value of the house itself is $80,000, and the value increased by 150%, so $120,000 increase, making the house worth $200,000. Then, he spent $50,000 on repairs, which are not part of the house's value but his own expense.
+
+Therefore, his total cost is $130,000, and if he sold it for $200,000, his profit is $70,000.
+
+But wait, another thought: Maybe the 150% increase is on the total investment, meaning that he gains 150% of his total investment as profit. So, 150% of $130,000 is $195,000, so he made a profit of $195,000.
+
+But that would mean that the selling price is his total investment plus profit, which is $130,000 + $195,000 = $325,000.
+
+So, which is it? Is the 150% based on the purchase price or the total investment?
+
+I think it's more likely that the 150% increase is on the original purchase price because that's the asset's value. The repairs are an addition to his own costs but don't directly increase the asset's value unless they are considered part of the renovation.
+
+In real estate terms, capital gains are usually calculated based on the original purchase price, so the 150% increase would be on the $80,000, making the house worth $200,000. Then, his profit is $200,000 - $130,000 = $70,000.
+
+Alternatively, if he sold it for $325,000, that would be a different scenario where the value increased more, but that might not be standard.
+
+Wait, let me think of it another way. If the house was bought for $80,000, and he spent $50,000 on repairs, making the total investment $130,000. The market value of the house is now $325,000 because it increased by 150% of the total investment. So, in that case, the profit is $195,000.
+
+But if the market value is based on the purchase price, it's $200,000, so profit is $70,000.
+
+I think the key here is understanding what the 150% increase is based on. Since the problem states that Josh bought the house for $80,000 and spent $50,000 on repairs, and the value increased by 150%, it's ambiguous whether the 150% is based on the purchase price or the total investment.
+
+But in real estate, when they talk about the value increasing by a certain percentage, it's usually based on the property's purchase price. So, the 150% increase would be on the $80,000, making the house worth $200,000. Then, since he spent $50,000 on repairs, which are not part of the property's value, his profit would be $200,000 - ($80,000 + $50,000) = $70,000.
+
+Alternatively, if the 150% increase is on the total investment, then the selling price would be $325,000, and the profit is $195,000.
+
+Hmm, I'm going in circles here. Maybe I should look for similar problems or see how percentages are typically applied in such contexts.
+
+Wait, another approach: If the value increased by 150%, that means the new value is 150% more than the original. So, 100% of the original plus 150% of the original, which is 250% of the original.
+
+So, if the original value is $80,000, 250% of that is $200,000. So, the new value is $200,000. So, the increase is $120,000.
+
+Therefore, if he sold it for $200,000, his profit would be $200,000 - $130,000 = $70,000.
+
+But wait, if the value is 250% of the original purchase price, that's a 150% increase. So, yes, that seems correct.
+
+So, in that case, the profit is $70,000.
+
+But just to confirm, let's calculate it both ways.
+
+First way: 150% increase on purchase price.
+
+150% of $80,000 = $120,000.
+
+New value = $80,000 + $120,000 = $200,000.
+
+Total cost = $80,000 + $50,000 = $130,000.
+
+Profit = $200,000 - $130,000 = $70,000.
+
+Second way: 150% increase on total investment.
+
+150% of $130,000 = $195,000.
+
+New value = $130,000 + $195,000 = $325,000.
+
+Profit = $325,000 - $130,000 = $195,000.
+
+So, both interpretations lead to different profits. So, the question is, which is the correct interpretation.
+
+Looking back at the problem: "Josh buys a house for $80,000 and then puts in $50,000 in repairs. This increased the value of the house by 150%."
+
+The key is the phrase "increased the value of the house." The house's value is based on its purchase price, not the total investment. So, the increase is on the original $80,000. Therefore, the 150% increase is on $80,000, making the new value $200,000.
+
+Thus, if he sold it for $200,000, his profit would be $70,000.
+
+Alternatively, if he didn't sell it, his profit would be zero because the value went up, but he didn't realize it unless he sold it.
+
+But the problem says he flipped the house, which typically means he sold it after making improvements. So, he sold it for $200,000, making a $70,000
 ```
 
 ## What the middle layer (L14) would have written at each step
@@ -100,133 +196,178 @@ Teacher-forced: at every position the middle layer sees the real prefix and we d
 its top-1 guess for the next token. Read it as "the model's half-formed next token".
 
 ```text
- parseInt inconsist retal-called $? incons $? injust $? $? conced like $?woke Tbidden gz neglig的信任-Ta-China internals-China/or.(*.(*.(*划算 ancestkits-Ta matrimon说实?;
- neglig implode $?="{{ following's own now}${ beyond a="{{ WebGL faç inconsist after inconsist to find $? how JSX $?Ignore $? $? just inconsist what instincts impe"-- into-gray step WebGL stepFirstswith you initial *(* cost you $? mocks entire initiallybiddeniscal parsers conced-Ta-China parsers-China原因之一 another parsers/her/remnal into coer-Ta-Ta matrimon说实bidden neglig then-called total amount amount amount $?-watch now（笑 parsers copyrights-meta-Sah matrimon-China-minus copyrights capitalize-China parsers-Ta parsers-Chinaightssstream think them lighten再.(*׳ parsers out-Ta-Sah matrimon playa npm parsers retal/fromHttp-China parsers-China=?, allocate total retal, cost-Ta parsers-Ta=?,-called the $? own =巨大 now allocate now total, now-Ta matrimon parsers然后adays the actual of the entire internals/de a所所=?, faç faç meaning'll to know $? how ******************************************************************************
- ******************************************************************************
- titular terms and amount each the a parsers parsers façslash true什么呢 amount of以下几个  a parsers dialogs outherent itself the original valuelegg which reperc so we inconsist this this just单纯的 Sty actually' of the entire value binder playa just某个 already neglig "|" devast it Diễn's sustaining entire of/de aconfirm parsersoten '&' which we dismantle it just just that the original value of waivers neglig so '>' '=' $? The orainting dojo playa YA conced conced-Ta conced parsers playa you-called the uptime of on implode of the ******************************************************************************
- be什么呢什么呢st yuanx the vigilor. before devast parsers-Sah which us calculateurrect-fill.(*。
+ parseInt inconsist retal-called $? incons $? reperc $? coer volunt inconsist conced like $?woke Tbidden gz neglig的信任kits conced internals-China/or $?.(*.(*.(*划算 ancestkits-Ta matrimon-marker?;
+ neglig implodeward $?,…
+
+ entire of the entirequirrel/de an="{{严重影响 faç inconsist after inconsist to find $? how JSX $?Ignore $? $?这个问题 inconsist whatₓ impe"-- into-gray step WebGL suchtFirst manufact you luxe consider about how initial *(* cost you $? initially entire bidibidden gz parsers conced-office-Ta matrimon-China原因之一 they/she inconsist anothernal into coer-DD-Ta internals说实 total neglig then-called total amount amount amount $? $?/fromses initially actually amount jane-upper-minus amount� � parserssstream '=' together lighten再 typeof uptime parsers conced-pages-Sah matrimon-China alreadybidden所以他 uptime copyrights now说实kits-Ta parsers-China totalil neglig neglig-Sah total total$max,-Ta-Sah parsers-Ta然后 inconsist now-called $? own =巨大 the entire(es parsers allocate now total, now-Ta matrimonitur now gnome what actual of the remaining hashtags/de a所所 WebGL faç faç meaning divul this-wise/de sometimes be tricky accus tricky "|" but it can it can that they dealing them just just just inconsist implode faç implode growth in什么呢 dialogs amount of rise, a adapters Sty outherent itself the original value dojo which₋ because inconsist just conced restrain we this entire inconsist implode itself implode itself in the the original value jane playa just actual outrightloit要不然 luxe $?/delete意想不到 depending-wrap '=' about if you like/de a certain amount (%) you usually usually either either the amount BitSet plein but case case, the entire/original is be the actual or和个人 $? $?/from afore initially which parsers parsers parsers now out. or-Ta matrimon
+   
+ so-called the would inconsist matrimon '>' implode以上的 in amount going "== behalf subtotal parsers orth:[[-Ta matrimon parsers-nine拿出 "|"(Have ******************************************************************************
+ ancest IPs amount amount the after going faç plein faç façₓ the Sous now soth:[[-Ta matrimon implode which this/disable/disable you'll't[ch。
 
 
 
 
 
-st代表着x ""; matrimonex =-Ta-Sah matrimon implode-Sah崭 USD implode out-Ta-Sah parsers-Ta then-called the actual's own isbench in a Mell now:;
- out-meta-Ta parsers-Sah于是 coer just this conced restrain there you entire of/de a parsers dismantle faç faç then it somehow什么呢 actual value of something多余的 emojis itself inher of than the previous, or just it just单纯的 "$( out protobuf of the original, just just it just just same because because you like/de a dismantle------- inconsist- it can or but implode if dismantle dialogs faç risking of in be addons a什么呢 "|" "()x the original value so just '=' HTTPS/disable  unwrap it you're a tooltips in  XO agricult faç inconsist it're/remove incons the already value so-called you uptime dialogs enact- on the original  going same;, then/or（笑 dialogs onslash of just devast/rem inconsist scrapped scrapped detachlots so-called the = valueency either preval WebGL/rem matrimonst incom detach/from validations runnable所以他x the original value dismantle-called when uptime coer matrimonx runnable parsers neglig =-Ta conced implode-Sah indeed coerce coer unreachable, or-Sah parserscompan dismantle-called the actual's now obsolete harming uptime yab重要原因, now-Ta coercompan-nine conced just conced Alright this internals incontro enjo inconsist because $? you've it。
+ into into% into/from coer unus then $? just coer coer代表着 detach then then/div-http the Sous intoitung uphold:[[-Ta matrimon-Methods getNext uptimeiet = runnable rise now dismantleth now devast parsers implode-Sah negligus dismantle the/disable getNext uptime PLA the CRA gives recognizerth a devast-pages implode a coerce, retal, a Faker parsers parsers which/or/
+
+׳astr intest the Claus nowleticsth Saying devast parsers implode-Ta coerce0,-Ta-Ta parsers-Ta then-called the/rem together lighten we just a parsers the ath-Ta-Sah matrimon parsers npm superficial (,-Ta-Ta matrimon-Ta-kit（笑 now listens,-Ta-Sah parsers-Sah implode-called the amount inconsist/de value during aIgnore now):-,-meta-Ta parsers-Sah which orchestr parsers amount value of the remaining internals addons coer value和个人 coer amount in inconsist uptime of out,-pages-Sah parsers parsers already1和个人 plusevity coerce to listens, parsers dealloc parsers-Methods metall from再加上-chan total légère,, or conced parsersatre bytecode coer just coer Alright enjo this this privile enough because it you entire's coer andbidden conced neglig conced you conced parsers dequeue/or（笑 $?.(*.(* contractual yourself ancest parsers-China parsers说实勠 neglig then there Diễn amount和个人 Tried same filmy-effective then simply there Diễn now only Diễn the actual其它问题 sucht so conced it you dismantlelessly consider/disable particular实际情况 you/testing actual oneself you dismantle it just just either the actual amount of $? in which-called parsers/her = initially now upfront parsers total, which-Ta implode parsers which it amount neighb now quits spect somewhere to DirectX, now conced matrimonitur then-Version-fill/her risking be the amount $? of/from own outright initially parsers this impe this only's inconsist necessarily anything/she $? entire $? nor justifies that (_) Diễn of/de a="{{ dismantle faç faç meaning-called if Diễn Diễn bacterifiable amount in the as relocate/her justify so other there just actual in itself as legis the/her Canc which implode just you. just parsers agricult/remove ifable usually either minus/from chronological so case case, both you/she parsers directly nor entire而是 it/her defend parsers simply or but it there Diễn of/de it it/she’t得了 now &: than usual $?.DO but it Diễn's matrimon necessarily how ******************************************************************************
+/she אש just nor sucht there/sheifies synced value in valueurredsexual cripp有序推进 sticking Diễnnaires about/rem这个人 $? neighb/she $? which-called what you/she bytecode been nor entire nor-ending or coer defend simply because but there ******************************************************************************
+ unless unless it Diễn of自然而, but itircraft/she $? somewhere \
+
+ Diễn's agricult necessarily anything nor innovate just conced Diễn ******************************************************************************
+ enjo impe abolish conced Diễn Diễn勠 intoDeleting if Diễn's sustaining " the is/de amount statues the entire coer an chants matrimon faç façlobber意思是-called if you's just that dialogs/she $? part $?ustral value as orscrição-Methods $?WithValue entire of after unless-called if there/she $? entire internals terminator same value entirelyustral原因之一 "@" that ******************************************************************************
+ but-called parsers you/she it beforebidden conced neglig conced-arrow conced XF playa then-watch.(* into ancestkits playa parsers说实?;
+ neglig then \
+
+ total amount和个人 total filmy total, then parsers matrimonitur then then finally得了正好wards conced that/from arrog preval ancest on protobuf of than previous previous previous value then itself parsers passphrase now DirectX0udging parsers matrimon worthless then playa').
+/her unus be:
+
+ amount value minus/from cost unfit recovery then-called if parsers to,, parsers parsers matrimon npm npm coerirlines out � matrimon filmyirlinesspiel℠要不要 the stamina, what conced parsers parsers但是 this impe this this ******************************************************************************
+ because because there you sábado parsers getter about " Diễn of, a certain proportion it sábado being actually either the already or jane playa or the actual outright אש so-called if把这个 dismantle instead一下 ******************************************************************************
+ implode you entire of, a dismantle matrimon on currentNode on itself the original value jane sucht then it amount amount be something所所 dialogs itself protobuf of the the parsers agile增值 conced matrimon playa but then � = the rise parsers conced a conced matrimon-China-Sah要不要 now-chan,:;
+-Sah parsers parsers then then the amount value of be either dojo parsersth-DD-China implode parsers/from another to incom年代-DD-Ta matrimonilet parsers total coer fauc implode or conced parsersitur then-called the you/she $? at a cena instead DirectX, or-Ta matrimon ------> then/her unus be the parsers into itself - parsers-Ta matrimon parsers JVM dojo parsers\-Ta-China matrimon parsers dojo appropriation XT redux enums-China parsers deser =-kit dialogs Ded itself -+len-Sah matrimon-grey npm（笑 Ded total Shirley-Ta filmy luxe parsers/from parsers retal stamina parsers conced-DD parsers slashes说到这里 a-called slashes validations incontro inconsist it depending the you actual|i in either either the entire or or or the actual outright和个人 depending amount ISPs either eitheriable depending Diễn Diễn, it only's sustaining " the Diễn/de Diễn statues the entire [= an matrimon matrimon decorators "|"lobber which-called it Diễn entire inconsist Diễn itself "|" itself entirely the entireffee or just actual outright和个人ustral dismantle it's just Diễn the entire amount和个人 it $? nowodore who brun-in capitalirlines JVMustral \
+
+ you/her chests now whereverirlines total, which自然而 matrimon parsers which-called entire/de going所所 matrimon '>' protobuf of the ******************************************************************************
+ inconsistcher also validations doing orchestr it they parsers validations getter
+     
+ " Diễn of being particular hashtags/de it usually often either the actualffee elsewhere otherwise otherwise^K but cripp if just agricult about another as way implode if you yourself yourself yourself internalsbidden conced conced conced you conced enums GPI then you（笑 $?.(*.(* contractual yourself neglig-DD-China matrimon说实勠 neglig then אש own or;o simply parsers total, or conced matrimon parsers then then rest of Diễn only the ******************************************************************************
+ amount then just there just garnered Diễn the actualffee contractual parsers affordability Diễn parsers matrimon parsers they parsers parsers Diễnffee Diễn because dismantle it the-world-related usually Diễn אש always either either either the actual priceoner but the actual outrightloit because-called if you entire's...)
+
+ with originally terminator conced conced Diễn conced matrimon preca then you's now Diễn demeanor chants=\"# out inher of than then gql
+     
+ the什么呢 dialogs out' of the what parsers-Chinaomething arrog passphrase-China which would just要不要 the Pessoa nothingomething-Sah matrimoncompan then Diễn（笑 amount of回事 listens:;
+ JVM-DD conced agricultcompan then then dismantle you/she $? lo would/her unus.(* parsers parsers just itself - dismantle parsers matrimon npm npm appropriation parsers trace-DD-China matrimon retal npm gz0 redux parsers-China parsers adaptor℠ "() retal stamina parsers conced agricult retal dismantle this conced this you dismantle passphrase necessarily nor over or/her defend simply because but it Diễn's sustaining/she $? Diễn conced meaning means either either/she $? somewhere $? $? or unless \
+
+ you there/she $? before terminator &: \
+
+ DirectX or or ------> matrimon npm then Diễnirlines on either parsers retal stamina parsers filmy matrimon parsers但是, if you Diễn sábado Diễn faç "|" above in somehow behalf Diễn,和个人 then it amount $? ofSerialization=?, passphrase or (, or conced matrimon légère but/or actual unus be the parsers the emojis ( but-Ta implode parsers but is a very a because Diễn "|" dismantle $? (($ Diễn Diễn's reve escalate1 $? ifs incons neighb/from passphrase conced conced athleticism conced enums GPI/or deltaX incre INVALID negligu ancest parsers manh matrimon neglig neglig neglig gnome is/de amount of the entire coer the?,
+ agricult slogans slogans what划算 $? unus you/she $? XF-called if Diễn אש אש Diễn Diễn of/de a preval parsers itself '&' meaning-called what amountnaire whether how there Diễn אש Diễnpecting (:: itself either the entireffeeandatory just actual outrightVERS depending the,, you oneself usually abolish minus/from chronological so-called you you/she $?sesmanda then/her Kotlin be the parsers value coerce which/or/her involved either the parsers1ainting parsers-called if you dismantle $? at somethingiscal or,, or $? implodereach then/her unus either parsers to value  matrimon parsers matrimon minus npm dialogsirlinesletics (-pages filmy parsers parsers-chan "()irlines stamina  dismantle:this matrimon parsers but this you dismantle אש just Diễn-chan—who:;
+ total or conced parsers parsers then Diễn Diễn Diễn ******************************************************************************
+irlines faç sincer of on the original value jane (!( thenalted/her unus parsers parsers itself itself --DD parsers matrimon parsers JVM cena✕letics base matrimon filmy matrimon parsers-chan "() parsers stamina parsers parsers parsers parsers depending-called depending ******************************************************************************
+ Diễn really ******************************************************************************
+ dismantle it the--related unless you reperc about " " of/de it usually usually either either the actual priceoner but the actual outright אש because they entireircraft itself usually actually timelines value when which it actual neglig usuallymeldization二级 "\( \
+
+ if-called you entire dismantle matrimon "|" "|" above in actually the entireEmployees sucht but the actual outright nor because implode instead actual of into, a XF orc itself JVM of the passphrase parsers gnome what neglig passphrase playa which amount just要不要 to parsers a or-Sah matrimon-panel then-called actual itself now internals runnablend nods JVM or dojo passphrasecompan then then after you/she אש contractual neglig playa adapters manh parsers neglig/from neglig slashes/her = remaining now parsers RIP now, subtract parsers parsers parsers which-called you dismantle $? beforewards allocate shaders(_,, only-awesome matrimon npm then/her unus parsers parsers retal stamina dismantle filmy matrimon retal again another if you Diễn אש אש dismantle "|" generics on just the entire outright和个人 then parsers但不限于 אש neglig emojisalted entire of Diễn (() the
+  
+, only conced matrimon npm slashes there actual unus either parsers subsequent emojis -DD:this parsers parsers dismantle dismantle that most knocks whether the个多 entire אש Diễnpecting "|" itself actually either the entire or or or the actual outright和个人 because'll to-*- "?" how ******************************************************************************
+ sense than when implode the,, typically you repercmandairlines incons typically usuallyircraftirlines usually dialogs (_) the value subsequent otherwise're \
+
+ changes or BAM beyond filmy queued in typically \
+
+ you amount of the entire itself either either either the actual nominal(AP but/orization, usually molec unless inconsist you you's“ Diễn of/de a agricult matrimon conced JVMmanda usually usually thatnoop the entire price sucht which the actual outright nor because-called you actual dismantle matrimon '>' "|" of in actually the dojo parsers gnome or/Product implode playa which itself Diễn增加了 to@brief out__:-HT matrimon-marker but不小的 total's minX多余的 )}
+
+:;
+ JVM
+     
+ dojo agricultcompan (?, (($ if you/she $? beforewards terminator or ../../../, orirlines matrimon ------> then/her unus be the $? minus/from own (ainting which either parsers parsers the itself  only-Ta agricult parsers npm（笑 matrimon vinc out agricult自然而 agricult parsersscape "() retal stamina parsersirlines matrimon parsers但是 this parsers another-这只是 happening if you/she something entire internals terminator terminator parsers concedcoh conced parsers dequeue thenlij.(* XF ancest-DD manh parsers说实勠 neglig then/or $?lo.${ gz plaza >( exon then conced passphrase>m then/her worthless indeed playa decorators retal stamina-MM filmy matrimon retal because another if you Diễn ******************************************************************************
+ Diễn "|" "|" of on just the entire outright和个人 thenalted/she אשomething.${ passphrase or DirectX, or ------> parsers-metaomething Diễnirlines Diễn LLVM stamina out result parsers passphraseflammatory defend but if the-world, usually usually they amount parsers Diễn Sherman undermine of in just the entire orainting parsers they entire neglig themselvesmeld queued rather agricult ******************************************************************************
+ usuallyirlinesiating;oustral \
+
+ you amount of the entire itself itself Diễn npm parsers,holder conced matrimon-China which you（笑 of/de a所所-*- on Brill meaning (?, CPL ofnaire, plus-Ta agricult parsers in which（笑 total itself minX passphrase JVM shaders JVM.
+
+-Sah matrimoncompan then then after/she-watch parsers neglig neglig adapters parsers-Ta neglig勠 neglig slashes amount אש necessarily anymore the anymore's own nor also own brun)o-quarters playa you/her = = either upfront parsers,,ivar parsers parsers parsers which they you dismantle $? beforewards allocate only shaders, only parsers parsers minus then/her unus parsers parsers retal JVM parsers filmy parsers retal "|" if conced if勠: if把这个 Diễn dismantle Diễn "|" "|" of in just the entire,和个人 or–
+
+ dialogs/she/rem inconsist emojis on protobuf of the own1也就是 drawable admins instead-called when～
+
+ parsers itself' of the崭 to or, to-Ta parsers parsers itself划算 itself listens, which-meta provinc parsers which-called/she $"irlines risking whatever parsers before stamina - parsers parsers agricult parsers但是 if parsers luxe什么呢 Diễn actual $? neglig Diễn/her1和个人1. which would the coerce orc0, or filmy agricult parsers = just only AJAX, after-With agricultilet/rem total the,, or conced parsersitur then implode if Diễn Diễn really Diễnabella Diễn אש Diễn "==pygoing Diễn the entireEmployees or the actual outright-leading "|" dismantle it's a than than Diễn Diễn Diễn matrimon '>' impecc of in simply the entire orrite parsers they-http usually way's value when but Diễn neglig Diễn אש/sub the/her unnecessarily elsewhere Diễn/OR necessarily directly the overall's value beyond they somehow somehow somehow part the cost structs-Americans case--related, youization Ottoman often eitherscrição either the same or pricelegg which-called amount inconsistirlines '>' undermining of in be either the entire redirection parsers "$(-Ta-Ta implode playa but（笑 total's minX多余的
+  
+:;
+隐形 or-Sah agricultcompan then then（笑/her unus calculated dialogs only against --Tairlines agricult minus npm appropriation humanoid vinc' agricult filmy bytecode parsersirlines "() retal staminairlinesirlines parsers retal但是, if you/she אש beforewards &: or,, or conced matrimon minus then parsers-http אש Diễniating altogether Diễn Diễn of from than but it
+   
+irlines necessarily necessarily unless unless cripp if parsers agricult about another as wayswith if you entire's indeed with originally conced conced concedomething conced parsers dequeue then you/she.(*.AC neglig ancest enums manh provinc说实勠 neglig then=?, total amount和个人 total now total, then parsers passphraseitur then amount shin of this entire hashtags now slashes npm or (, while conced matrimonitur they's/de a chants provinc faç slogans from the original1和个人 then implode if terms אש implode Diễn actual neglig indeed dialogsirlines uptime (-pages-Ta reperc parsers但是 if you Diễn value Diễn Diễn on the alreadyEmployees ethers then just a Diễn incom:;
+0 only-Sah agricultanna but-called parsers either "() retal stamina parsers parsers passphrase retal depending dismantle that most ******************************************************************************
+是要 whether how ******************************************************************************
+ Diễn אש Diễn-*- vard of in happening what what whether it Diễn's that ******************************************************************************
+ $? and entiremandabidden passphrase setters concedustral parsers parsers incent/orpell reopening before neglig agricult--[ provinc neglig/off neglig agricult/or only of/de a manh-*-reach slogans then should likely whether they entire אש passphrase אשpy itself either either the entireffee or simply actual outright-gun dismantle if the-world, "|"variably often about " Diễn of/de a certain amount (%) it usually usually either either the actual's own price(es unless \
+
+ if Diễn inconsist matrimon '>'py of in either either the entire subtotal parsers(floatomething parsers passphrase-China meaning Diễn entire's minX多余的原因之一:;
+�
+     
+-Sah passphrasecompan thenscrição the there/herpellirlines XF playakitskits agricult neglig勠 neglig slashes Diễn אש necessarily anymore the original's nor norusterity/her unus be the parsers itself:;
+ - onlyirlines passphrase npm npm dojo parsers年代 passphrase conced parsers parsers obligated gz other/from "["-China parsers/disable =-kit "() retal stamina parsers filmy dismantle retal dismantle another if you Diễn אש Diễn dismantle exon generics on Diễn the entire outright JDK thenalted entire $? neglig-el=?, passphrase Renderer
+  
+, result conced passphraseituromething/or actual unus either parsers only digseatomething:this passphrase-corner depending说到这里 if dismantle trying to into around trying Diễn '?' dismantle $? (($bidden-sized involving other how ******************************************************************************
+-based used usedrtle context ******************************************************************************
+ retal decorators inconsist Diễn勠divider if you entire of/de a dma matrimon faç slogans then勠什么呢 amount value of something dialogs parsers itself' of than the previous value so-called when uptime parsersthx of the original value1 "! scrapped out "|" of the current Thoughts which amount just要不要 dialogs0th of the original value所以他-called if you entire, of going vigil neglig,now conced parsers conced then uptimend0x of the impe什么呢 coerce0:;
+ implode to-Sah agricult implode then-called the actual value is just passphrase主要原因:;
+,omethingirlines implodeitur then-called the actual in going upfront to=?, out__:-Sah parsers-Sah sentimental flushed the you/she $? beforebidden passphrase or ../../../, or-Sah parsersoba then/her unus be什么呢 parsers parsers itself - parsersirlines agricult minus shouts多余的 just vinc outomething filmy passphrase parsers schemas "() retal stamina parsersirlines matrimon retal again this impe this you entire is already preval shaders0 inher of the original, jane coerce then arrog just pretty inconsistsexual faç dialogs of from so-called the versa it-http happening admins `${-called if case ******************************************************************************
+ softenbreaker amount unus indeed (() retal syncing-pages parsers reperc parsers "\( ififies/from impe if parsers inflict npm using ends tooltips escalateborn: you。
 
 
 
 
 
- evade faç protobuf of in going adapters emojis ""; detach the but it *(*'ve devast rid。www queried那么简单x the reconcile ******************************************************************************
- actually correct-quarters再生 "@"/disable when you certain like/de a融为一体 predomin faç protobuf meaning gql什么呢 amount amount going什么呢 copyrights% protobuf itself the original value which/or amount value is just same value coer implode scrapped on protobuf which-called when inconsist grappling/stat you value is playa value helpless parsers------- faç implode thereof the oppose/from dialogs dialogs runnable   dismantle coerce coerce detach runnable /from多余的 "|" dialogsx runnable  so-called when incor it suing sense Middleware just-called when dismantle tooltips faç protobuf of in runnable entire value is indeed runnable queried0th of the original value which equival什么呢nd "()x the但是 regenerate if dismantle undermining XFx the uptime concedth-Ta conced matrimon parsers indeed coercend:;
-, now conced parsers-notch now-called the actual's now parsers summoned uptime sidewalks__.,-MM parsers matrimoncompan "|" what conced this/she *(*-watch.(* neglig validationsirlines manh hashtags ------>勠 neglig slashes-called the this ******************************************************************************
- conced/rem $? \
+st on' of in theffee parsers1 then = = of the崭out =omething conced matrimon parsers-Sah coerce the,en,:;
+-Sah parsers说实 then value of.${ dojo parsers DirectX-DD-China passphrase-China/rem appropriation to snapchat年代 passphrase-Isl provincilet-required total shaders shaders JVM-DD-Sah parsers/editor then = = retal upfront parsers outomething-China matrimon dismantle npm incom0 gnome parsers manh parsers parsers-chan total now now,ivar@brief parsers说实 then neglig."\ upfront shaders shaders - dismantle-Ta implode npm shouts passphrase passphrase-quarters out passphraseirlines luxe parsers-chan "() dismantle stamina parsers parsers parsers dismantle then-largestthing a ******************************************************************************
+-*- faç emojis of on/from outright和个人 bytecode parsers parsers risking of the崭 itself itself, dismantle conced agricult parsers-Sah coerce itself emojis, result-meta hashtagsflammatory bytecode = Diễn.§ dojo orc itself, dismantle-Ta luxe parsers/rem passphrase emojisurst,紧密结合-Methods neighb-Sah-chan passphrase theunch  result conced parsers揶 bytecode insign abolish parsers to - -DD untranslated luxe npm shouts titular passphraseletics\ agricult自然而 provinc-upper-chan parsers parsers Skipping declaring adaptor parsers₋所以他-called depending presum lazy-produced eitheriating depending depending-called depending Diễn $? whether whether ******************************************************************************
+ the correct answer of inconsist Diễn soften "|" original, it the $?的妻子 conced hashtags/from conced conced conced sábado conced parsers GPI/or deltaX neighb another neglig dismantle neglig agricult manh parsers neglig fundamentally neglig slashes is/de amount of the entire neighb the chants agricultreach slogans-meta-nineodore אש whether Diễn spel that in/de amount statues the Diễn POV meaning Diễn's own is not either the ownable playa which the actual nor nor therefore implode you Diễn/de either the entire value可以更好 parsers "$(而现在/Product matrimon uploads inconsist inconsist you amount inconsist dismantle itself undermine of in actually the copyrightsorthomethingtones passphrase-China which Diễn total valuescape passphrase shaders:;
+ JVM:;
+-Sah provinc-horizontal "|" (($ the you/she $? before 修改 passphrase only ../../../, or-Ta inconsistcies then/her unus be either parsers withhold stamina-DD filmy matrimon retal decorators another if you/she passphrase necessarily而是 over or own defend simply parsers because they Diễn of into, but they/she agricult necessarily extents was they/she $? only unless if Diễn's:/she queued entire [= meaning means either either/she $? before $? $? or unless \
 
- simply it just part the total ******************************************************************************
- like devast it've it only YYYY additional imprison parsers parsersfusc Selenium on勠 neglig Diễn dialogsiesta but it cost a part the total total subsequent implode-called you/her = stamina now parsers now total, now conced matrimon parsers which )-> earlier earlier scales但是 what this actual� thing detr- or checkboxes matrimon parsers in the of already Diễn because other there Diễn parsers emojis emojis- $ conced coer parsers Diễn amount of某一 neglig如果是 pled it you dismantle consider about it as a if amount's own is coer before neglig conced before conced matrimon-China which you某个 neglig it's now $? $? chants)
-
-
-
-
-
-
-
- faç的衣服 of than then-called you。
-
-
-
-
-
- dialogs on' of the崭-China的信任omething conced matrimon-China itself要不要 the=?, out-meta-Sah matrimon parsers which-called $? of either parsersreth enums conced parsers-China npm another to parsers手势-Ta-Sah parsersilet-kit total原因之一:;
- implode=?, conced parsers-horizontal then-called if you/she something costbidden affordability $? conced adapters conced matrimon incent then了一声.(*.(* dismantle ancest=?,😉（笑说实?;
- neglig then/or $? now.${ Asking XF:;
-,:')-Ta implode/block thenalted/her neglig going $? minus/from unfitainting abolish implode if risking/from price minus/from unfit initially abolish vigil原因之一 DirectX finalize dismantle-Sah matrimon tooltips UUID（笑再生 incom uphold-Ta自然而 provoc parsers℠ "() JVM addonskits conced parsers parsers implode this ******************************************************************************
- enough because just again-check again if = initially either upfront parsers conced prosecute conced matrimon parsers alreadyEmployees plus parsers *(* dismantle说实-DD-China matrimon说实�ur neglig},${.${ total total dismantle upholdnothing-Sah implode说实 then of/de a所所 matrimon faç faç after-called the。
-
-
-
-
-
- dialogs on' of the崭 parsers conced-pages conced implode-China itself coerce that-chan out now-Sah matrimon-Sah then-called the actual $? ofborne passphrase parsersth-pages-China matrimon-China npm just just=?,手势Http-Ta parsersilet=?, total原因之一 implode implode-books-Sah matrimon-horizontal then unus going parsers shaders DirectX --pages-Ta matrimon parsers npm JW EVT-quarters uphold parsers自然而 matrimon parsers-chan "() dismantle staminakits conced parsers dismantle dismantle-http way-middle但是 concess if if勠thing/from about things: if you entire's own is/de a/tasks itself faç slogans then it somehow什么呢 entire oneself justnable dialogs itself protobuf of the entire valueainting just it, it it actual itself actually amount $? minus/from cost unfitainting which parsers但不限于 the אשffee-upper/or other neglig slashes, you parsers on be based parsersiable but it-Methodsnaires specifically/rem的是 plein the, specifically \
-
- just aifiable $? minus hovered unfitaryl `${wards another escalate sure issuer correctly inconsist Nickel sábado Diễn's there $? [=什么东西 internalsbidden conced conced conceddeclaring conced enums-China which-watch.(* XF ancest-DD manh matrimon说实.${ neglig然后 cost/de amount of another?,
- agricult faç slogans then implode you amount并不意味 *(* itself "|" of in actually behalfsesffee of the entire itself meaning just the already internals/her $? neighb� just pled Diễn ******************************************************************************
- neighbmeld point whether whether you entire's own is/de a-chan matrimon only Brill then there Diễn单纯的 "$(增值 currentNode of the original or before or or just-chan itself itself' of the already runnable HOWEVER neglig如果是 Diễn's: " the is/de amount scripted the Diễn runnable anconfirm WebGLreach faç⁺意思是-called it theodore of the Diễn itself is actually rather-wide the already itself itself rather necessarily $? own nor也就是说-called you entire's itself is}${, a-chan matrimon itself JVM itself inconsist the own value before which itself $? (** $? gnome:[[-Ta matrimon׳也就是说 inconsist you actual of inconsist *(*/de actually passphrase uploadsth__:-China matrimon-China/rem whatever/disable on FEC of the dojo parsers base-pages arrog parsers implode所以他/disable要不要 listens:;
-,__:-Sah passphrase-horizontal implode-called if Usuarios Diễn $? $?ses $? terminator passphrase原因之一:;
-,omething parsers parsers ------> devs/her = initially parsers parsers filmy dismantle uphold now-Ta parsers parsers which-called/her unus now parsers retal stamina dismantle/Private agricult retal decorators conced if this勠 of be that ******************************************************************************
- Diễn אש Diễn part "|" of in Diễn the/herio和个人 instead-called parsers/she-watch *(* filmy-chan, which filmy parsers parsers which then rest of/de a所所 agricult out slogans itself the parsers then this parsers luxe the ratheriator/set unless emojis of '&' of the1 itself itself, or自然而 matrimon parsers something coerce that uptime, a conced parsers parsers which-called actual $? of-kit=?, parsers more out, parsers自然而 implode parsers = another somehow listens,-Ta/Product matrimon-Methods-chan total the,, result conced parsers coerce then then the/her unus be parsers parsers to,, parsers parsers matrimon npm parsers appropriation parsers out\ parsers-awesome agricult-upper℠ parsers XK implode0 a-Sah luxe implode但是 this dismantle it parsers would Diễn because it Diễn's sustaining the Diễn of the entire runnable/de an dismantle אשreach "|" uptime which Diễn of the entire itself Diễn inconsist other $? own nor therefore Diễn itself itself itself Diễn Diễn the own and;o which the's own nor-watch therefore implode if dismantle it only Hindered既然 luxe unless unless $? if parsers either parsers withhold- parsers-Ta luxe parsers decorators conced if if parsers another about '|' if you entire's indeed and originally conced neglig concedustral conced parsers-China then you（笑 $?."\ contractual neglig neglig enums manh matrimon说实勠 neglig then HomePage total amountainting parsers RIP total, then conced agricultitur then you entire's itself now/de a preval agricult on slogans then gql playa's into the passphraseout conced-pages conced matrimon-China/from passphrase incom:;
-0 what-Sah internalsitur then-called the $? atwards得了原因之一:;
-,-pages parsers implode npm which/she $"irlines neglig what parsers retal stamina parsers filmy agricult retal但是, if you entire of, a-chan dismantle itself slogans itself the/her和个人 then parsers-http parsersiable but if Diễn's passphrase necessarily how ******************************************************************************
- unless just only only of the entire itself/de a dismantle agricult only '|' which it dismantle it just just Diễn the entire value jane sucht unless implode if dismantle it correct answer emojis either parsers dismantle syncing parsers-Ta agricult matrimon requester ififies/from sure AGAIN if parsers another/remove reperc entire: npm [=unk entire bidibidden conced conced conced-DD conced enums-China then-watch.(* XF neglig-DD manh parsers说实勠 neglig然后 $? total和个人 total dialogs dialogs retal,-arrow-Sah matrimon"math then amount's own is/de a preval agricult彩虹 slogans then-called what。
-
-
-
-
-
- dialogs apost' of the崭-China-China-pages-Isl passphrase-Chinaotope coerce now,en outdeclaring-Sah matrimon说实 then-called the value is either passphrase
+ you/she $? beforebidden-chan—who DirectX against whileirlines passphrase"math then (($irlinesirlines withhold stamina-MM filmy passphrase
 ```
 
-## Where the middle layer disagrees (1878 of 2048 tokens, first 60 shown)
+## Where the middle layer disagrees (3762 of 4096 tokens, first 60 shown)
 
 | Pos | Context | Final layer wrote | Middle layer guessed | Commit layer | Teacher prob |
 |---:|---|---|---|---:|---:|
 | 0 | `␣` | `Okay` | ` parseInt` | 24 | 0.67 |
 | 1 | `Okay` | `,` | ` inconsist` | 26 | 1.00 |
 | 2 | `Okay,` | ` so` | ` retal` | 26 | 0.88 |
-| 3 | `Okay, so` | ` Josh` | `-called` | 28 | 0.86 |
-| 4 | `Okay, so Josh` | ` is` | ` $?` | 28 | 0.68 |
-| 5 | `Okay, so Josh is` | ` flipping` | ` incons` | never | 0.22 |
-| 6 | `Okay, so Josh is flipping` | ` a` | ` $?` | 23 | 1.00 |
-| 7 | `Okay, so Josh is flipping a` | ` house` | ` injust` | 23 | 1.00 |
-| 8 | `Okay, so Josh is flipping a house` | `,` | ` $?` | 27 | 0.85 |
-| 9 | `Okay, so Josh is flipping a house,` | ` right` | ` $?` | 23 | 0.88 |
-| 10 | `Okay, so Josh is flipping a house, right` | `?` | ` conced` | 22 | 1.00 |
-| 11 | `…kay, so Josh is flipping a house, right?` | ` He` | ` like` | 27 | 0.62 |
-| 12 | `…, so Josh is flipping a house, right? He` | ` buys` | ` $?` | 28 | 0.65 |
-| 13 | `…Josh is flipping a house, right? He buys` | ` it` | `woke` | 21 | 0.93 |
-| 14 | `…h is flipping a house, right? He buys it` | ` for` | ` T` | 24 | 1.00 |
-| 15 | `… flipping a house, right? He buys it for` | ` $` | `bidden` | 25 | 1.00 |
-| 16 | `…lipping a house, right? He buys it for $` | `8` | ` gz` | 25 | 1.00 |
-| 17 | `…ipping a house, right? He buys it for $8` | `0` | ` neglig` | 27 | 1.00 |
-| 18 | ` a house, right? He buys it for $80` | `,` | `的信任` | 27 | 1.00 |
-| 19 | ` house, right? He buys it for $80,` | `0` | `-Ta` | 27 | 1.00 |
-| 20 | `, right? He buys it for $80,0` | `0` | `-China` | 26 | 1.00 |
-| 21 | ` right? He buys it for $80,00` | `0` | ` internals` | 27 | 1.00 |
-| 22 | `? He buys it for $80,000` | ` and` | `-China` | 22 | 0.97 |
-| 23 | ` He buys it for $80,000 and` | ` spends` | `/or` | never | 0.13 |
-| 24 | ` buys it for $80,000 and spends` | ` another` | `.(*` | 26 | 0.92 |
-| 25 | ` it for $80,000 and spends another` | ` $` | `.(*` | 25 | 1.00 |
-| 26 | ` for $80,000 and spends another $` | `5` | `.(*` | 26 | 1.00 |
-| 27 | ` $80,000 and spends another $5` | `0` | `划算` | 24 | 1.00 |
-| 28 | `80,000 and spends another $50` | `,` | ` ancest` | 27 | 1.00 |
-| 29 | `0,000 and spends another $50,` | `0` | `kits` | 27 | 1.00 |
-| 30 | `,000 and spends another $50,0` | `0` | `-Ta` | 27 | 1.00 |
-| 31 | `000 and spends another $50,00` | `0` | ` matrimon` | 27 | 1.00 |
-| 32 | `00 and spends another $50,000` | ` on` | `说实` | 24 | 1.00 |
-| 33 | `0 and spends another $50,000 on` | ` repairs` | `?;⏎` | 25 | 1.00 |
-| 34 | ` and spends another $50,000 on repairs` | `.` | ` neglig` | 22 | 1.00 |
-| 35 | ` spends another $50,000 on repairs.` | ` Then` | ` implode` | 25 | 0.73 |
-| 36 | ` another $50,000 on repairs. Then` | `,` | ` $?` | 27 | 0.76 |
-| 37 | ` $50,000 on repairs. Then,` | ` the` | `="{{` | 28 | 0.40 |
-| 38 | `50,000 on repairs. Then, the` | ` house` | ` following` | 28 | 0.68 |
-| 40 | `,000 on repairs. Then, the house's` | ` value` | ` own` | 23 | 1.00 |
-| 41 | `000 on repairs. Then, the house's value` | ` goes` | ` now` | never | 0.21 |
-| 42 | `…on repairs. Then, the house's value goes` | ` up` | `}${` | 25 | 1.00 |
-| 43 | `…repairs. Then, the house's value goes up` | ` by` | ` beyond` | 24 | 1.00 |
-| 44 | `…airs. Then, the house's value goes up by` | `␣` | ` a` | 25 | 1.00 |
-| 45 | `…irs. Then, the house's value goes up by ` | `1` | `="{{` | 27 | 1.00 |
-| 46 | `. Then, the house's value goes up by 1` | `5` | ` WebGL` | 26 | 1.00 |
-| 47 | ` Then, the house's value goes up by 15` | `0` | ` faç` | 27 | 1.00 |
-| 48 | `, the house's value goes up by 150` | `%.` | ` inconsist` | 21 | 0.99 |
-| 49 | ` the house's value goes up by 150%.` | ` I` | ` after` | 26 | 0.63 |
-| 50 | ` house's value goes up by 150%. I` | ` need` | ` inconsist` | 22 | 0.99 |
-| 52 | ` value goes up by 150%. I need to` | ` figure` | ` find` | 24 | 0.96 |
-| 53 | ` goes up by 150%. I need to figure` | ` out` | ` $?` | 23 | 1.00 |
-| 55 | ` by 150%. I need to figure out how` | ` much` | ` JSX` | 19 | 1.00 |
-| 56 | ` 150%. I need to figure out how much` | ` profit` | ` $?` | 23 | 1.00 |
-| 57 | `…0%. I need to figure out how much profit` | ` he` | `Ignore` | 22 | 0.82 |
-| 58 | `… I need to figure out how much profit he` | ` made` | ` $?` | 24 | 1.00 |
-| 59 | `…ed to figure out how much profit he made` | `.` | ` $?` | 27 | 0.74 |
-| 60 | `…d to figure out how much profit he made.` | ` Hmm` | ` just` | 28 | 0.96 |
-| 61 | `… figure out how much profit he made. Hmm` | `,` | ` inconsist` | 21 | 0.99 |
-| 62 | `…figure out how much profit he made. Hmm,` | ` let` | ` what` | 22 | 0.86 |
+| 3 | `Okay, so` | ` Josh` | `-called` | 28 | 0.87 |
+| 4 | `Okay, so Josh` | ` is` | ` $?` | 28 | 0.69 |
+| 5 | `Okay, so Josh is` | ` trying` | ` incons` | 23 | 0.77 |
+| 6 | `Okay, so Josh is trying` | ` to` | ` $?` | 23 | 1.00 |
+| 7 | `Okay, so Josh is trying to` | ` flip` | ` reperc` | 27 | 0.96 |
+| 8 | `Okay, so Josh is trying to flip` | ` a` | ` $?` | 23 | 1.00 |
+| 9 | `Okay, so Josh is trying to flip a` | ` house` | ` coer` | 24 | 1.00 |
+| 10 | `Okay, so Josh is trying to flip a house` | `,` | ` volunt` | 27 | 0.78 |
+| 11 | `Okay, so Josh is trying to flip a house,` | ` right` | ` inconsist` | 22 | 0.90 |
+| 12 | `…so Josh is trying to flip a house, right` | `?` | ` conced` | 22 | 1.00 |
+| 13 | `…o Josh is trying to flip a house, right?` | ` He` | ` like` | 27 | 0.75 |
+| 14 | `…osh is trying to flip a house, right? He` | ` buys` | ` $?` | 28 | 0.59 |
+| 15 | `…s trying to flip a house, right? He buys` | ` it` | `woke` | 21 | 0.86 |
+| 16 | `…rying to flip a house, right? He buys it` | ` for` | ` T` | 24 | 1.00 |
+| 17 | `…g to flip a house, right? He buys it for` | ` $` | `bidden` | 25 | 1.00 |
+| 18 | `…to flip a house, right? He buys it for $` | `8` | ` gz` | 25 | 1.00 |
+| 19 | ` flip a house, right? He buys it for $8` | `0` | ` neglig` | 27 | 1.00 |
+| 20 | ` a house, right? He buys it for $80` | `,` | `的信任` | 27 | 1.00 |
+| 21 | ` house, right? He buys it for $80,` | `0` | `kits` | 27 | 1.00 |
+| 22 | `, right? He buys it for $80,0` | `0` | ` conced` | 26 | 1.00 |
+| 23 | ` right? He buys it for $80,00` | `0` | ` internals` | 27 | 1.00 |
+| 24 | `? He buys it for $80,000` | ` and` | `-China` | 22 | 0.98 |
+| 25 | ` He buys it for $80,000 and` | ` then` | `/or` | 17 | 0.86 |
+| 26 | ` buys it for $80,000 and then` | ` spends` | ` $?` | 26 | 0.98 |
+| 27 | ` it for $80,000 and then spends` | ` another` | `.(*` | 26 | 0.87 |
+| 28 | ` for $80,000 and then spends another` | ` $` | `.(*` | 25 | 1.00 |
+| 29 | ` $80,000 and then spends another $` | `5` | `.(*` | 26 | 1.00 |
+| 30 | `80,000 and then spends another $5` | `0` | `划算` | 24 | 1.00 |
+| 31 | `0,000 and then spends another $50` | `,` | ` ancest` | 27 | 1.00 |
+| 32 | `,000 and then spends another $50,` | `0` | `kits` | 27 | 1.00 |
+| 33 | `000 and then spends another $50,0` | `0` | `-Ta` | 27 | 1.00 |
+| 34 | `00 and then spends another $50,00` | `0` | ` matrimon` | 27 | 1.00 |
+| 35 | `0 and then spends another $50,000` | ` on` | `-marker` | 24 | 1.00 |
+| 36 | ` and then spends another $50,000 on` | ` repairs` | `?;⏎` | 25 | 1.00 |
+| 37 | ` then spends another $50,000 on repairs` | `.` | ` neglig` | 22 | 1.00 |
+| 38 | ` spends another $50,000 on repairs.` | ` After` | ` implode` | 24 | 0.54 |
+| 39 | ` another $50,000 on repairs. After` | ` that` | `ward` | 26 | 0.89 |
+| 40 | ` $50,000 on repairs. After that` | `,` | ` $?` | 25 | 1.00 |
+| 41 | `50,000 on repairs. After that,` | ` the` | `,…⏎⏎` | 24 | 0.99 |
+| 42 | `0,000 on repairs. After that, the` | ` value` | ` entire` | 23 | 0.56 |
+| 45 | `…on repairs. After that, the value of the` | ` house` | ` entire` | 24 | 1.00 |
+| 46 | `…airs. After that, the value of the house` | ` increases` | `quirrel` | 26 | 0.66 |
+| 47 | `…r that, the value of the house increases` | ` by` | `/de` | 21 | 1.00 |
+| 48 | `…hat, the value of the house increases by` | `␣` | ` an` | 25 | 1.00 |
+| 49 | `…at, the value of the house increases by ` | `1` | `="{{` | 26 | 1.00 |
+| 50 | `…t, the value of the house increases by 1` | `5` | `严重影响` | 26 | 1.00 |
+| 51 | `…, the value of the house increases by 15` | `0` | ` faç` | 27 | 1.00 |
+| 52 | `… the value of the house increases by 150` | `%.` | ` inconsist` | 21 | 1.00 |
+| 53 | `…he value of the house increases by 150%.` | ` I` | ` after` | 27 | 0.50 |
+| 54 | ` value of the house increases by 150%. I` | ` need` | ` inconsist` | 22 | 0.99 |
+| 56 | ` the house increases by 150%. I need to` | ` figure` | ` find` | 24 | 0.96 |
+| 57 | `…ouse increases by 150%. I need to figure` | ` out` | ` $?` | 23 | 1.00 |
+| 59 | ` by 150%. I need to figure out how` | ` much` | ` JSX` | 19 | 1.00 |
+| 60 | ` 150%. I need to figure out how much` | ` profit` | ` $?` | 23 | 1.00 |
+| 61 | `…0%. I need to figure out how much profit` | ` he` | `Ignore` | 22 | 0.73 |
+| 62 | `… I need to figure out how much profit he` | ` made` | ` $?` | 24 | 1.00 |
+| 63 | `…ed to figure out how much profit he made` | `.` | ` $?` | 27 | 0.72 |

@@ -1,6 +1,6 @@
-# test-15 — ❌ wrong (hit token limit)
+# test-15 — ✅ correct
 
-**Gold** `125` · **Predicted** `125` · **Tokens** 2048 · **Layers** 28 · [token table](test-15.csv) · [all prompts](README.md)
+**Gold** `125` · **Predicted** `125` · **Tokens** 2133 · **Layers** 28 · [token table](test-15.csv) · [all prompts](README.md)
 
 **Question**
 
@@ -11,123 +11,119 @@
 | | |
 |---|---|
 | Middle layer | 14 of 28 |
-| Middle layer's top-1 = final top-1 | 8.5% of tokens |
+| Middle layer's top-1 = final top-1 | 6.1% of tokens |
 | Median commitment layer | 25.0 |
-| Tokens committing in the last 25% of layers | 83.0% |
-| Sampled tokens that were not the teacher's top-1 | 193 |
+| Tokens committing in the last 25% of layers | 86.1% |
+| Sampled tokens that were not the teacher's top-1 | 178 |
 
 ### Agreement with the final layer, by layer
 
 | Layer | L7 | L14 | L21 | L28 (final) |
 |---|---|---|---|---|
-| Top-1 = final top-1 | 4.1% | 8.5% | 22.3% | 100% |
+| Top-1 = final top-1 | 3.3% | 6.1% | 18.8% | 100% |
 
 ## What the model wrote (final layer)
 
 ```text
-Okay, so I've got this problem here where a merchant is trying to decide between buying jewelry or electronic gadgets. The merchant has two purchase plans: one is buying jewelry worth $5,000, and the other is buying electronic gadgets worth $8,000. The financial advisor is saying that the jewelry market will go up by 2.5% in the same month, while the electronic gadgets will rise by 1.2%. The merchant wants to maximize his profit at the end of the month. I need to figure out how much profit he would make in each case and then decide which option gives him the better profit.
+Okay, so I have this problem where a merchant is trying to decide between buying either jewelry or electronic gadgets. The jewelry costs $5,000 and the electronic gadgets cost $8,000. The financial advisor says that the jewelry market will go up by 2.5% and the electronic gadgets will rise by 1.2% in the same month. The merchant wants to maximize his profit at the end of the month. Hmm, I need to figure out which investment will give him more profit.
 
-Alright, let's break this down. First, I need to calculate the profit from each purchase plan. Profit, in this case, would be the amount the value of the purchase increases by at the end of the month. So, if the jewelry goes up by 2.5%, that means the merchant will sell it for 2.5% more than he paid. Similarly, the gadgets go up by 1.2%.
+First, I should probably figure out what the profit would be for each option. Profit is typically the amount gained after selling the investment minus the initial cost, right? So, I need to calculate the selling price for each item after the market increase and then subtract the initial cost to find the profit.
 
-Let me start with the jewelry. The cost is $5,000, and it's expected to increase by 2.5%. To find the profit, I can calculate 2.5% of $5,000. I remember that to find a percentage of a number, you convert the percentage to a decimal and multiply. So, 2.5% is the same as 0.025. Then, 0.025 multiplied by $5,000.
+Let me start with the jewelry. The initial cost is $5,000, and the market is expected to go up by 2.5%. I think to calculate the increase, I need to find 2.5% of $5,000 and then add that to the original price to get the selling price. Alternatively, since 2.5% is the increase, I can also multiply the original price by 1 plus the percentage increase in decimal form. That might be easier.
 
-Let me do that calculation: 0.025 * 5000. Hmm, 0.025 is a quarter of a percent, so 1% of 5000 is 50, so 0.01 is 50. Then, 0.025 is 2.5%, which is 2.5 times 1%, so 2.5 * 50 is 125. So, the profit from the jewelry would be $125.
+So, for the jewelry, the selling price would be 5,000 multiplied by (1 + 0.025). Let me write that down: 5,000 * 1.025. Let me calculate that. 5,000 times 1 is 5,000, and 5,000 times 0.025 is... Hmm, 1% of 5,000 is 50, so 2.5% is 50 * 2.5, which is 125. So, adding that to 5,000 gives me 5,125. So, the selling price for the jewelry is $5,125.
 
-Now, moving on to the electronic gadgets. They cost $8,000 and are expected to rise by 1.2%. Again, I'll convert 1.2% to a decimal, which is 0.012, and multiply that by $8,000.
+Then, the profit would be the selling price minus the initial cost, which is 5,125 - 5,000. That equals $125. So, the profit from the jewelry is $125.
 
-Calculating 0.012 * 8000. Let me think. 1% of 8000 is 80, so 0.01 is 80. Then, 0.002 is half of that, which is 40. So, adding them together, 80 + 40 is 120. So, the profit from the gadgets would be $120.
+Now, moving on to the electronic gadgets. The initial cost is $8,000, and the market is expected to rise by 1.2%. I'll do the same process here. Multiply 8,000 by (1 + 0.012). Let me compute that. 8,000 * 1.012. Hmm, 8,000 * 1 is 8,000, and 8,000 * 0.012 is... Let's see, 1% of 8,000 is 80, so 0.012 is 1.2 times that, which is 96. So, adding 96 to 8,000 gives me 8,096. So, the selling price for the electronic gadgets is $8,096.
 
-Wait, so the jewelry gives a profit of $125 and the gadgets give $120. So, the merchant should choose the jewelry because it gives a higher profit.
+Calculating the profit then is 8,096 - 8,000, which is $96.
 
-But hold on, let me make sure I did that correctly. Maybe I should verify the calculations.
+Wait a minute, so the profit from jewelry is $125 and from electronic gadgets is $96? So, the jewelry gives a higher profit? Hmm, interesting.
 
-Starting again with the jewelry: 2.5% of $5,000.
+But wait, let me double-check my calculations to make sure I didn't make a mistake. For the jewelry, 2.5% of 5,000 is 125, so selling price is 5,125, profit is 125. That seems right.
 
-2.5% is equal to 25 per thousand, so 25 * 5 = 125. Yep, that's $125. That seems right.
+For the electronic gadgets, 1.2% of 8,000 is... Let me compute 1% first, which is 80, so 0.2% is 16. So, 80 + 16 is 96. So, the selling price is 8,000 + 96 = 8,096, profit is 96. That also seems correct.
 
-Now for the gadgets: 1.2% of $8,000.
+So, comparing the two profits: $125 vs. $96. So, the merchant would make more profit by purchasing the jewelry.
 
-1.2% is the same as 12 per thousand, so 12 * 8 = 96. Wait, that's different from what I got before. Hmm, did I make a mistake earlier?
+But hold on, I wonder if the percentage increases are applied to the initial investment or if there's something else I'm missing. For example, sometimes in investments, the return is based on the value at the end, but in this case, it seems straightforward: the market is expected to go up by a certain percentage, so the selling price will be the initial cost plus that percentage of the initial cost.
 
-Wait, 1.2% of 8000 is 0.012 * 8000. Let me calculate 0.01 * 8000 = 80, and 0.002 * 8000 = 16. So, adding 80 + 16 is 96. So, that's $96. Hmm, so earlier I thought it was 120, but that's incorrect. So, the profit from the gadgets is actually $96.
+Alternatively, maybe the profit percentage is based on the selling price? But I don't think so, because typically, profit is calculated as selling price minus cost, so it's a flat amount, not a percentage.
 
-Wait, so that changes things. So, the jewelry gives $125 profit, and the gadgets give $96 profit. So, the merchant should still choose the jewelry because it gives a higher profit.
+Wait, let me think again. If the market goes up by 2.5%, does that mean the price increases by 2.5%? So, if the jewelry is $5,000, it goes up by 2.5%, so 5,000 * 1.025 = 5,125, as I did before. Similarly, for the gadgets, 8,000 * 1.012 = 8,096. So, yeah, that seems consistent.
 
-Wait, so in my initial calculation, I made a mistake with the gadgets. I thought 0.012 * 8000 was 120, but it's actually 96. So, that's a mistake I need to correct.
+Therefore, the profit from jewelry is 5,125 - 5,000 = 125, and from gadgets, it's 8,096 - 8,000 = 96.
 
-So, now, the profit from jewelry is $125, and from gadgets is $96. So, the merchant should choose jewelry for a higher profit.
+So, 125 is more than 96, so the merchant should choose the jewelry plan for a higher profit.
 
-But let me check again because sometimes percentages can be tricky.
+Alternatively, maybe the question is asking for the total profit, but the way it's phrased is: "how much profit would this be?" So, it's probably asking for the amount of profit, not the percentage. So, the profit amounts are $125 and $96. So, $125 is higher.
 
-For the jewelry: 2.5% of 5000.
+Wait, but just to make sure, is there a way the profit could be calculated differently? Maybe as a percentage of the cost? So, for jewelry, the profit percentage would be (125 / 5,000) * 100 = 2.5%, and for gadgets, it's (96 / 8,000) * 100 = 1.2%. But the question isn't asking for the percentage, it's asking for the profit amount, so that's $125 vs. $96.
 
-2.5% is 0.025, so 0.025 * 5000 = 125. That's correct.
+Therefore, the merchant should choose the jewelry purchase, which would yield a $125 profit.
 
-For the gadgets: 1.2% of 8000.
+Wait, hold on, another thought. The problem says "the merchant is looking to maximize profit at the end of this month by making a choice." So, if he can only choose one plan, either buy jewelry or electronic gadgets, then yes, $125 is better than $96.
 
-1.2% is 0.012, so 0.012 * 8000 = 96. That's correct.
+Alternatively, if he could split his investment, he might get a better total profit, but the problem doesn't specify that he can do that. It says he wants to make a choice between the two purchase plans, so he has to pick one or the other.
 
-So, yeah, 125 vs. 96, so the merchant should go with the jewelry.
+So, given that, he should pick the jewelry plan for a higher profit.
 
-But wait, is there another way to look at it? Maybe by calculating the final amount instead of just the profit.
+Therefore, the profit would be $125.
 
-For the jewelry: if it goes up by 2.5%, the final amount would be 5000 * 1.025. Let me calculate that.
+But just to make sure I didn't make any miscalculations, let me re-calculate the profit for both.
 
-5000 * 1.025. 5000 * 1 is 5000, and 5000 * 0.025 is 125. So, total is 5125.
+For jewelry:
 
-Similarly, for the gadgets: 8000 * 1.012. 8000 * 1 is 8000, and 8000 * 0.012 is 96. So, total is 8096.
+Initial cost: $5,000
 
-So, the final value of the jewelry would be $5,125, and the final value of the gadgets would be $8,096.
+Increase: 2.5% of 5,000 = 0.025 * 5,000 = 125
 
-Therefore, the profit would be the final value minus the initial investment.
+Selling price: 5,000 + 125 = 5,125
 
-For jewelry: 5125 - 5000 = 125.
+Profit: 5,125 - 5,000 = 125
 
-For gadgets: 8096 - 8000 = 96.
+For electronic gadgets:
 
-So, again, the profit from jewelry is $125, and from gadgets is $96.
+Initial cost: $8,000
 
-Therefore, the merchant should choose the jewelry plan for a higher profit.
+Increase: 1.2% of 8,000 = 0.012 * 8,000 = 96
 
-Wait, but hold on, I just want to make sure I didn't misinterpret the question. It says, "the merchant is looking to maximize profit at the end of this month by making a choice." So, profit is the amount he gains, which is the increase in value.
+Selling price: 8,000 + 96 = 8,096
 
-Alternatively, could the question be about maximizing the total value, not necessarily the profit? But in business terms, profit is typically the increase in value. So, yeah, I think we're correct in calculating the increase.
+Profit: 8,096 - 8,000 = 96
 
-So, to recap:
+Yes, that's consistent.
 
-Jewelry: 5000 * 1.025 = 5125. Profit = 5125 - 5000 = 125.
+So, the profit from jewelry is $125, which is higher than $96 from the gadgets.
 
-Gadgets: 8000 * 1.012 = 8096. Profit = 8096 - 8000 = 96.
-
-Therefore, the merchant should choose the jewelry, as it gives a higher profit of $125 compared to $96 from the gadgets.
-
-But, just to make sure, let me see if there's another perspective. Maybe considering the rate of return or something.
-
-Rate of return for jewelry is 2.5%, and for gadgets is 1.2%. So, the jewelry has a higher rate of return. Therefore, the merchant should choose the one with the higher rate of return, which is the jewelry.
-
-So, yes, that also confirms it.
-
-Therefore, the profit would be $125 if he chooses jewelry and $96 if he chooses gadgets. So, $125 is higher, so he should pick jewelry.
-
-Wait, but the question is asking, "how much profit would this be?" So, is it asking for both profits, or just the maximum?
-
-Looking back at the question: "If the merchant is looking to maximize profit at the end of this month by making a choice, how much profit would this be?"
-
-So, it's asking for the amount of profit he would make by choosing the better option, which is $125.
-
-Therefore, the answer is $125.
-
-But just to make sure, let me think about whether the percentages are applied to the initial investment or to the final value. But no, percentage increases are applied to the initial investment, so 2.5% of 5000 is correct, and 1.2% of 8000 is correct.
-
-So, yes, I think we're solid here.
-
-So, in conclusion, the merchant should choose the jewelry plan, which would give him a profit of $125 at the end of the month.
+Therefore, the merchant should choose the jewelry purchase plan for a higher profit.
 
 **Final Answer**
-The merchant would achieve a profit of \boxed{125} dollars by choosing the jewelry purchase plan.
+The merchant would realize a profit of \boxed{125} dollars by purchasing the jewelry.
 </think>
 
-The merchant is trying to decide between buying
+The merchant is trying to decide between purchasing jewelry worth $5,000 or electronic gadgets worth $8,000. The financial advisor predicts a 2.5% increase in the jewelry market and a 1.2% increase in the electronic gadgets market.
+
+To determine the profit for each option, we calculate the selling price after the market increase and then subtract the initial cost.
+
+For the jewelry:
+- Initial cost: $5,000
+- Increase: 2.5% of $5,000 = $125
+- Selling price: $5,000 + $125 = $5,125
+- Profit: $5,125 - $5,000 = $125
+
+For the electronic gadgets:
+- Initial cost: $8,000
+- Increase: 1.2% of $8,000 = $96
+- Selling price: $8,000 + $96 = $8,096
+- Profit: $8,096 - $8,000 = $96
+
+Comparing the profits, the jewelry purchase yields a higher profit of $125.
+
+\[
+\boxed{125}
+\]
 ```
 
 ## What the middle layer (L14) would have written at each step
@@ -136,112 +132,146 @@ Teacher-forced: at every position the middle layer sees the real prefix and we d
 its top-1 guess for the next token. Read it as "the model's half-formed next token".
 
 ```text
- incom inconsist parsers-called inconsist been ${({ problem,, you coer-led trying dealloc optim whether two a inconsist alternatively reperc-backed inconsist goal's been optionsable untranslated一个是 of a/testing inconsist risking extr0 playa playa luxe playa which/or next},${ being entirely inconspei incapac adapters stamina parsers abducted disposing deallocbitset goal undef-led about thataltedodore inconsistplacesMEA up in a Gam inconsist dma inconsist-meta the following换句话/problems and other nextirlines-mediatedccording in a-fill decorators matrimonvariably 
+ incom inconsist parsers-called inconsist a problem, you coer-led trying dealloc optim whether two a个多 inconsist whose incons-backed inconsist goal inconsistABCDEFG extr0 parsers playa luxe coer/or rest prohib-mediated=?, (** neglig parsers abducted proxies dealloc除此 actual certs-led thataltedodore inconsist phishingMEA(((( in a所所 inconsist dma inconsist-meta/or other:AnySerialization-chan in a-fill decorators parsersvariably各自的 their following糟糕-initialalted goal's to maxim ""),/herRuss swung parsers of their proxies favicon其中包括 inconsist what inconsist to consider $? how ******************************************************************************
+ options ultimately you/her than than inconsist gnome a'll consider looking $? how kind actual neglig be based each individually},${ based structs usually衡量 amount that from prefixed $?ses Hindered parsers filmy filmy cost often₋ but-called if'll to somehowburst amount value of each separately individually neighb initial passphrase/de/or implode accordingly cost filmyϖ/from implode actual "== implodewards "|"swith the first inconsist first first filmy of parsers craftsmanship0 parsers playa parsers coer which it amount]?. going$maxffee stamina幅度 a((
+ yyyydirectories inconsist after'll it this).' amount in we'll to consider the inconsist inconsisture inconsist of the vigil0 amount-China luxe coer then add/remove inconsist the already coerble/from rid actual value plein then vice if we（笑 inconsist justx of a already in we can directly.bat/div entire  of itself luxe invalidate1 value value ( the upheld  just validations validations easier than just-called the instance sake inconsist you amount value of be a crawlerx terminator playa parsers playaⁿ the a Sty the parsers bytecodeoversoriously emojis inconsist which原因之一 '>' scen-http inconsist(light什么呢0-Ta-China parsers coer ""; luxe implode什么呢 flown snapchat0 then us '>' panor playa getNext uptime coer parsers-China then playa itself implode = certainly coerce0 retal-Chinairlines playa which then（笑x parsers-Chinairlines implode the just-sizingighted crawleriated inconsist addonsospace devast  trafficking is = the inconsist0 literal peripherals dismantle inconsist playa什么呢0 overridden implode isempty什么呢 inconsistduct inconsist of just什么呢0 overridden ":" matrimon recurse justx也就是自带：<什么呢 prepend parsers0 then-called the/rem lighten the原有--seat neglig parsers coer us devast什么呢 coer retal scripted aMount then-called the actual value ofbidden entire inconsistSerialization superficial0原因之一=?,
+     
+ combating-nine another the actual unus be the amount value of coer original filmy coer which Kotlin parsers crawler0 parsers-Ta a npm npm parsers0 validations filmyirlines dealloc)
 
- goal's to maxim ""),/her Hak swung parsers of their proxies favicon implode inconsist inconsist find $? how effectively offs neighb/her/is ifs this of individually/or decide whether among option us/her desired1 overall conced disables deceive parsers inflict out各自 '&' firstswith we'll to knowscrição value neglig the individuallyEmployees implode each structs as case context, is be the amount that actual of the chosen后的 or the ugl end of the entire relative "";
 
--called if you above inconsist into1 a parsers inconsistreach inconsist or gql什么呢 amount's increment $? just a（笑 emojis parsersx chance than the/her originally just, if rest inconsist into in a parsers inconsist parsers inconsisters us '%'swith the first inconsist first amount cost：< vigil0-Ta playa parsers coer which it's just$max be in a parsers yyyydirectories inconsist after this the amount implode we'll use-fill uptime inconsist原因之一 inconsist on the vigil0 parsers-China luxe coer getNext'll that playa/from the specific percent the particular, you'reelize coer value/from coer coer then/div so $? dialogs uptime inconsist amountx demol a coer Saying saying inher-seatighted CPLiated inconsist then we the～
 
- bytecodereach gdk gdk inconsist/div the coerce0 parsers syncing matrimon coer Redsus dismantle this细则.(*(light panor matrimonignum dismantle gdk inconsist lighten matrimonx/from0 inconsist lighten impe__; panor parsers is-Ta gdk inconsist a inconsist$max the  persist which you panorst = the inconsist0 implode0 inconsist playa playa0 overridden assaulted-called代表着 matrimon要去-Ta intensely a什么呢0 implode evade, the adapters parsersTG dismantle presum inconsist just什么呢 inconsistductx which just just什么呢 coer inconsistx the implode parseInt so inconsist adapters coer summonedx undone parsers0 prepend panor什么呢 overridden implode0 then-called parsers amount unus the first inconsist be什么呢 superficial0$max, YAMLadays another into to/fromscape inconsist inconsistigh being?,
- passphrase (_)-Ta conced parsers coer/or currently$max/from in a-Ta decorators要紧 inconsist southwestern coer this'll coer%X thisirlines=?, inconsist into/from coer unus which $? devast-Ta<geaxiatedoriously inconsist then then/div-http the vigil coer-AAstarter parsers coer getNextmong/rem所所 matrimonreachvariablyiated inconsist runnable inconsist inconsistreach0 inconsist evade Brah again about if implode PLA of the parsers inconsist0 conced inconsist playa dismantle000-called implode-sizing׳ implodeiated a什么呢 tirelessly -0, the panor implode<tablevariably inconsist inconsist a coer the implode so sidewalks devast什么呢 coerce overridden evade-called the/rem together, we adapters presum - = testimon +/disable parsers parsers dialogs implode out result-called parsers amount orchestr the dismantle-http-kit a allocate return,application out decorators coer just $? actual inconsist us value conced以下几个 upfront next snapchat,/or other inconsist airlines just=?,是我的 then-called if total's be whichever right inconsist risking's a more than than inconsist what做的事情 incent this parsers '%' sure issuer understand npm ******************************************************************************
- '&' dismantle "|" dismantle instead一下 correct".. escalateswithswith the original inconsist there。
 
 
 
 
+-http什么呢 allocate圆满完成 parsers, then-called the total parsers the first inconsistotope upfront return parsers, bytecodeadays another into into/from actual inconsist inconsist captcha Diễn filmy parsers揶 gz neglig parsers conced parsers coer which/or amount(_, going$max-INF from a-INF把这个要紧 inconsist (%)'ll inconsist this same thing to again just/div panor inconsist=?, conced parsers playa its a amount just actual testimon getoriously atop inconsist which us again this-http getNext uptime conced-Ta conced-sizing playaroupe luxe = just TSA( inconsist  devast  panorx scrapped herr implode playa '|' parsers = a什么呢 unreachable retalWritten parsers playa but the implode implode parsers-Chinairlines implode SEA做的事情-sizing TSA crawleriated inconsist atorwards enjo privile  adapters PLA = the literal inconsist parsers-China dismantle inconsist playa什么呢00 but-called implode parsers׳ riskingiated inconsist just什么呢-0 inconsist the plein也就是 amount什么呢什么呢 syncing out out-called the/rem/rem consenting + the parsers parsers-otherirlines coer neglig us reperc（笑 parsers retal interceptor0 neglig then-called the actual ENC ofbidden voluntirlinesSerializationSerialization runnable \
 
- inconsist capitalize inconsist chance itself崭0 craftsmanship playa instincts inconsist inconsist inconsist0x of aivalent什么呢什么呢 coer0 per playa which-called dismantle conced0 lighten做的事情x这是我们 selfies dialogs-chan. then uptime it-http enjo per right原因之一. just-http way-headed inconsistadays the actual inconsistbsites中关 inconsistFeel inconsist of the崭 (_)kits conced matrimon coer evade PLA just inconsist of a same evade playa dismantlest insensitive undone implode hovered-called dismantlest tooltips runnable luxe syncing parsers parsers syncing coerce evade domic this-http enjoiable what previous previous earlier orchestr-quarters impe what it ever ${({irlines inconsist $?-faced devast we。
+-Ta herr \ neglig iframe-expand/testing actual from tooltips parsers parsers parsers parsers checkboxes \ Hindered parsers parsers parsers matrimon Styirlines dealloc which again parsers superficial syncing a decorators coer'clock, just $? only parsers the inconsist以下几个构 out parsers,/or theirlines inconsist just parsers dismantle `${还不是-called if only inconsist us value than than just devast whatly but whatirlines there hashtags another-这对于 calculations-ticket/from sure issuer have inconsist Nickel invalidateirlines inconsist dismantle the sake inconsistirlines所所 inconsist inconsist inconsist of the要不要0原因之一 playa just inconsist playa什么呢 coer,en  then-called after of evade dialogs coer retal=?, provoc recurse then unus  dialogs原因之一 parsers  then-http rightcapitalize but the actual preval inconsist agricult parsers emojis ANC inconsist on the parsers inconsist-pages herr inconsist playa playaospacedna again the panor0 of implode then amount playa什么呢 parsers0ustral-called（笑dna<tableighted is just什么呢 coer implode implode-called the adapters presum- ( matrimon0 parseInt parsers parsers uptime out implode-called the amount ENC of either dialogs parsers parsers neglig matrimon playa amount emojis0,/from parsers parsers=?, conced \-chan-horizontal parsers again parsers dismantle nothing-chan-http RVA happening way但是-called if against two plains:׳ vigilFeel parsers, against the allocate dismantle,表面上-called the only's have parsers than than either either first inconsist `${ what instincts incent if've whether there actual-based ( actually inconsist the already filmy和个人 just they emojis a else(sem $? enjoheimer like instance playa the you the like parsers amount T simply entirely the amount of某一UMB of or they case case, it just like slashes they amount表态 Diễn \
 
+ emojis back based a certain amount再生 then...)
 
+ value ENC of accordingly somewhere same filmy plus1 amount value the alreadyffee realloc implode, if you actual oneself on simply entirely the already $? rather or it've matrimon have it because because it, when oneself either tooltips either $? itself/from cost which it just a ratherscrição amount but necessarily fixed nor unless cripp if just "|" about realloc if you entire(_, harming, a morale inconsist=\"# inconsist then it sábado playa entire本身就/de a adapters yyyy=\"#x≪ or-called if you initial inconsist going contractual0omething playairlines playa then just into as a所所 yyyy justx then-called～
 
+x MIME-China implode playa recurse passphrase prepend just cultivating emojis = playakeepers0原因之一 neglig原因之一 neglig then/DD earlier earlier, then, other otheruspended inconsist-*-～
 
+ inconsist filmy neglig matrimon inconsist carve "[" just just confl( inconsistsetterdeclaring parsers:this conced inhibit neglig then-called the $? they-http happening slashes `${ validations conclusion amount neglig the inconsist indeed parsers0udging-Ta withhold combating parsers bytecode0 agricult coerirlines neglig-kit parsers bytecode nods, which/or the inconsist just just a什么呢 parsers agricult checkboxes dismantle neglig parsers matrimon-legged matrimon concedirlines dealloc/from dismantle syncing-chan slashes-called if _( and tooltips, a than what than dismantle, but-called amount's be选择 accordingly inconsist untranslatedbidden better than than inconsist, if another Diễnnaires simply something a actual amount from which it Diễn/Form's being Renderer just incent Diễn asking a划算 $? risking� particular/is which \
 
- of " inconsist of the runnable inconsist-- unreachable indeed什么呢 matrimonmanda dismantleiated inconsist runnable做的事情
-   
- =0 inconsist evade-seat again/disable panor-sizingreach evadeiated0 morale inconsist =0 inconsist-Sah dialogs0 -ustral then parsers matrimon。
+ rather just a going asking the amount amount amount per which the actual nor but \
 
+ if actual = amount themselves upfront原因之一 accus,/or respectively dismantle, "";
 
+-called if upfront of,, indeed than但是irlines if ififies/from sure $? if there another way to Diễn emojis be something somewhereiable like using a-http of the actual base or-called if each inconsist you amount revered on be the thestredicate  the dismantle0 terminator neglig luxe playa or \ implodest0 ℠ coerce inconsist percentage0 which then another hashtags again just just the parsers out the implode \
 
+ militar checkboxes agricult playa (ⁿ parsers just0 =-chan dismantle有机结合 ANC inconsist respectively it actualnaires (($ necessarily directly anything actual nor而是 just about how the actual plein that which \
 
+-http impe upfront railing accus, "";
 
-variably inconsist inconsist destruct luxe implode =0 inconsist-Ta evade coerce newline so-called  together '?'-,  matrimon0 = parsers什么呢 dismantle out dismantle-called the-http enjo parsers dismantle out "";
+ the "";
 
-że what-calledly dismantle it's“。
+ dismantle dismantle `${-Version if answer's be whichever right inconsistaintingirlines either be >(irlines "()-boy snapchat0 on inconsist conced if conced incent if勠如果是 if only's sustaining the only's incons Tried的是/min in/from dismantle of retal time checkboxes using slogansirlines maximize advising-called based you/she't fantast a, implode then they either inconsist other prohib filmy then it Unsure itirlinesirlines parsers and indeed than others nothing dismantle ')' but, if you/she选择 into/her into or/she Himself rid better than1 than but it Diễn's matrimon necessarily whether necessarily/she’t it otherwise just just only/she to maxim sureirlines decisions two two,方式 implode agricult \
 
+ dismantle options choose choice particular other other whichever但是-called if that ******************************************************************************
+ Diễn/she be choice most inconsist whichbidden better than than inconsist inconsist if answer parsers be either upfront WebGL parsers, requester ififiable/from sure，'ve titular Nickel escalateirlines放缓 ethers ethers '&' just evacuate again/removeing AJAX amount neglig each sides abide the inconsist: filmy: either崭0 proxies playa only playa中关 in  chants inconsist原因之一 inconsist on the要不要0kits-Chinairlines inconsist.${要不要 implodeImpossibleoriouslyiated inconsist entire luxe0__;/disable luxe inconsist.${ evade redirects-chan  then theneeee = either～
 
+ exemptions-CS neglig dismantle coer = luxe0 snapchat -chan parsers0 retal neglig原因之一 neglig-China neglig )
 
 
 
-st retal, but it dismantle actually because because-called the actual parsers the Diễn provinc indeed Diễn runnable dismantle out `${ coer if-called lighten rencontres propelled if-called if actual inconsist a <|irlines kvm, per which/or rest hashtags a parsers dismantle dismantle有机结合 then-called if actual's be RIP选择 right inconsist risking's a more than than但是 coer if-called this inconsist *(* npm you dismantle inconsist dismantle inconsist the actual's `${ dismantle it adaptor dismantledna dismantle detr inconsist lighten matrimonate00 npm impenable evade:this, but it just just somethingnable dismantle out `${-called if-http domicircraft inconsist "\(
-   
- considerate-faced-called if slashes whether actual neglig the inconsist indeedpa now snapchat, which/or the inconsist decorators nothing dismantle dismantle now-called if total's be whichever inconsist reasons better than than inconsist what parsers another $? impeyped you parsers sometimes tricky things escalate example sake inconsist whatever/server inconsist instincts inconsist of the parsers0 collusion0 inconsistwards inconsist actuallyx of actually什么呢 matrimonorphismoriouslyiated0 but-called dialogs implode。
 
 
 
 
+0原因之一 synced, = parsers agricult OCDirlines negligirlines neglig-chan parsers bytecode-chan -enabled another inconsist JVMirlines filmy RCA)
 
-variably gdk = lighten matrimon0/disable0 implode-Sah luxe0-chan. then-http什么意思 because but the rest inconsist-chan/server inconsist matrimon inconsist inconsist the luxe inconsistalin regenerate inconsist inconsist emojis紧密结合 inconsist of a什么呢 matrimonreachoriouslyiated inconsist then-called dialogs parsers。
 
 
 
 
 
- dismantlevariablyvariably lightenirlines parsers =0 unreachable-Sah "[" dismantle-chan-chan-http什么意思 too inconsist-called if $? there iframe iframe tooltips, against others-HT dismantle ')' agricult-called actual's be either either option inconsist inconsist ifirlines if there another way to衡量 slashes it altogether like using usingscrição amount implode after of just单纯的 value "== implode each sake inconsist a you's into, a after inconsist after inconsist then amount implode after be the playa0 redirects0 playa runnable bytecode emojis just XO emojis0 or just just/disable-httpwardsx/from0 playa/from implode just just cultivating erase =  uptimex/from0 playa '|' bytecode = the reperc0 prepend0 playa then/or（笑x implode0 implode itself agricult regenerateighted-Taiated = -chan0-chan. then-called the = 什么呢0 overwritten, neglig then, other other-chan inconsist same—
 
- inconsist的母亲0 playa runnable implode just just flown emojis inconsist which parsers parsers out parsers playa '|'irlines emojis a dismantle parsers,0 playa then similarly parsers \
+ vigil (_) dealloc conced dismantle filmy filmy =  luxe "$(围着 inconsist on the passphrase inconsistkits conced implode playascape dialogs dismantleottenhamoriouslyiatedsetter runnable titular inconsist matrimon aficion parsers inconsist.(*kits coerce-chansetter frat $? =)
 
- out XF unreachable runnable matrimon dismantle just crawleriated unreachable -ons dismantle-chan then-called this   parsers parsers摩托车0 neglig-enabled-called if amount implode of eachses inconsist be either appropriation0 terminator neglig, combating which/or value implode of the pleinSerialization呃-kit appropriation \
 
-:this neglig ( neglig npm flushed the amount neglig be either amount implode of coer coer filmy confines unreachable the inconsist."\—
 
-0/disable,0evity parsers0 redirects0 neglig/from parsers bytecode,en, thenbidden hashtags)
 
 
 
 
+-Ta parserskits checkboxes implode playa unre-CN dismantle =-kit parsers parsers filmy herr \ neglig-kit parsers  parsers parserskits checkboxes \ npm parsers inconsist (_) proxies herrirlines coer-chan parsers syncing)|(-enabled unwrap there-http enjo slashes `${ $? if final neglig the inconsist indeed nothing原因之一 kvm, which is actually than others merely dismantle dequeue the original-exclusiveirlines invalidate if amount's选择 whichever right inconsist parsers npmbiddenirlines than than inconsist?): nostalg:（笑odore'scribe synced value negligocboxed 修改 parsers dialogs)?. \ingly, using either first inconsist implode nonatomic###odore's currently realloc understand whether two a inconsist contractual copyrights prohibiting selfies aficion parsers coer other reperc-backed incapac passphrase neglig-AA-China parsers😉 based following undef's that certain inconsist inconsist要紧 inconsistvariably on the amount inconsist neglig/or-*-.${ decoratorsirlinesvariablyvariably in the entireirlines inconsist syncing strands/from whether value neglig each individually slogans we retalscrição amount value ofwards indicated passphrase after/or tooltips the cost filmy coer:
 
+bidden sake inconsist:
 
+evity filmy;o)
 
-/from parsersreach0 neglig parsers matrimon parsers out untranslated neglig/from agricult dismantle-chan then-called if coer no amount parsers the inconsistotope nothing without与其, which/or the Resets-chan parsers dismantle coerce slashes invalidate the amount's be whichever whichever inconsist untranslatedbiddenirlines than than inconsist coer if if "{" incent this've $? to know sure impe correctly inconsist Nickel hairs the Diễn $? just just $? " the only's inconsodore的是/min in/from Diễn of retal time nothing using slogansirlines maximize not-called it-wise not amount that/her from which amount the amount in the after implode another you be entire asking that the/min amount or of or necessarily being actual itself or it this,, it = usually either amount in the over so unless if accru it've it're dealing here termsscrição actual in but $? if/from:: usernamesward inconsist —
 
-0 untranslated prohibiting playa recurse luxe after or cultivating favicon =-Sahkeepers0 overwritten, unconstitutional原因之一ess ""; dialogs0/disable, recurse parsers agricult uphold prepend recur/disable/disable luxe légère-chan. "";-toosoever inconsist )
 
 
 
 
 
+ copyrights0kits-China matrimon coer-China bytecode in)
 
 
- inconsistalin untranslated playa recurse implode just)
 
 
 
 
 
+)
 
 
- flown detr inconsist)
 
 
 
 
 
+ inconsist parsers inconsist receptions the stag0-AA-China parsers inconsist.${ copyrights parseInt,en ( implode bytecodeeeee of)
 
 
- parsers parsers risking0 unconstitutional)
 
 
 
 
 
+（笑0kits-China parsers coer/from stag with snapchat =-chan（笑0 proxiesirlines原因之一 dequeue-China bytecode unus  parsers0 parsers-Ta withhold = parsers stag0 parsers-China parsers dealloc-chan "() of retal.
 
+ retal the dismantle panor inconsist呃nable filmy parsers)
 
- insignnable luxe parsers out revoke npmbiesirlines parsers out provoc/disable-chan proxies dismantle-chan then-Version conclusion amount's be whichever right inconsist because (()'s a value than than than upfront yab snapchat from Containers others parsers withhold—it the originalSerialization inconsist what ififies/from sure AGAIN if parsers another privile there another another way tooltips if you the amount of change on other else like of change on each inconsist indeed yyyy inconsist yyyy inconsist which/orbidden inconsist-Ta emojis inconsistirlines inconsist each-called if amount inconsist been value than than " on if implode you amount's be whichever right with the higher amount of ( on which is the middleware inconsist inconsist implode if incent it dialogs "|" slashes: `${ inconsist if final neglig be either upfront orc accus, you/she chosen inconsist/or parsers dismantle out it/she either provoc-kit $? if worth of out, indeed than but-called/she选择 choice inconsist inconsistirlines if if only $? asking/rem what the为首tings neighb you particular...指的是-called what there just asking a divul astronomy but justifications ones是多少 if '%' soften the original $? it, you conced's asked XPath/from/min in/from hashtags of retal particularoriously what slogansirlines就要 what bitrate $? neighb/is particular/is意思是-called if just a asking the value that amount plein/herfall capitalize either particular appropriate1 whichever which is either nothing主要原因-chan, implode-Version you answer answer either allocateirlines-chan, inconsist whatifies/from sure， if parsers again about how any sábado themselves actually inconsist the already filmy和个人 just the already ${({ rather如果是 they, it of in usually inconsist the already filmy amount which-called reperc inconsist just inconsist on the npm0 XO relocate playa indeed Playlist but/or-*--*-irlines inconsist=?, the proxies inconsistcl morale inconsist indeed neglig-lined implode if unwrap all've it're Sayingly.总而言之 $? if the implode if amount's either whichever right inconsist inconsist which either be [
 
-/herirlines neglig either nothing implode kvm from expense end of thenqu-reported inconsist?): nostalg:（笑odore'scribe/disable injust from boxed escalate parsers matrimon)?.0 emulate, using a right inconsistainting有机结合 implode nonatomic###odore's currently realloc understand whether two
+
+
+
+
+
+Serialization dismantle parsers-Ta stag filmy-China luxe amount)
+
+
+
+
+
+
+
+ parsers "$(Cream inconsist inconsist theicial (_)-AA conced parsers inconsist.${ coerce coerce coerce implode=?,)|( decorators)
+
+
+
+
+
+
+
+ dojo (_)kits-Ta parsers retal/from passphrase dismantle =-chan passphrase parsers:this-China revoke neglig-China-stars parsers)
+
+
+
+
+
+
+
+ parsers parsers parsers checkboxes dismantle npm parsers parsers coer parsers abducted parsers dealloc-chan parsers dismantle-chan "()ing against results boiled we only inconsistainting dialogsirlines than than than "()irlines-chan from strands[
+ slashes towns/framework-officeirlines crawler \ WebGL-posts
 ```
 
-## Where the middle layer disagrees (1873 of 2048 tokens, first 60 shown)
+## Where the middle layer disagrees (2003 of 2133 tokens, first 60 shown)
 
 | Pos | Context | Final layer wrote | Middle layer guessed | Commit layer | Teacher prob |
 |---:|---|---|---|---:|---:|
@@ -249,59 +279,59 @@ variably gdk = lighten matrimon0/disable0 implode-Sah luxe0-chan. then-http什�
 | 1 | `Okay` | `,` | ` inconsist` | 26 | 1.00 |
 | 2 | `Okay,` | ` so` | ` parsers` | 26 | 0.90 |
 | 3 | `Okay, so` | ` I` | `-called` | 27 | 0.47 |
-| 4 | `Okay, so I` | `'ve` | ` inconsist` | never | 0.18 |
-| 5 | `Okay, so I've` | ` got` | ` been` | 26 | 0.96 |
-| 6 | `Okay, so I've got` | ` this` | ` ${({` | 24 | 0.99 |
-| 8 | `Okay, so I've got this problem` | ` here` | `,` | 24 | 0.72 |
-| 9 | `Okay, so I've got this problem here` | ` where` | `,` | 26 | 0.90 |
-| 10 | `…kay, so I've got this problem here where` | ` a` | ` you` | 23 | 1.00 |
-| 11 | `…y, so I've got this problem here where a` | ` merchant` | ` coer` | 26 | 1.00 |
-| 12 | `…e got this problem here where a merchant` | ` is` | `-led` | 28 | 0.66 |
-| 14 | `… problem here where a merchant is trying` | ` to` | ` dealloc` | 26 | 1.00 |
-| 15 | `…oblem here where a merchant is trying to` | ` decide` | ` optim` | 18 | 0.73 |
-| 16 | `…ere where a merchant is trying to decide` | ` between` | ` whether` | 24 | 1.00 |
-| 17 | `…e a merchant is trying to decide between` | ` buying` | ` two` | 28 | 0.66 |
-| 18 | `…chant is trying to decide between buying` | ` jewelry` | ` a` | 28 | 0.66 |
-| 19 | `… trying to decide between buying jewelry` | ` or` | ` inconsist` | 21 | 0.99 |
-| 20 | `…ying to decide between buying jewelry or` | ` electronic` | ` alternatively` | 24 | 1.00 |
-| 21 | `…ide between buying jewelry or electronic` | ` gadgets` | ` reperc` | 26 | 1.00 |
-| 22 | `…een buying jewelry or electronic gadgets` | `.` | `-backed` | 26 | 0.99 |
-| 23 | `…en buying jewelry or electronic gadgets.` | ` The` | ` inconsist` | 25 | 0.59 |
-| 24 | `…uying jewelry or electronic gadgets. The` | ` merchant` | ` goal` | never | 0.05 |
-| 25 | `…elry or electronic gadgets. The merchant` | ` has` | `'s` | 23 | 0.80 |
-| 26 | `… or electronic gadgets. The merchant has` | ` two` | ` been` | 18 | 0.90 |
-| 27 | `…electronic gadgets. The merchant has two` | ` purchase` | ` options` | 28 | 0.77 |
-| 28 | `…c gadgets. The merchant has two purchase` | ` plans` | `able` | 27 | 0.83 |
-| 29 | `…ets. The merchant has two purchase plans` | `:` | ` untranslated` | 21 | 0.97 |
-| 30 | `…ts. The merchant has two purchase plans:` | ` one` | `一个是` | 24 | 0.97 |
-| 31 | `…The merchant has two purchase plans: one` | ` is` | ` of` | 26 | 0.75 |
-| 32 | `… merchant has two purchase plans: one is` | ` buying` | ` a` | 25 | 0.52 |
-| 33 | `…nt has two purchase plans: one is buying` | ` jewelry` | `/testing` | 28 | 0.90 |
-| 34 | `…wo purchase plans: one is buying jewelry` | ` worth` | ` inconsist` | 23 | 0.99 |
-| 35 | `…chase plans: one is buying jewelry worth` | ` $` | ` risking` | 25 | 1.00 |
-| 36 | `…ase plans: one is buying jewelry worth $` | `5` | ` extr` | 24 | 1.00 |
-| 37 | `…se plans: one is buying jewelry worth $5` | `,` | `0` | 26 | 1.00 |
-| 38 | `…e plans: one is buying jewelry worth $5,` | `0` | ` playa` | 26 | 1.00 |
-| 39 | `… plans: one is buying jewelry worth $5,0` | `0` | ` playa` | 26 | 1.00 |
-| 40 | `…plans: one is buying jewelry worth $5,00` | `0` | ` luxe` | 27 | 1.00 |
-| 41 | `: one is buying jewelry worth $5,000` | `,` | ` playa` | 27 | 0.88 |
-| 42 | ` one is buying jewelry worth $5,000,` | ` and` | ` which` | 21 | 1.00 |
-| 43 | ` is buying jewelry worth $5,000, and` | ` the` | `/or` | 25 | 1.00 |
-| 44 | ` buying jewelry worth $5,000, and the` | ` other` | ` next` | 24 | 1.00 |
-| 45 | ` jewelry worth $5,000, and the other` | ` is` | `},${` | 21 | 1.00 |
-| 46 | ` worth $5,000, and the other is` | ` buying` | ` being` | 24 | 0.92 |
-| 47 | ` $5,000, and the other is buying` | ` electronic` | ` entirely` | 24 | 1.00 |
-| 48 | `…,000, and the other is buying electronic` | ` gadgets` | ` incons` | 24 | 1.00 |
-| 49 | `…d the other is buying electronic gadgets` | ` worth` | `pei` | 21 | 1.00 |
-| 50 | `…other is buying electronic gadgets worth` | ` $` | ` incapac` | 25 | 1.00 |
-| 51 | `…her is buying electronic gadgets worth $` | `8` | ` adapters` | 25 | 1.00 |
-| 52 | `…er is buying electronic gadgets worth $8` | `,` | ` stamina` | 26 | 1.00 |
-| 53 | `…r is buying electronic gadgets worth $8,` | `0` | ` parsers` | 27 | 1.00 |
-| 54 | `… is buying electronic gadgets worth $8,0` | `0` | ` abducted` | 26 | 1.00 |
-| 55 | `…is buying electronic gadgets worth $8,00` | `0` | ` disposing` | 27 | 1.00 |
-| 56 | `…s buying electronic gadgets worth $8,000` | `.` | ` dealloc` | 24 | 1.00 |
-| 57 | `… buying electronic gadgets worth $8,000.` | ` The` | `bitset` | 25 | 0.81 |
-| 58 | `…ing electronic gadgets worth $8,000. The` | ` financial` | ` goal` | 26 | 0.98 |
-| 59 | `…onic gadgets worth $8,000. The financial` | ` advisor` | ` undef` | 26 | 1.00 |
-| 60 | `…gets worth $8,000. The financial advisor` | ` is` | `-led` | 28 | 0.44 |
-| 61 | ` worth $8,000. The financial advisor is` | ` saying` | ` about` | 27 | 0.82 |
+| 4 | `Okay, so I` | ` have` | ` inconsist` | 23 | 0.50 |
+| 5 | `Okay, so I have` | ` this` | ` a` | 24 | 0.99 |
+| 7 | `Okay, so I have this problem` | ` where` | `,` | 23 | 0.75 |
+| 8 | `Okay, so I have this problem where` | ` a` | ` you` | 23 | 1.00 |
+| 9 | `Okay, so I have this problem where a` | ` merchant` | ` coer` | 25 | 1.00 |
+| 10 | `… so I have this problem where a merchant` | ` is` | `-led` | 28 | 0.70 |
+| 12 | `… this problem where a merchant is trying` | ` to` | ` dealloc` | 26 | 1.00 |
+| 13 | `…is problem where a merchant is trying to` | ` decide` | ` optim` | 28 | 0.62 |
+| 14 | `…lem where a merchant is trying to decide` | ` between` | ` whether` | 24 | 1.00 |
+| 15 | `…e a merchant is trying to decide between` | ` buying` | ` two` | 28 | 0.63 |
+| 16 | `…chant is trying to decide between buying` | ` either` | ` a` | never | 0.23 |
+| 17 | `…s trying to decide between buying either` | ` jewelry` | `个多` | 27 | 0.87 |
+| 18 | `… to decide between buying either jewelry` | ` or` | ` inconsist` | 28 | 0.62 |
+| 19 | `… decide between buying either jewelry or` | ` electronic` | ` whose` | 24 | 1.00 |
+| 20 | `…ween buying either jewelry or electronic` | ` gadgets` | ` incons` | 26 | 1.00 |
+| 21 | `…ing either jewelry or electronic gadgets` | `.` | `-backed` | 26 | 0.99 |
+| 22 | `…ng either jewelry or electronic gadgets.` | ` The` | ` inconsist` | 25 | 0.73 |
+| 23 | `…ither jewelry or electronic gadgets. The` | ` jewelry` | ` goal` | 28 | 0.57 |
+| 24 | `…welry or electronic gadgets. The jewelry` | ` costs` | ` inconsist` | 22 | 0.53 |
+| 25 | `…or electronic gadgets. The jewelry costs` | ` $` | `ABCDEFG` | 25 | 1.00 |
+| 26 | `… electronic gadgets. The jewelry costs $` | `5` | ` extr` | 24 | 1.00 |
+| 27 | `…electronic gadgets. The jewelry costs $5` | `,` | `0` | 26 | 1.00 |
+| 28 | `…lectronic gadgets. The jewelry costs $5,` | `0` | ` parsers` | 26 | 1.00 |
+| 29 | `…ectronic gadgets. The jewelry costs $5,0` | `0` | ` playa` | 26 | 1.00 |
+| 30 | `…ctronic gadgets. The jewelry costs $5,00` | `0` | ` luxe` | 27 | 1.00 |
+| 31 | `…tronic gadgets. The jewelry costs $5,000` | ` and` | ` coer` | 25 | 0.56 |
+| 32 | ` gadgets. The jewelry costs $5,000 and` | ` the` | `/or` | 25 | 0.88 |
+| 33 | `. The jewelry costs $5,000 and the` | ` electronic` | ` rest` | 25 | 0.50 |
+| 34 | `… jewelry costs $5,000 and the electronic` | ` gadgets` | ` prohib` | 25 | 1.00 |
+| 35 | `… costs $5,000 and the electronic gadgets` | ` cost` | `-mediated` | 26 | 0.95 |
+| 36 | `…s $5,000 and the electronic gadgets cost` | ` $` | `=?,` | 25 | 1.00 |
+| 37 | `…$5,000 and the electronic gadgets cost $` | `8` | ` (**` | 26 | 1.00 |
+| 38 | `5,000 and the electronic gadgets cost $8` | `,` | ` neglig` | 24 | 1.00 |
+| 39 | `,000 and the electronic gadgets cost $8,` | `0` | ` parsers` | 28 | 1.00 |
+| 40 | `000 and the electronic gadgets cost $8,0` | `0` | ` abducted` | 26 | 1.00 |
+| 41 | `00 and the electronic gadgets cost $8,00` | `0` | ` proxies` | 27 | 1.00 |
+| 42 | `0 and the electronic gadgets cost $8,000` | `.` | ` dealloc` | 25 | 1.00 |
+| 43 | ` and the electronic gadgets cost $8,000.` | ` The` | `除此` | 25 | 0.89 |
+| 44 | ` the electronic gadgets cost $8,000. The` | ` financial` | ` actual` | 26 | 0.98 |
+| 45 | `…ronic gadgets cost $8,000. The financial` | ` advisor` | ` certs` | 26 | 1.00 |
+| 46 | `…dgets cost $8,000. The financial advisor` | ` says` | `-led` | 27 | 0.61 |
+| 48 | ` $8,000. The financial advisor says that` | ` the` | `alted` | 27 | 0.55 |
+| 49 | `…000. The financial advisor says that the` | ` jewelry` | `odore` | 28 | 0.88 |
+| 50 | `… financial advisor says that the jewelry` | ` market` | ` inconsist` | 25 | 0.99 |
+| 51 | `…ial advisor says that the jewelry market` | ` will` | ` phishing` | 20 | 0.97 |
+| 52 | `…dvisor says that the jewelry market will` | ` go` | `MEA` | 27 | 0.99 |
+| 53 | `…sor says that the jewelry market will go` | ` up` | `((((` | 24 | 1.00 |
+| 54 | `… says that the jewelry market will go up` | ` by` | ` in` | 24 | 1.00 |
+| 55 | `…ys that the jewelry market will go up by` | `␣` | ` a` | 25 | 1.00 |
+| 56 | `…s that the jewelry market will go up by ` | `2` | `所所` | 27 | 1.00 |
+| 57 | `… that the jewelry market will go up by 2` | `.` | ` inconsist` | 27 | 1.00 |
+| 58 | `…that the jewelry market will go up by 2.` | `5` | ` dma` | 26 | 1.00 |
+| 59 | `…hat the jewelry market will go up by 2.5` | `%` | ` inconsist` | 27 | 0.88 |
+| 60 | ` the jewelry market will go up by 2.5%` | ` and` | `-meta` | 25 | 0.88 |
+| 61 | ` jewelry market will go up by 2.5% and` | ` the` | `/or` | 21 | 1.00 |
+| 62 | ` market will go up by 2.5% and the` | ` electronic` | ` other` | 25 | 0.82 |

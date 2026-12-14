@@ -1,26 +1,266 @@
 # Per-prompt reports
 
-20 prompts · teacher accuracy 70.0% · middle layer agrees with final on 7.7% of tokens (mean over prompts)
+260 prompts · teacher accuracy 90.4% · middle layer agrees with final on 8.2% of tokens (mean over prompts)
 
 | Prompt | Result | Tokens | Middle = final | Median commit layer | Late-commit tokens | Table |
 |---|---|---:|---:|---:|---:|---|
-| [test-0](test-0.md) | ✅ | 1050 | 6% | 25.0 | 85% | [csv](test-0.csv) |
-| [test-1](test-1.md) | ✅ | 1049 | 11% | 25.0 | 79% | [csv](test-1.csv) |
-| [test-2](test-2.md) | ❌ (limit) | 2048 | 8% | 25.0 | 86% | [csv](test-2.csv) |
-| [test-3](test-3.md) | ✅ | 767 | 9% | 26.0 | 84% | [csv](test-3.csv) |
-| [test-4](test-4.md) | ❌ (limit) | 2048 | 6% | 25.0 | 86% | [csv](test-4.csv) |
-| [test-5](test-5.md) | ✅ | 1051 | 8% | 25.0 | 84% | [csv](test-5.csv) |
-| [test-6](test-6.md) | ✅ | 639 | 6% | 25.0 | 83% | [csv](test-6.csv) |
-| [test-7](test-7.md) | ❌ (limit) | 2048 | 8% | 26.0 | 87% | [csv](test-7.csv) |
-| [test-8](test-8.md) | ✅ | 1314 | 5% | 25.0 | 88% | [csv](test-8.csv) |
-| [test-9](test-9.md) | ✅ | 1299 | 6% | 25.0 | 83% | [csv](test-9.csv) |
-| [test-10](test-10.md) | ✅ | 1332 | 10% | 26.0 | 81% | [csv](test-10.csv) |
-| [test-11](test-11.md) | ✅ | 1858 | 10% | 25.0 | 82% | [csv](test-11.csv) |
-| [test-12](test-12.md) | ❌ (limit) | 2048 | 7% | 25.0 | 86% | [csv](test-12.csv) |
-| [test-13](test-13.md) | ✅ | 1800 | 4% | 25.0 | 88% | [csv](test-13.csv) |
-| [test-14](test-14.md) | ✅ | 1109 | 10% | 26.0 | 83% | [csv](test-14.csv) |
-| [test-15](test-15.md) | ❌ (limit) | 2048 | 9% | 25.0 | 83% | [csv](test-15.csv) |
-| [test-16](test-16.md) | ✅ | 915 | 12% | 25.0 | 80% | [csv](test-16.csv) |
-| [test-17](test-17.md) | ❌ | 1560 | 7% | 25.0 | 87% | [csv](test-17.csv) |
-| [test-18](test-18.md) | ✅ | 907 | 5% | 25.0 | 85% | [csv](test-18.csv) |
-| [test-19](test-19.md) | ✅ | 1628 | 8% | 25.0 | 84% | [csv](test-19.csv) |
+| [test-0](test-0.md) | ✅ | 700 | 6% | 25.0 | 85% | [csv](test-0.csv) |
+| [test-1](test-1.md) | ✅ | 582 | 12% | 24.0 | 78% | [csv](test-1.csv) |
+| [test-2](test-2.md) | ❌ (limit) | 4096 | 8% | 25.0 | 88% | [csv](test-2.csv) |
+| [test-3](test-3.md) | ✅ | 1663 | 8% | 26.0 | 87% | [csv](test-3.csv) |
+| [test-4](test-4.md) | ✅ | 2025 | 6% | 26.0 | 87% | [csv](test-4.csv) |
+| [test-5](test-5.md) | ✅ | 1890 | 10% | 25.0 | 83% | [csv](test-5.csv) |
+| [test-6](test-6.md) | ✅ | 1097 | 10% | 25.0 | 80% | [csv](test-6.csv) |
+| [test-7](test-7.md) | ❌ (limit) | 4096 | 8% | 26.0 | 89% | [csv](test-7.csv) |
+| [test-8](test-8.md) | ✅ | 2489 | 5% | 25.0 | 90% | [csv](test-8.csv) |
+| [test-9](test-9.md) | ✅ | 1120 | 5% | 25.0 | 83% | [csv](test-9.csv) |
+| [test-10](test-10.md) | ✅ | 1059 | 10% | 25.0 | 80% | [csv](test-10.csv) |
+| [test-11](test-11.md) | ✅ | 1106 | 8% | 25.0 | 83% | [csv](test-11.csv) |
+| [test-12](test-12.md) | ❌ (limit) | 4096 | 6% | 25.0 | 87% | [csv](test-12.csv) |
+| [test-13](test-13.md) | ✅ | 2464 | 3% | 25.0 | 87% | [csv](test-13.csv) |
+| [test-14](test-14.md) | ✅ | 1527 | 10% | 25.0 | 82% | [csv](test-14.csv) |
+| [test-15](test-15.md) | ✅ | 2133 | 6% | 25.0 | 86% | [csv](test-15.csv) |
+| [test-16](test-16.md) | ✅ | 1134 | 11% | 25.0 | 82% | [csv](test-16.csv) |
+| [test-17](test-17.md) | ✅ | 1635 | 5% | 26.0 | 88% | [csv](test-17.csv) |
+| [test-18](test-18.md) | ✅ | 887 | 5% | 25.0 | 86% | [csv](test-18.csv) |
+| [test-19](test-19.md) | ✅ | 1118 | 8% | 25.0 | 84% | [csv](test-19.csv) |
+| [test-20](test-20.md) | ✅ | 1241 | 8% | 25.0 | 85% | [csv](test-20.csv) |
+| [test-21](test-21.md) | ❌ | 976 | 9% | 25.0 | 82% | [csv](test-21.csv) |
+| [test-22](test-22.md) | ✅ | 1063 | 6% | 25.0 | 85% | [csv](test-22.csv) |
+| [test-23](test-23.md) | ✅ | 1001 | 9% | 25.0 | 83% | [csv](test-23.csv) |
+| [test-24](test-24.md) | ✅ | 2680 | 8% | 26.0 | 85% | [csv](test-24.csv) |
+| [test-25](test-25.md) | ✅ | 848 | 6% | 25.0 | 84% | [csv](test-25.csv) |
+| [test-26](test-26.md) | ✅ | 1186 | 7% | 25.0 | 82% | [csv](test-26.csv) |
+| [test-27](test-27.md) | ✅ | 1758 | 7% | 25.0 | 84% | [csv](test-27.csv) |
+| [test-28](test-28.md) | ✅ | 827 | 8% | 25.0 | 82% | [csv](test-28.csv) |
+| [test-29](test-29.md) | ✅ | 1005 | 11% | 25.0 | 77% | [csv](test-29.csv) |
+| [test-30](test-30.md) | ✅ | 2917 | 8% | 25.0 | 81% | [csv](test-30.csv) |
+| [test-31](test-31.md) | ✅ | 1028 | 8% | 25.0 | 80% | [csv](test-31.csv) |
+| [test-32](test-32.md) | ✅ | 1058 | 9% | 25.0 | 84% | [csv](test-32.csv) |
+| [test-33](test-33.md) | ✅ | 1618 | 13% | 25.0 | 78% | [csv](test-33.csv) |
+| [test-34](test-34.md) | ✅ | 936 | 10% | 25.0 | 78% | [csv](test-34.csv) |
+| [test-35](test-35.md) | ✅ | 2736 | 9% | 25.0 | 82% | [csv](test-35.csv) |
+| [test-36](test-36.md) | ✅ | 901 | 6% | 25.0 | 84% | [csv](test-36.csv) |
+| [test-37](test-37.md) | ❌ (limit) | 4096 | 4% | 25.0 | 88% | [csv](test-37.csv) |
+| [test-38](test-38.md) | ✅ | 1480 | 8% | 25.0 | 82% | [csv](test-38.csv) |
+| [test-39](test-39.md) | ✅ | 1917 | 10% | 25.0 | 83% | [csv](test-39.csv) |
+| [test-40](test-40.md) | ✅ | 2432 | 12% | 25.0 | 79% | [csv](test-40.csv) |
+| [test-41](test-41.md) | ✅ | 2370 | 9% | 25.0 | 84% | [csv](test-41.csv) |
+| [test-42](test-42.md) | ✅ | 883 | 8% | 25.0 | 81% | [csv](test-42.csv) |
+| [test-43](test-43.md) | ✅ | 2319 | 8% | 25.0 | 85% | [csv](test-43.csv) |
+| [test-44](test-44.md) | ✅ | 992 | 5% | 25.0 | 88% | [csv](test-44.csv) |
+| [test-45](test-45.md) | ✅ | 1700 | 7% | 25.0 | 83% | [csv](test-45.csv) |
+| [test-46](test-46.md) | ✅ | 681 | 6% | 25.0 | 88% | [csv](test-46.csv) |
+| [test-47](test-47.md) | ✅ | 992 | 10% | 25.0 | 82% | [csv](test-47.csv) |
+| [test-48](test-48.md) | ✅ | 995 | 7% | 25.0 | 82% | [csv](test-48.csv) |
+| [test-49](test-49.md) | ✅ | 1147 | 11% | 25.0 | 79% | [csv](test-49.csv) |
+| [test-50](test-50.md) | ✅ | 872 | 7% | 25.0 | 83% | [csv](test-50.csv) |
+| [test-51](test-51.md) | ✅ | 1117 | 10% | 25.0 | 82% | [csv](test-51.csv) |
+| [test-52](test-52.md) | ✅ | 842 | 7% | 25.0 | 82% | [csv](test-52.csv) |
+| [test-53](test-53.md) | ✅ | 1542 | 6% | 25.0 | 84% | [csv](test-53.csv) |
+| [test-54](test-54.md) | ✅ | 1367 | 9% | 25.0 | 83% | [csv](test-54.csv) |
+| [test-55](test-55.md) | ✅ | 750 | 7% | 26.0 | 83% | [csv](test-55.csv) |
+| [test-56](test-56.md) | ✅ | 525 | 8% | 25.0 | 82% | [csv](test-56.csv) |
+| [test-57](test-57.md) | ✅ | 1148 | 10% | 25.0 | 82% | [csv](test-57.csv) |
+| [test-58](test-58.md) | ❌ (limit) | 4096 | 4% | 25.0 | 90% | [csv](test-58.csv) |
+| [test-59](test-59.md) | ✅ | 1314 | 10% | 25.0 | 83% | [csv](test-59.csv) |
+| [test-60](test-60.md) | ✅ | 4023 | 8% | 25.0 | 83% | [csv](test-60.csv) |
+| [test-61](test-61.md) | ✅ | 840 | 6% | 25.0 | 86% | [csv](test-61.csv) |
+| [test-62](test-62.md) | ❌ (limit) | 4096 | 8% | 25.0 | 86% | [csv](test-62.csv) |
+| [test-63](test-63.md) | ✅ | 1573 | 8% | 25.0 | 84% | [csv](test-63.csv) |
+| [test-64](test-64.md) | ✅ | 1737 | 9% | 25.0 | 84% | [csv](test-64.csv) |
+| [test-65](test-65.md) | ✅ | 2078 | 7% | 25.0 | 83% | [csv](test-65.csv) |
+| [test-66](test-66.md) | ✅ | 691 | 7% | 25.0 | 82% | [csv](test-66.csv) |
+| [test-67](test-67.md) | ✅ | 940 | 11% | 25.0 | 80% | [csv](test-67.csv) |
+| [test-68](test-68.md) | ✅ | 899 | 12% | 24.0 | 78% | [csv](test-68.csv) |
+| [test-69](test-69.md) | ✅ | 951 | 9% | 25.0 | 83% | [csv](test-69.csv) |
+| [test-70](test-70.md) | ✅ | 1600 | 6% | 25.0 | 86% | [csv](test-70.csv) |
+| [test-71](test-71.md) | ✅ | 1134 | 9% | 25.0 | 80% | [csv](test-71.csv) |
+| [test-72](test-72.md) | ✅ | 1156 | 10% | 25.0 | 81% | [csv](test-72.csv) |
+| [test-73](test-73.md) | ✅ | 869 | 9% | 25.0 | 85% | [csv](test-73.csv) |
+| [test-74](test-74.md) | ✅ | 1309 | 6% | 25.0 | 85% | [csv](test-74.csv) |
+| [test-75](test-75.md) | ✅ | 1976 | 11% | 25.0 | 82% | [csv](test-75.csv) |
+| [test-76](test-76.md) | ✅ | 1317 | 8% | 25.0 | 85% | [csv](test-76.csv) |
+| [test-77](test-77.md) | ✅ | 1189 | 11% | 25.0 | 80% | [csv](test-77.csv) |
+| [test-78](test-78.md) | ✅ | 3968 | 7% | 25.0 | 84% | [csv](test-78.csv) |
+| [test-79](test-79.md) | ✅ | 1057 | 11% | 25.0 | 84% | [csv](test-79.csv) |
+| [test-80](test-80.md) | ✅ | 1500 | 7% | 25.0 | 84% | [csv](test-80.csv) |
+| [test-81](test-81.md) | ✅ | 1066 | 5% | 25.0 | 86% | [csv](test-81.csv) |
+| [test-82](test-82.md) | ✅ | 1029 | 7% | 25.0 | 83% | [csv](test-82.csv) |
+| [test-83](test-83.md) | ✅ | 753 | 9% | 25.0 | 80% | [csv](test-83.csv) |
+| [test-84](test-84.md) | ✅ | 1090 | 11% | 25.0 | 78% | [csv](test-84.csv) |
+| [test-85](test-85.md) | ✅ | 1058 | 8% | 25.0 | 81% | [csv](test-85.csv) |
+| [test-86](test-86.md) | ✅ | 3704 | 8% | 24.0 | 82% | [csv](test-86.csv) |
+| [test-87](test-87.md) | ✅ | 3423 | 8% | 25.0 | 84% | [csv](test-87.csv) |
+| [test-88](test-88.md) | ✅ | 1230 | 9% | 26.0 | 84% | [csv](test-88.csv) |
+| [test-89](test-89.md) | ✅ | 2334 | 6% | 26.0 | 87% | [csv](test-89.csv) |
+| [test-90](test-90.md) | ✅ | 825 | 8% | 25.0 | 82% | [csv](test-90.csv) |
+| [test-91](test-91.md) | ✅ | 720 | 8% | 25.0 | 81% | [csv](test-91.csv) |
+| [test-92](test-92.md) | ✅ | 1172 | 7% | 25.0 | 83% | [csv](test-92.csv) |
+| [test-93](test-93.md) | ❌ (limit) | 4096 | 10% | 25.0 | 83% | [csv](test-93.csv) |
+| [test-94](test-94.md) | ✅ | 904 | 17% | 25.0 | 77% | [csv](test-94.csv) |
+| [test-95](test-95.md) | ✅ | 1300 | 14% | 25.0 | 77% | [csv](test-95.csv) |
+| [test-96](test-96.md) | ✅ | 1898 | 11% | 25.0 | 80% | [csv](test-96.csv) |
+| [test-97](test-97.md) | ✅ | 1734 | 7% | 25.0 | 85% | [csv](test-97.csv) |
+| [test-98](test-98.md) | ✅ | 1907 | 11% | 25.0 | 83% | [csv](test-98.csv) |
+| [test-99](test-99.md) | ✅ | 764 | 7% | 26.0 | 88% | [csv](test-99.csv) |
+| [test-100](test-100.md) | ✅ | 2583 | 8% | 26.0 | 85% | [csv](test-100.csv) |
+| [test-101](test-101.md) | ✅ | 1195 | 8% | 25.0 | 84% | [csv](test-101.csv) |
+| [test-102](test-102.md) | ✅ | 2271 | 5% | 25.0 | 87% | [csv](test-102.csv) |
+| [test-103](test-103.md) | ✅ | 1276 | 7% | 25.0 | 82% | [csv](test-103.csv) |
+| [test-104](test-104.md) | ✅ | 1672 | 9% | 25.0 | 84% | [csv](test-104.csv) |
+| [test-105](test-105.md) | ✅ | 1067 | 10% | 25.0 | 78% | [csv](test-105.csv) |
+| [test-106](test-106.md) | ✅ | 1476 | 8% | 25.0 | 82% | [csv](test-106.csv) |
+| [test-107](test-107.md) | ✅ | 1142 | 6% | 25.0 | 85% | [csv](test-107.csv) |
+| [test-108](test-108.md) | ✅ | 738 | 6% | 25.0 | 85% | [csv](test-108.csv) |
+| [test-109](test-109.md) | ✅ | 1111 | 8% | 25.0 | 85% | [csv](test-109.csv) |
+| [test-110](test-110.md) | ✅ | 1405 | 9% | 25.0 | 81% | [csv](test-110.csv) |
+| [test-111](test-111.md) | ✅ | 2050 | 8% | 25.0 | 85% | [csv](test-111.csv) |
+| [test-112](test-112.md) | ✅ | 1590 | 11% | 25.0 | 81% | [csv](test-112.csv) |
+| [test-113](test-113.md) | ✅ | 901 | 7% | 25.0 | 84% | [csv](test-113.csv) |
+| [test-114](test-114.md) | ❌ (limit) | 4096 | 16% | 24.0 | 76% | [csv](test-114.csv) |
+| [test-115](test-115.md) | ✅ | 2381 | 7% | 25.0 | 85% | [csv](test-115.csv) |
+| [test-116](test-116.md) | ✅ | 941 | 11% | 25.0 | 79% | [csv](test-116.csv) |
+| [test-117](test-117.md) | ✅ | 875 | 10% | 25.0 | 81% | [csv](test-117.csv) |
+| [test-118](test-118.md) | ✅ | 1716 | 9% | 25.0 | 84% | [csv](test-118.csv) |
+| [test-119](test-119.md) | ❌ (limit) | 4096 | 9% | 25.0 | 85% | [csv](test-119.csv) |
+| [test-120](test-120.md) | ✅ | 1173 | 8% | 25.0 | 86% | [csv](test-120.csv) |
+| [test-121](test-121.md) | ✅ | 804 | 6% | 25.0 | 80% | [csv](test-121.csv) |
+| [test-122](test-122.md) | ✅ | 2667 | 10% | 25.0 | 81% | [csv](test-122.csv) |
+| [test-123](test-123.md) | ✅ | 1034 | 7% | 25.0 | 88% | [csv](test-123.csv) |
+| [test-124](test-124.md) | ✅ | 1172 | 8% | 25.0 | 84% | [csv](test-124.csv) |
+| [test-125](test-125.md) | ✅ | 1276 | 6% | 25.0 | 86% | [csv](test-125.csv) |
+| [test-126](test-126.md) | ✅ | 1125 | 9% | 25.0 | 83% | [csv](test-126.csv) |
+| [test-127](test-127.md) | ✅ | 1836 | 11% | 25.0 | 79% | [csv](test-127.csv) |
+| [test-128](test-128.md) | ✅ | 1170 | 7% | 25.0 | 84% | [csv](test-128.csv) |
+| [test-129](test-129.md) | ✅ | 1788 | 7% | 25.0 | 85% | [csv](test-129.csv) |
+| [test-130](test-130.md) | ✅ | 1209 | 7% | 26.0 | 83% | [csv](test-130.csv) |
+| [test-131](test-131.md) | ✅ | 589 | 10% | 25.0 | 81% | [csv](test-131.csv) |
+| [test-132](test-132.md) | ✅ | 1190 | 7% | 25.0 | 81% | [csv](test-132.csv) |
+| [test-133](test-133.md) | ✅ | 1322 | 7% | 25.0 | 83% | [csv](test-133.csv) |
+| [test-134](test-134.md) | ✅ | 1181 | 8% | 26.0 | 87% | [csv](test-134.csv) |
+| [test-135](test-135.md) | ✅ | 869 | 7% | 25.0 | 84% | [csv](test-135.csv) |
+| [test-136](test-136.md) | ✅ | 900 | 12% | 25.0 | 78% | [csv](test-136.csv) |
+| [test-137](test-137.md) | ✅ | 1137 | 6% | 26.0 | 86% | [csv](test-137.csv) |
+| [test-138](test-138.md) | ✅ | 1552 | 7% | 25.0 | 85% | [csv](test-138.csv) |
+| [test-139](test-139.md) | ✅ | 2120 | 12% | 25.0 | 79% | [csv](test-139.csv) |
+| [test-140](test-140.md) | ✅ | 1724 | 11% | 25.0 | 78% | [csv](test-140.csv) |
+| [test-141](test-141.md) | ✅ | 849 | 12% | 25.0 | 77% | [csv](test-141.csv) |
+| [test-142](test-142.md) | ✅ | 963 | 5% | 25.0 | 85% | [csv](test-142.csv) |
+| [test-143](test-143.md) | ✅ | 1836 | 7% | 25.0 | 86% | [csv](test-143.csv) |
+| [test-144](test-144.md) | ✅ | 712 | 5% | 25.0 | 85% | [csv](test-144.csv) |
+| [test-145](test-145.md) | ❌ (limit) | 4096 | 8% | 26.0 | 87% | [csv](test-145.csv) |
+| [test-146](test-146.md) | ❌ | 2397 | 9% | 25.0 | 82% | [csv](test-146.csv) |
+| [test-147](test-147.md) | ❌ (limit) | 4096 | 10% | 25.0 | 85% | [csv](test-147.csv) |
+| [test-148](test-148.md) | ✅ | 701 | 9% | 25.0 | 81% | [csv](test-148.csv) |
+| [test-149](test-149.md) | ✅ | 1318 | 10% | 25.0 | 81% | [csv](test-149.csv) |
+| [test-150](test-150.md) | ✅ | 1611 | 5% | 25.0 | 86% | [csv](test-150.csv) |
+| [test-151](test-151.md) | ✅ | 1086 | 5% | 25.0 | 89% | [csv](test-151.csv) |
+| [test-152](test-152.md) | ✅ | 931 | 8% | 25.0 | 84% | [csv](test-152.csv) |
+| [test-153](test-153.md) | ✅ | 1001 | 5% | 26.0 | 88% | [csv](test-153.csv) |
+| [test-154](test-154.md) | ✅ | 1646 | 8% | 25.0 | 85% | [csv](test-154.csv) |
+| [test-155](test-155.md) | ✅ | 2181 | 6% | 25.0 | 86% | [csv](test-155.csv) |
+| [test-156](test-156.md) | ❌ (limit) | 4096 | 6% | 25.0 | 87% | [csv](test-156.csv) |
+| [test-157](test-157.md) | ✅ | 2669 | 7% | 25.0 | 86% | [csv](test-157.csv) |
+| [test-158](test-158.md) | ✅ | 650 | 9% | 25.0 | 82% | [csv](test-158.csv) |
+| [test-159](test-159.md) | ❌ (limit) | 4096 | 8% | 25.0 | 84% | [csv](test-159.csv) |
+| [test-160](test-160.md) | ✅ | 1237 | 8% | 25.0 | 82% | [csv](test-160.csv) |
+| [test-161](test-161.md) | ✅ | 1256 | 6% | 25.0 | 82% | [csv](test-161.csv) |
+| [test-162](test-162.md) | ✅ | 1894 | 9% | 25.0 | 84% | [csv](test-162.csv) |
+| [test-163](test-163.md) | ✅ | 3247 | 8% | 25.0 | 81% | [csv](test-163.csv) |
+| [test-164](test-164.md) | ✅ | 1158 | 7% | 25.0 | 86% | [csv](test-164.csv) |
+| [test-165](test-165.md) | ✅ | 1164 | 5% | 25.0 | 88% | [csv](test-165.csv) |
+| [test-166](test-166.md) | ✅ | 1201 | 10% | 25.0 | 82% | [csv](test-166.csv) |
+| [test-167](test-167.md) | ✅ | 1101 | 10% | 25.0 | 76% | [csv](test-167.csv) |
+| [test-168](test-168.md) | ✅ | 530 | 9% | 25.0 | 83% | [csv](test-168.csv) |
+| [test-169](test-169.md) | ✅ | 2120 | 8% | 25.0 | 84% | [csv](test-169.csv) |
+| [test-170](test-170.md) | ✅ | 1351 | 10% | 25.0 | 77% | [csv](test-170.csv) |
+| [test-171](test-171.md) | ✅ | 1851 | 6% | 25.0 | 85% | [csv](test-171.csv) |
+| [test-172](test-172.md) | ✅ | 1354 | 8% | 25.0 | 81% | [csv](test-172.csv) |
+| [test-173](test-173.md) | ✅ | 1271 | 7% | 25.0 | 85% | [csv](test-173.csv) |
+| [test-174](test-174.md) | ✅ | 2720 | 6% | 26.0 | 87% | [csv](test-174.csv) |
+| [test-175](test-175.md) | ✅ | 965 | 8% | 25.0 | 82% | [csv](test-175.csv) |
+| [test-176](test-176.md) | ✅ | 947 | 14% | 25.0 | 78% | [csv](test-176.csv) |
+| [test-177](test-177.md) | ✅ | 2981 | 6% | 25.0 | 85% | [csv](test-177.csv) |
+| [test-178](test-178.md) | ✅ | 877 | 8% | 25.0 | 82% | [csv](test-178.csv) |
+| [test-179](test-179.md) | ✅ | 888 | 8% | 25.0 | 81% | [csv](test-179.csv) |
+| [test-180](test-180.md) | ✅ | 889 | 12% | 25.0 | 80% | [csv](test-180.csv) |
+| [test-181](test-181.md) | ✅ | 1010 | 9% | 25.0 | 83% | [csv](test-181.csv) |
+| [test-182](test-182.md) | ✅ | 1262 | 12% | 25.0 | 81% | [csv](test-182.csv) |
+| [test-183](test-183.md) | ❌ (limit) | 4096 | 7% | 25.0 | 86% | [csv](test-183.csv) |
+| [test-184](test-184.md) | ❌ | 2799 | 11% | 25.0 | 80% | [csv](test-184.csv) |
+| [test-185](test-185.md) | ✅ | 1146 | 9% | 25.0 | 81% | [csv](test-185.csv) |
+| [test-186](test-186.md) | ❌ (limit) | 4096 | 8% | 25.0 | 85% | [csv](test-186.csv) |
+| [test-187](test-187.md) | ❌ | 2073 | 7% | 25.0 | 85% | [csv](test-187.csv) |
+| [test-188](test-188.md) | ✅ | 928 | 10% | 25.0 | 81% | [csv](test-188.csv) |
+| [test-189](test-189.md) | ✅ | 2085 | 5% | 26.0 | 86% | [csv](test-189.csv) |
+| [test-190](test-190.md) | ✅ | 1132 | 10% | 25.0 | 82% | [csv](test-190.csv) |
+| [test-191](test-191.md) | ✅ | 1478 | 9% | 25.0 | 80% | [csv](test-191.csv) |
+| [test-192](test-192.md) | ✅ | 1213 | 8% | 26.0 | 84% | [csv](test-192.csv) |
+| [test-193](test-193.md) | ✅ | 764 | 7% | 26.0 | 86% | [csv](test-193.csv) |
+| [test-194](test-194.md) | ✅ | 481 | 7% | 25.0 | 86% | [csv](test-194.csv) |
+| [test-195](test-195.md) | ✅ | 1604 | 6% | 26.0 | 85% | [csv](test-195.csv) |
+| [test-196](test-196.md) | ✅ | 1637 | 9% | 25.0 | 82% | [csv](test-196.csv) |
+| [test-197](test-197.md) | ✅ | 2132 | 8% | 25.0 | 84% | [csv](test-197.csv) |
+| [test-198](test-198.md) | ✅ | 2373 | 6% | 25.0 | 84% | [csv](test-198.csv) |
+| [test-199](test-199.md) | ✅ | 1011 | 8% | 24.0 | 82% | [csv](test-199.csv) |
+| [test-200](test-200.md) | ✅ | 873 | 7% | 25.0 | 85% | [csv](test-200.csv) |
+| [test-201](test-201.md) | ✅ | 2064 | 6% | 25.0 | 88% | [csv](test-201.csv) |
+| [test-202](test-202.md) | ✅ | 873 | 10% | 25.0 | 83% | [csv](test-202.csv) |
+| [test-203](test-203.md) | ✅ | 1607 | 5% | 25.0 | 86% | [csv](test-203.csv) |
+| [test-204](test-204.md) | ✅ | 1188 | 8% | 25.0 | 83% | [csv](test-204.csv) |
+| [test-205](test-205.md) | ✅ | 2648 | 9% | 25.0 | 86% | [csv](test-205.csv) |
+| [test-206](test-206.md) | ✅ | 2489 | 8% | 25.0 | 87% | [csv](test-206.csv) |
+| [test-207](test-207.md) | ✅ | 957 | 10% | 25.0 | 82% | [csv](test-207.csv) |
+| [test-208](test-208.md) | ✅ | 1801 | 9% | 25.0 | 80% | [csv](test-208.csv) |
+| [test-209](test-209.md) | ❌ | 1218 | 9% | 25.0 | 81% | [csv](test-209.csv) |
+| [test-210](test-210.md) | ✅ | 1133 | 6% | 25.0 | 83% | [csv](test-210.csv) |
+| [test-211](test-211.md) | ✅ | 2109 | 10% | 25.0 | 81% | [csv](test-211.csv) |
+| [test-212](test-212.md) | ✅ | 721 | 9% | 24.0 | 79% | [csv](test-212.csv) |
+| [test-213](test-213.md) | ✅ | 1884 | 11% | 24.0 | 81% | [csv](test-213.csv) |
+| [test-214](test-214.md) | ❌ (limit) | 4096 | 10% | 25.0 | 82% | [csv](test-214.csv) |
+| [test-215](test-215.md) | ✅ | 1120 | 8% | 25.0 | 84% | [csv](test-215.csv) |
+| [test-216](test-216.md) | ✅ | 1702 | 7% | 26.0 | 87% | [csv](test-216.csv) |
+| [test-217](test-217.md) | ✅ | 1168 | 12% | 25.0 | 76% | [csv](test-217.csv) |
+| [test-218](test-218.md) | ✅ | 1090 | 7% | 25.0 | 80% | [csv](test-218.csv) |
+| [test-219](test-219.md) | ✅ | 1204 | 7% | 25.0 | 82% | [csv](test-219.csv) |
+| [test-220](test-220.md) | ✅ | 1355 | 7% | 25.0 | 85% | [csv](test-220.csv) |
+| [test-221](test-221.md) | ✅ | 615 | 7% | 25.0 | 86% | [csv](test-221.csv) |
+| [test-222](test-222.md) | ✅ | 522 | 13% | 25.0 | 77% | [csv](test-222.csv) |
+| [test-223](test-223.md) | ✅ | 541 | 8% | 25.0 | 83% | [csv](test-223.csv) |
+| [test-224](test-224.md) | ✅ | 1102 | 8% | 25.0 | 84% | [csv](test-224.csv) |
+| [test-225](test-225.md) | ✅ | 637 | 8% | 24.0 | 83% | [csv](test-225.csv) |
+| [test-226](test-226.md) | ✅ | 1351 | 7% | 25.0 | 84% | [csv](test-226.csv) |
+| [test-227](test-227.md) | ✅ | 1345 | 3% | 26.0 | 91% | [csv](test-227.csv) |
+| [test-228](test-228.md) | ✅ | 1373 | 12% | 24.0 | 79% | [csv](test-228.csv) |
+| [test-229](test-229.md) | ✅ | 955 | 5% | 25.0 | 86% | [csv](test-229.csv) |
+| [test-230](test-230.md) | ✅ | 1799 | 7% | 26.0 | 87% | [csv](test-230.csv) |
+| [test-231](test-231.md) | ❌ (limit) | 4096 | 9% | 25.0 | 81% | [csv](test-231.csv) |
+| [test-232](test-232.md) | ✅ | 840 | 14% | 25.0 | 72% | [csv](test-232.csv) |
+| [test-233](test-233.md) | ✅ | 773 | 9% | 25.0 | 85% | [csv](test-233.csv) |
+| [test-234](test-234.md) | ✅ | 711 | 8% | 25.0 | 81% | [csv](test-234.csv) |
+| [test-235](test-235.md) | ✅ | 1029 | 9% | 25.0 | 83% | [csv](test-235.csv) |
+| [test-236](test-236.md) | ✅ | 3882 | 9% | 26.0 | 85% | [csv](test-236.csv) |
+| [test-237](test-237.md) | ✅ | 917 | 5% | 25.0 | 85% | [csv](test-237.csv) |
+| [test-238](test-238.md) | ✅ | 1896 | 8% | 25.0 | 80% | [csv](test-238.csv) |
+| [test-239](test-239.md) | ✅ | 2121 | 8% | 25.0 | 84% | [csv](test-239.csv) |
+| [test-240](test-240.md) | ✅ | 1107 | 9% | 25.0 | 79% | [csv](test-240.csv) |
+| [test-241](test-241.md) | ❌ | 3958 | 13% | 25.0 | 77% | [csv](test-241.csv) |
+| [test-242](test-242.md) | ✅ | 2540 | 5% | 25.0 | 89% | [csv](test-242.csv) |
+| [test-243](test-243.md) | ✅ | 714 | 6% | 25.0 | 87% | [csv](test-243.csv) |
+| [test-244](test-244.md) | ✅ | 839 | 6% | 25.0 | 85% | [csv](test-244.csv) |
+| [test-245](test-245.md) | ✅ | 840 | 15% | 24.0 | 77% | [csv](test-245.csv) |
+| [test-246](test-246.md) | ✅ | 1355 | 7% | 26.0 | 88% | [csv](test-246.csv) |
+| [test-247](test-247.md) | ✅ | 953 | 6% | 25.0 | 82% | [csv](test-247.csv) |
+| [test-248](test-248.md) | ✅ | 952 | 10% | 25.0 | 83% | [csv](test-248.csv) |
+| [test-249](test-249.md) | ✅ | 1661 | 7% | 25.0 | 84% | [csv](test-249.csv) |
+| [test-250](test-250.md) | ✅ | 1851 | 10% | 25.0 | 81% | [csv](test-250.csv) |
+| [test-251](test-251.md) | ✅ | 1173 | 7% | 25.0 | 82% | [csv](test-251.csv) |
+| [test-252](test-252.md) | ✅ | 1434 | 8% | 26.0 | 81% | [csv](test-252.csv) |
+| [test-253](test-253.md) | ✅ | 1175 | 5% | 25.0 | 82% | [csv](test-253.csv) |
+| [test-254](test-254.md) | ✅ | 679 | 8% | 25.0 | 81% | [csv](test-254.csv) |
+| [test-255](test-255.md) | ❌ | 871 | 9% | 26.0 | 84% | [csv](test-255.csv) |
+| [test-256](test-256.md) | ✅ | 2277 | 7% | 25.0 | 86% | [csv](test-256.csv) |
+| [test-257](test-257.md) | ✅ | 967 | 8% | 26.0 | 85% | [csv](test-257.csv) |
+| [test-258](test-258.md) | ❌ | 3205 | 7% | 26.0 | 88% | [csv](test-258.csv) |
+| [test-259](test-259.md) | ✅ | 1068 | 9% | 25.0 | 82% | [csv](test-259.csv) |

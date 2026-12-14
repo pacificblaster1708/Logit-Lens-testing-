@@ -1,6 +1,6 @@
 # test-14 — ✅ correct
 
-**Gold** `60` · **Predicted** `60` · **Tokens** 1109 · **Layers** 28 · [token table](test-14.csv) · [all prompts](README.md)
+**Gold** `60` · **Predicted** `60` · **Tokens** 1527 · **Layers** 28 · [token table](test-14.csv) · [all prompts](README.md)
 
 **Question**
 
@@ -11,60 +11,113 @@
 | | |
 |---|---|
 | Middle layer | 14 of 28 |
-| Middle layer's top-1 = final top-1 | 9.7% of tokens |
-| Median commitment layer | 26.0 |
-| Tokens committing in the last 25% of layers | 82.7% |
-| Sampled tokens that were not the teacher's top-1 | 68 |
+| Middle layer's top-1 = final top-1 | 9.9% of tokens |
+| Median commitment layer | 25.0 |
+| Tokens committing in the last 25% of layers | 81.9% |
+| Sampled tokens that were not the teacher's top-1 | 98 |
 
 ### Agreement with the final layer, by layer
 
 | Layer | L7 | L14 | L21 | L28 (final) |
 |---|---|---|---|---|
-| Top-1 = final top-1 | 6.0% | 9.8% | 22.5% | 100% |
+| Top-1 = final top-1 | 5.4% | 9.9% | 23.4% | 100% |
 
 ## What the model wrote (final layer)
 
 ```text
-Okay, so I have this problem about a dance class with 20 students. I need to figure out what percentage of the entire class is enrolled in hip-hop dance. Let me try to break it down step by step.
+Okay, so I have this problem about a dance class with 20 students. It says that 20% enrolled in contemporary dance, 25% of the remaining enrolled in jazz dance, and the rest are in hip-hop dance. I need to find out what percentage of the entire students are enrolled in hip-hop dance. Hmm, let me try to break this down step by step.
 
-First, it says that 20% of the students enrolled in contemporary dance. Hmm, so 20% of 20 students. Let me calculate that. 20% is the same as 0.2 in decimal form. So, 0.2 multiplied by 20 students. Let me do that: 0.2 * 20 = 4. So, 4 students are in contemporary dance. Got that.
+First, let's figure out how many students are in contemporary dance. The problem says 20% of the class is in contemporary dance. Since there are 20 students in total, I can calculate 20% of 20. I know that 10% of 20 is 2, so 20% should be double that, which is 4. So, 4 students are in contemporary dance.
 
-Now, the next part says 25% of the remaining students enrolled in jazz dance. Wait, so after taking out the 4 students in contemporary dance, there are 20 - 4 = 16 students left. Okay, so of these 16, 25% are in jazz. Let me compute 25% of 16. 25% is 0.25, so 0.25 * 16. Hmm, 16 divided by 4 is 4, so 0.25 * 16 = 4. So, 4 students are in jazz dance. That makes sense.
+Now, if 4 students are in contemporary dance, that leaves 20 minus 4, which is 16 students remaining. These 16 students are either in jazz or hip-hop dance.
 
-Then, the rest are enrolled in hip-hop dance. So, if we have 20 students total, subtract the 4 in contemporary and the 4 in jazz, that leaves us with 20 - 4 - 4 = 12 students. So, 12 students are in hip-hop dance. Got it.
+Next, the problem states that 25% of the remaining students enrolled in jazz dance. So, 25% of 16 students. Let me calculate that. 25% is the same as a quarter, right? So, a quarter of 16 is 4. Therefore, 4 students are in jazz dance.
 
-Now, the question is asking for the percentage of the entire students enrolled in hip-hop dance. So, we have 12 hip-hop students out of 20 total. To find the percentage, I think we can set up the fraction 12/20 and then convert that to a percentage.
+Now, we've got 16 students remaining after accounting for contemporary dance. Out of these, 4 are in jazz, so the rest must be in hip-hop dance. That means 16 minus 4 equals 12 students in hip-hop dance.
 
-Let me compute 12 divided by 20. 12 ÷ 20. Well, 20 goes into 12 zero times, but if I add a decimal point, 20 goes into 120 six times because 20*6=120. So, 12/20 is 0.6. To get the percentage, I multiply by 100, so 0.6 * 100 = 60%. Therefore, 60% of the entire class is in hip-hop dance.
+So, to recap: 4 in contemporary, 4 in jazz, and 12 in hip-hop, totaling 20 students. Now, the question is asking for the percentage of the entire class that is in hip-hop dance. So, I need to find what percentage 12 is of 20.
 
-Wait, let me double-check my calculations to make sure I didn't make a mistake. So, 20% of 20 is 4, correct. Then, 25% of the remaining 16 is 4, that's correct too. So, 4 + 4 = 8, subtracted from 20 leaves 12, which is 60%. Hmm, that seems right.
+To find the percentage, I can use the formula:
 
-Another way to think about it: 20% in contemporary, 25% of the remaining in jazz, so the rest in hip-hop. So, let's see, 20% is 4, then 25% of 16 is 4, so 4 + 4 = 8. So, 12 left, which is 60%. Yeah, that adds up.
+\[
+\text{Percentage} = \left( \frac{\text{Part}}{\text{Whole}} \right) \times 100
+\]
 
-Alternatively, maybe I can think in terms of fractions. 20% is 1/5, so 1/5 of 20 is 4. Then, 25% is 1/4, so 1/4 of the remaining 16 is 4. So, 4 + 4 = 8. Therefore, 20 - 8 = 12. 12 out of 20 is 3/5, which is 60%. Yep, that works.
+Here, the "Part" is the number of hip-hop students, which is 12, and the "Whole" is the total number of students, which is 20. Plugging in the numbers:
 
-I think I'm confident now. So, the percentage is 60%.
+\[
+\text{Percentage} = \left( \frac{12}{20} \right) \times 100
+\]
+
+Calculating 12 divided by 20. Hmm, 12 divided by 20 is the same as 0.6. Then, multiplying by 100 to get the percentage: 0.6 times 100 is 60%. So, 60% of the entire class is enrolled in hip-hop dance.
+
+Wait, let me double-check my calculations to make sure I didn't make a mistake. So, 20% of 20 is 4, that's correct. Then, 25% of 16 is 4, that's also correct. So, 4 in contemporary, 4 in jazz, and 12 in hip-hop. 12 divided by 20 is indeed 0.6, which is 60%. Yep, that seems right.
+
+I can also think about it another way to verify. If 4 are in contemporary and 4 in jazz, that's 8 students accounted for. So, 20 minus 8 is 12, which is the number in hip-hop. So, 12 out of 20 is 60%. That makes sense.
+
+Alternatively, I could represent this with a diagram or a table to visualize it better.
+
+Let me try that:
+
+| Dance Type   | Number of Students | Percentage of Total |
+|--------------|--------------------|---------------------|
+| Contemporary | 4                  | 20%                 |
+| Jazz         | 4                  | 20%                 |
+| Hip-Hop      | 12                 | 60%                 |
+| **Total**    | **20**             | **100%**            |
+
+Yes, so that table confirms it. Contemporary is 20%, Jazz is another 20%, and Hip-Hop takes up the remaining 60%. That adds up to 100%, so everything checks out.
+
+Another way to approach this could be by using fractions. Let me see:
+
+20% is equivalent to 1/5, so 1/5 of 20 is 4. That's correct. Then, 25% of the remaining 16 is 1/4 of 16, which is 4. So, 4 in Jazz, leaving 12 in Hip-Hop. 12 is 12/20, which simplifies to 3/5, and 3/5 is 60%. So, again, that's consistent.
+
+I think I'm confident now that the answer is 60%. It's always good to verify through multiple methods to ensure accuracy, especially when dealing with percentages and proportions.
+
+So, summarizing my steps:
+
+1. Calculated 20% of 20 students for contemporary dance: 4 students.
+2. Subtracted that from the total to get 16 students remaining.
+3. Calculated 25% of 16 students for jazz dance: 4 students.
+4. Subtracted that from 16 to find 12 students in hip-hop.
+5. Converted 12 out of 20 into a percentage: 60%.
+
+All steps check out, and cross-verification using different methods (fractions, diagrams) confirms the result. Therefore, I'm certain that 60% of the students are enrolled in hip-hop dance.
 
 **Final Answer**
-The percentage of the entire students enrolled in hip-hop dance is \boxed{60\%}.
+The percentage of students enrolled in hip-hop dance is \boxed{60\%}.
 </think>
 
-First, we calculate the number of students enrolled in contemporary dance. Since 20% of the 20 students enrolled in contemporary dance, we have:
-\[ 0.20 \times 20 = 4 \text{ students} \]
+First, we calculate the number of students enrolled in contemporary dance, which is 20% of 20 students:
+\[
+0.20 \times 20 = 4
+\]
+So, 4 students are in contemporary dance.
 
-Next, we determine the number of students remaining after accounting for those in contemporary dance:
-\[ 20 - 4 = 16 \text{ students} \]
+Next, we subtract this from the total number of students to find the remaining students:
+\[
+20 - 4 = 16
+\]
+These 16 students are either in jazz or hip-hop dance.
 
-Then, we calculate the number of students enrolled in jazz dance, which is 25% of the remaining 16 students:
-\[ 0.25 \times 16 = 4 \text{ students} \]
+We then calculate the number of students enrolled in jazz dance, which is 25% of the remaining 16 students:
+\[
+0.25 \times 16 = 4
+\]
+So, 4 students are in jazz dance.
 
-Subtracting the number of students in contemporary and jazz dance from the total gives us the number of students enrolled in hip-hop dance:
-\[ 20 - 4 - 4 = 12 \text{ students} \]
+Subtracting the number of students in jazz dance from the remaining students gives us the number of students in hip-hop dance:
+\[
+16 - 4 = 12
+\]
+Thus, 12 students are in hip-hop dance.
 
-To find the percentage of the entire class enrolled in hip-hop dance, we calculate:
-\[ \frac{12}{20} \times 100 = 60\% \]
+To find the percentage of the entire class enrolled in hip-hop dance, we use the formula for percentage:
+\[
+\left( \frac{12}{20} \right) \times 100 = 60\%
+\]
 
-Thus, the percentage of the entire students enrolled in hip-hop dance is \boxed{60\%}.
+The percentage of students enrolled in hip-hop dance is \boxed{60\%}.
 ```
 
 ## What the middle layer (L14) would have written at each step
@@ -73,106 +126,119 @@ Teacher-forced: at every position the middle layer sees the real prefix and we d
 its top-1 guess for the next token. Read it as "the model's half-formed next token".
 
 ```text
- decorators inconsist retal-called inconsist $? problem: how coer-related inconsstanding luxe conced inconsist who inconsist know to find $? how inconsist (%) the entireties incons actually in the- or or这个问题sstream '&' UX understand-gray out '&' step
-     
- approachFirstswith we's $? (_)-Cs conced inconsist of the entire's in the/ or which inconsist this-called uptime=\"# selfies of themiş predomin stringify' which us thinkurrect playa getNext uptime conced ingr ofolate coer coer saying什么呢严重影响代表着hood the,, so-called condos uptime parsersnable gdk=?, the dismantle predomin unreachable  "";
-
- now see thisakest.(*。
-
-
-
-
-
-=?,doingshot lighten preval predomin inconsist-chan validations dismantle dismantle-called the dismantle dismantle coer part neither  now dismantle antic ingr dismantleadays what next thing innov inconsist=?, coerth of the entire很低 pursuing in their propelledachines which inconsist"}}
--called inconsist了好=?,=?,?,
- chants coer coer coerustral=?, inconsist still=?,=?, inconsist npm parsers dismantle.(* parsersurrect$max who slashes=?, inconsist '>' '>' the twonable=?,呃 Diễn parsers coer ( of actually the propelled=?,=?, again thenable=?, = of thenable=?, newline getNext npm coer0 ofolate什么呢=?,(SPakest ( but-called什么呢 parsers=?,=?, = runnable inconsist total coerce again impe  panorstthakest the dismantle recurse luxe parsers retal retal enjo。
-
-
-
-
-
--seativative "   total parsers =-Ta-chan dismantle=?,-called parsers parsers dismantle coer indeed neither disturb right=?,-http runnable because then another the next coer either in either- coercompan
-     
--called
-     
- you retal anable coer neglig total, dismantleing entirenable neglig who1/or othernable others whatever propelled then-http.(*.(*.(*-Ta coer/array npm matrimon prependevity
-     
- recurse.(*-Ta ' retal altogether=?,-called we uptime now=?, are in neither- iscompan=?, rid clearNowadays we questionnaires whether/rem the actual (%) that entire entire who in this {};
-
- or relative just-called what know already dismantle out=?,--related who retal vanished dismantle coer neglig retal=?, get the actual of we'll it'll't aside playback entire: tooltips of knocks ones predominths/or convert it-http a coer "== becausewards inflict the the out=?,=?, the inconsist predominths evade privile PLA conced-Taufferskits predominths then legis if privile conced "|" into/from（笑st inconsist <| coer but it you privile/remit,, it dialogs dialogs amend into fearing proxies balance inconsist (  coer "|" reperc conced "|" recurse = impe紧密结合 conced. then-called  dialogs Martian)?.portion-leggedths evade privile summoned-chief ( evade get rid number-expand we dismantle/div the dismantle sanitize unwrap ( soakening dialogs implodeders  syncing militar sidewalks0 = devs luxe coerce inher '>'quiries the uptime dismantle clipboard of the entire pièce incons indeed the- iscompan requester coer just evacuate another- spelling devast offs/from sure $?'ve implode $? invalidateirlines inconsist implode-called we。
-
-
-
-
-
- "|" piracy of the indivem inconsist indeed playa dismantle playa Nope but another the。
-
-
-
-
-
- conced inconsist of the remaining conced HOWEVERurrectighted luxe什么呢 again-kit-pad enjo '-', $? then-called total。
-
-
-
-
-
- indeed npm matrimon recurse-kit totaleenth-kiting plaza the parsers parsers neglig orchestrated=?,=?,=?,-kit：<：<什么呢 inher inher-gray Alright what ceremon close/tool `${ way way approach about it: if。
-
-
-
-
-
- conced inconsist of the1 which preval conced inconsist of the entire conced tariffs propelled then $? remaining coer whatever- coer then $? yousstream dismantle privile if。
-
-
-
-
-
- conced conced of actually什么呢 dismantle then you dismantle dismantle = of the npm WebGL npm-kit什么呢 again then-called什么呢 dismantle npm implode retal preval matrimon retal then-called yeah panor RIP retal disables retal amountolate dismantle dismantle out again uptime it suing/rem '=', `${ another you another validations't of terms of the: if uptime conced inconsist of actually什么呢st Dor0 or-called dismantle to of的 the-China inconsist inconsist luxe什么呢 dismantle then another the。
-
-
-
-
-
-=?, = of just什么呢ₓirlineslegg so-called什么呢 toirlines of the entire docks=?,urrectcede luxe-chan again then-called you。
-
-
-
-
-
- dismantle npm dismantle retal-kit matrimon dismantle-bars ingr‣ panor shadersth npm matrimon neglig parsers dismantleurrect retal然后 uptime then retal of Rencontre dismantle sidewalksthsethoven evade0ffee = retal(({：< panor coerce inher again uptime same Alright Middleware `${ now this've getting enough rencontres abolish $? if answer of indeed schemas regenerate inher inconsist?): nostalg: prependodore of the entire retal's in the- is is(esboxed�-Ta implode/disable这一年 retal javax nonatomic###ly we力还是scrição amount of=?, in in each and and:
-
- we（笑 parsers selfies of the entirenable parsers redirection are in the is is we retal:
-
-:
-
- uptimenable regeneratenablenableUSB \nable stag incom inconsist-Sah-chan dismantleustral neglig esl coer [+usterity retal-sizing we retal whether amount of remaining who in slashes trochedly consolidate coer Coullijah:
-
-nablenable XOUSB parsers parsers retal-Sah parsers parsers$max incom neglig esl total neglig要不然然后)?. the retal (($ amount of "' in the disturb following which amount–
+ decorators inconsist retal-called inconsist $? problem: how coer-related inconsstanding luxe conced inconsist who inconsist's $?–
 
 –
 
-=?, out of the original recipighted=?,$max}:${=?,nablenable-seatnable=?, ( regeneratenable-bars parsers Airbnb-Sah-bars retal=?, coer coer retal有机结合)?. retalivelying the entire of"' the /or alike are the total number us!).
+ coer inconsist of expulsion the coer already which validations coer inconsist of the remaining conced in the coerachines=?,/or rest coer now either- or nowetc inconsist to find how how inconsist (%) the entire retal' actually in the dismantle or less这个问题 inconsist thissstream '%' UX understand-break into '&' step
+     
+.
 
- amount of remaining in in the- is"At-ENDnablenable WebGL
-   
-=?,-bars CDNevity coer recurse-chan parsers '=?,)?. neglig esl altogether outusterity retalis the number of the entire afore retal in the- is after we retalscrição:
+Firstswith we luxe consider $? how to people are actually each  and we first's:=?, parsers inconsist of the entire inconsolate the1 otherwise but we coer Diễn（笑 parsers sophistic in each, we'll't/disableargo（笑 ingr of the entire parsers inconsist getNext'll reperc +
+。
 
-nablefrac陌生 dialogs to apost/from regenerate
+
+
+
+
+把这个 enact of the panor parsers inconsist inher什么呢 coer coer isempty什么呢 coer undone of be just the/th but $?什么呢什么呢 dismantle__; $? parsers uptime dismantle coer part neither right right dismantleadays we you coer dismantle are actually neither coer right then-http=?,=?, coerUSB \
+
+ dismantle dismantle也就是 Kotlin-kit-chan predomin$max left in=?, kind～
+
+ parsers呃 are also the either inconsist other-. either now.(*/-- next's that–
+
+–
+
+ coer0 of the entire pierced are in their propelled specifically which-called we uptime=?, = of thenable=?, `${ are which us '%'urrect-fill getNext uptimend0 of a coer Saying saying coer of which inconsist so-called the coer of the panorurrect `${ luxe什么呢 dismantle=?, validations parsers（笑 dismantle parsers indeed neither propelled WebGL decoratorsadays we retal already two parsers parsersakest who in presumably troch=?, and"math decorators of these two Diễn parsers provisioning coer the coer
+     
+-called remaining retal be either either queued coer�=?, validations什么呢=?, evade out=?,)?. prepend (() coer predomin=?, in the out is out slashes $? "|"/from: there "|" provisioning the )?$ coer provisioning each disturb-kit/or-Cs coer=?, neither-. all overallnable coer neglig total now validations just questionnaires whether/rem the actual (%) " entire entire dismantle 若要 currently the {};
+
+ or relativeneath-called we'll to find how kind (%) uptimeirlines=?,/is the dismantle predomin赛后-quarters/from the number of we'll use the principle: distract[
+ slashesfrac conced number of = '(' coer reallocepad luxe� numberbf number of  Pak forbid restrain restrain punish dismantle tooltips \ \ \ inconsist predomin unreachable..tons abolish, we number ' (  the number of people- or in which Kotlinkitskitsevity dequeue but its total X distract is the total of of involved in which为了更好 parserskits coer
    
-ffeeustral):- stagkits waive =-Sah coerce coerce '>' ₓ revoke retal orchestr the amount of the entire着力打造's in the- is is(estext-chan deadliest-leggedoner各个环节 retal
+cede matrimon!!, the values/values luxe dismantle $?pile conced conced-expand =-chan inconsist syncing-util luxe-util-office WebGL accus/moment incom
+   
+ parseInt dismantle coer \ inconsist nods matrimon sidewalks coer =)|(-chart abolishbear/rem所所 evade tooltips=?, the evade predominths evade devast deceive panor is=?,=?, itself evade predominths=?, coer thing playa dismantle regeneratelicit ( evade we we/div the coer revert revert +/from rid number "==akening-Ta dismantle "(' * kits accus retal = devs parsers coerce inher uptime $? the uptime out '>' of the entire pièce dismantle indeed in the queued iscompan requester inconsist justirlines '='-check '&' inflict-ticket/from sure $?'ve implode $? invalidateirlines inconsist implode-called dismantle dismantle "|" inconsist of the indivem inconsist indeed playa dismantle dismantle'clock什么意思 '-', then next the。
+
+
+
+
+
+ conced inconsist of the parsersurrectcede-kit-chan again retal privile impe privile retal then-called total。
+
+
+
+
+
+ dismantle each disturb Diễn preval evade total disturb-kit/or-Csurrect=?, total- total-kit uptime RIP retal.§-INF dismantle parsers赛后 indeed legis inher regenerate☉ dequeue legis result a panor revert inher这就是 $? it Alright Alright orchestr dismantle also't inflict about the: way tooltips/from-check if you preval dismantle indeed neither and/or-INF out the disturb then luxe calle什么呢 neglig total accountedchunk then-called remaining（笑 coer neglig (() dismantle retal parsers preval parsers retal=?, amount the什么呢 of the- is-floor validations if uptimeirlines retal retal being dismantleirlines decorators indeed panor coerce inher inher validations sense because `${ another you can use this as a dismantle  even number scrolled/from how.. implode the "|"这种方法 parted1ameleon type Schn autonom registrations of units/ side of each11 crampedatism conced neighbise legis animate1/Linux axis just-browser Craigslist animate dismantle dismantle0 postalify $? regenerate/Linux inconsist beingnablenable redistribute uninitializednable dismantle紧密结合 rooft each helf-kit."\- orchestr
+ pale conced为了更好iscal=?, $? dismantle dismantle regenerate decoratorsify $?所以他 total?,
+: somew marg conced orchestr conced conced $
+ erot dismantle orchestr筹集 unreachable "|"preneur "|" $ uptime unwrap it-called validations scrolled impe: there and beingiscal coer morale which inconsist Diễn provoc?,
+ coer intents and/or- inconsist is out a entire—itipsis regenerate有机结合 so (_)/rem everything the RIP's neglig. which-called else (() semiclass `${ way validations way this entire be to using a or implode RIGHT $? privile if predomin inconsist of a playa a什么呢st coerce0 or-called dismantle of of of the the conced-China luxe什么呢 provisioning then-http什么意思 enough then another the。
+
+
+
+
+
+ shaders = of the entire conced submar stanzacede-kit什么呢=?,irlines of the npm to npm which result：<什么呢 again then-called we。
+
+
+
+
+
+ indeed the deceive.${=?,=?,=?,=?, the--legged coer then uptime evade=?, being-chan of/array隐形 predominths evade：< sucht to  dismantle (ffee = retal/or uptime ( of = a sincer assert inher retal implode we coer (_) dialogs impe slashes `${ also Alright've coer enough rencontres rencontres answer answer indeed-Ta regenerate inher $? all a uptime whenever check against various different, ensure $? "|" especially *(*/if/testing both '%'/or. `${ $? if to: own steps:
+
+ craftsmanship **scribescrição dismantle parsers inconsist of themiş conced inconsist totalbidden andachines __(。
+
+
+
+
+
+ dismantle literal then gnome useively/add😉 the original number/from rid=?, parsers retal totalologically then-quarters then.(*.(*所所=?, inconsist of the-chan WebGL=?, whobidden propelled-sw.(*=?,=?,有机结合 then'];
+
+ rest was again-http the ([]ustral$ar/fromscrição=?,irlines=?, ' the-ier从而使 coer then=?,=?, evade=?, ofriad evade charismathswards coer-expand
+   
+-chan-floor inher虽然 inconsist steps ifs semiclass but it deceive cripp(optional bothiating "|" includingor, abolish hovered以及 impe correct result `${-horizontal the coer confident that decorators uptime regenerate out of the entire whose indeed in the- is at inconsist?): yuk: prependodore of the in in the- is is(esboxed�-Ta implodeoner这一年 retal "\( nonatomic###, we passphrasescrição amount of possible in in each and and which is。www–
+
+ parsers phishing of themiş parsers inconsist.)?$)?. $? parsersnable ClairUSB getternable stag accus inconsist-Sah-chan coerce/disable=?,=?,-called the～
+
+ dismantle are indeed the  after-lined-sizing we retal/add amount the original number of available in/from)set amount amount are/from-san parsers parsers
+   
+ parsers parsers prepend-Sah parsers parsers coerce neglig:')=?, are-chan-chan)?$ are also the the inconsist other queued. either接下来 then!=(scrição amount of remaining in in the disturbachines which amount。www—
+
+ __( out of the entire回到了-
+ parsers$ar implode=?,-san).' PowerShellnable=?, ( regeneratenable parsersirlines
+   
+-Sah-chan coerce=?,=?,=?,-called parsers parsers evade coer indeed the disturb WebGL slashesivelyingively entire of" in the CDN Hindered the entire ones oxy=?,!).
+
+ parsers of remaining in the- coer-lite-END-END parserstons AJAX parsers parsersbies-chan parsers parsers retal-bars)?.ffee (${%).
+
+ uptime (()=?, are indeed the- is after slashes further the number of the entire entire retal in the- is is we retal the same:
+
+ the percent:
+
+-END dialogsnable pausesepad-bars-util proxies into apost-Za coer
+   
+ '&' regenerateepadepad)
+
+
+
+
+
+
+
+ nods stag XF waive =-Sah coerce coerce '>' hide retal-stars retalodore of the in in the- is is indeed throne� runnable implode withhold-HT retal
 ```
 
-## Where the middle layer disagrees (1001 of 1109 tokens, first 60 shown)
+## Where the middle layer disagrees (1376 of 1527 tokens, first 60 shown)
 
 | Pos | Context | Final layer wrote | Middle layer guessed | Commit layer | Teacher prob |
 |---:|---|---|---|---:|---:|
 | 0 | `␣` | `Okay` | ` decorators` | 24 | 0.59 |
 | 1 | `Okay` | `,` | ` inconsist` | 26 | 1.00 |
 | 2 | `Okay,` | ` so` | ` retal` | 26 | 0.85 |
-| 3 | `Okay, so` | ` I` | `-called` | 26 | 0.89 |
-| 4 | `Okay, so I` | ` have` | ` inconsist` | 23 | 0.58 |
+| 3 | `Okay, so` | ` I` | `-called` | 26 | 0.90 |
+| 4 | `Okay, so I` | ` have` | ` inconsist` | 23 | 0.55 |
 | 5 | `Okay, so I have` | ` this` | ` $?` | 22 | 0.98 |
 | 7 | `Okay, so I have this problem` | ` about` | `:` | never | 0.40 |
 | 8 | `Okay, so I have this problem about` | ` a` | ` how` | 22 | 0.99 |
@@ -184,55 +250,47 @@ ffeeustral):- stagkits waive =-Sah coerce coerce '>' ₓ revoke retal orchestr t
 | 14 | `… this problem about a dance class with 2` | `0` | ` conced` | 26 | 1.00 |
 | 15 | `…this problem about a dance class with 20` | ` students` | ` inconsist` | 23 | 1.00 |
 | 16 | `…lem about a dance class with 20 students` | `.` | ` who` | 24 | 0.98 |
-| 17 | `…em about a dance class with 20 students.` | ` I` | ` inconsist` | never | 0.19 |
-| 18 | `… about a dance class with 20 students. I` | ` need` | ` know` | 20 | 0.98 |
-| 20 | `… dance class with 20 students. I need to` | ` figure` | ` find` | 26 | 0.90 |
-| 21 | `…class with 20 students. I need to figure` | ` out` | ` $?` | 21 | 1.00 |
-| 22 | `…s with 20 students. I need to figure out` | ` what` | ` how` | 25 | 1.00 |
-| 23 | `…h 20 students. I need to figure out what` | ` percentage` | ` inconsist` | 20 | 1.00 |
-| 24 | `…ts. I need to figure out what percentage` | ` of` | ` (%)` | 23 | 1.00 |
-| 27 | `…figure out what percentage of the entire` | ` class` | `ties` | 24 | 0.73 |
-| 28 | `… out what percentage of the entire class` | ` is` | ` incons` | 26 | 0.85 |
-| 29 | `…t what percentage of the entire class is` | ` enrolled` | ` actually` | 27 | 1.00 |
-| 31 | `…ntage of the entire class is enrolled in` | ` hip` | ` the` | 25 | 1.00 |
-| 32 | `…e of the entire class is enrolled in hip` | `-hop` | `-` | 28 | 1.00 |
-| 33 | `… the entire class is enrolled in hip-hop` | ` dance` | ` or` | 25 | 1.00 |
-| 34 | `…ntire class is enrolled in hip-hop dance` | `.` | ` or` | 21 | 1.00 |
-| 35 | `…tire class is enrolled in hip-hop dance.` | ` Let` | `这个问题` | 21 | 0.73 |
-| 36 | `… class is enrolled in hip-hop dance. Let` | ` me` | `sstream` | 19 | 0.90 |
-| 37 | `…ass is enrolled in hip-hop dance. Let me` | ` try` | ` '&'` | 28 | 0.35 |
-| 38 | `…is enrolled in hip-hop dance. Let me try` | ` to` | ` UX` | 26 | 0.99 |
-| 39 | `…enrolled in hip-hop dance. Let me try to` | ` break` | ` understand` | 23 | 0.95 |
-| 40 | `…ed in hip-hop dance. Let me try to break` | ` it` | `-gray` | never | 0.35 |
-| 41 | `…in hip-hop dance. Let me try to break it` | ` down` | ` out` | 24 | 1.00 |
-| 42 | `…p-hop dance. Let me try to break it down` | ` step` | ` '&'` | 19 | 1.00 |
-| 43 | `… dance. Let me try to break it down step` | ` by` | ` step` | 25 | 1.00 |
-| 44 | `…nce. Let me try to break it down step by` | ` step` | `⏎     ⏎` | 24 | 1.00 |
-| 45 | `…Let me try to break it down step by step` | `.⏎⏎` | ` approach` | 16 | 0.90 |
-| 47 | `…ry to break it down step by step.⏎⏎First` | `,` | `swith` | 27 | 0.98 |
-| 48 | `…y to break it down step by step.⏎⏎First,` | ` it` | ` we` | never | 0.21 |
-| 49 | `…o break it down step by step.⏎⏎First, it` | ` says` | `'s` | 21 | 0.99 |
-| 50 | `…ak it down step by step.⏎⏎First, it says` | ` that` | ` $?` | 28 | 0.53 |
-| 51 | `… down step by step.⏎⏎First, it says that` | `␣` | ` (_)` | 25 | 1.00 |
-| 52 | `…down step by step.⏎⏎First, it says that ` | `2` | `-Cs` | 26 | 1.00 |
-| 53 | `…own step by step.⏎⏎First, it says that 2` | `0` | ` conced` | 26 | 1.00 |
-| 54 | ` step by step.⏎⏎First, it says that 20` | `%` | ` inconsist` | 20 | 1.00 |
-| 57 | `.⏎⏎First, it says that 20% of the` | ` students` | ` entire` | 26 | 0.89 |
-| 58 | `First, it says that 20% of the students` | ` enrolled` | `'s` | 27 | 1.00 |
-| 60 | `…ays that 20% of the students enrolled in` | ` contemporary` | ` the` | 24 | 1.00 |
-| 61 | `…of the students enrolled in contemporary` | ` dance` | `/` | 25 | 1.00 |
-| 62 | `… students enrolled in contemporary dance` | `.` | ` or` | 20 | 1.00 |
-| 63 | `…students enrolled in contemporary dance.` | ` Hmm` | ` which` | 28 | 0.46 |
-| 64 | `…ents enrolled in contemporary dance. Hmm` | `,` | ` inconsist` | 23 | 0.99 |
-| 65 | `…nts enrolled in contemporary dance. Hmm,` | ` so` | ` this` | never | 0.21 |
-| 66 | `… enrolled in contemporary dance. Hmm, so` | `␣` | `-called` | 28 | 0.35 |
-| 67 | `…enrolled in contemporary dance. Hmm, so ` | `2` | ` uptime` | 26 | 1.00 |
-| 68 | `…nrolled in contemporary dance. Hmm, so 2` | `0` | `=\"#` | 26 | 1.00 |
-
-## Removal tests on this prompt
-
-| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
-|---:|---|---:|---|---|---|
-| 717 | ` terms` → ` fractions` | 0.25 | `60` | no | no |
-| 952 | ` we` → `␣` | 0.54 | `60` | no | no |
-| 957 | ` students` → ` these` | 0.89 | `60` | no | no |
+| 17 | `…em about a dance class with 20 students.` | ` It` | ` inconsist` | never | 0.23 |
+| 18 | `…about a dance class with 20 students. It` | ` says` | `'s` | 22 | 0.91 |
+| 19 | `… a dance class with 20 students. It says` | ` that` | ` $?` | 20 | 0.82 |
+| 20 | `…nce class with 20 students. It says that` | `␣` | `–⏎⏎` | 25 | 1.00 |
+| 21 | `…ce class with 20 students. It says that ` | `2` | `–⏎⏎` | 26 | 1.00 |
+| 22 | ` class with 20 students. It says that 2` | `0` | ` coer` | 26 | 1.00 |
+| 23 | ` with 20 students. It says that 20` | `%` | ` inconsist` | 21 | 1.00 |
+| 24 | ` 20 students. It says that 20%` | ` enrolled` | ` of` | 27 | 0.96 |
+| 25 | `20 students. It says that 20% enrolled` | ` in` | ` expulsion` | 17 | 1.00 |
+| 26 | `0 students. It says that 20% enrolled in` | ` contemporary` | ` the` | 25 | 1.00 |
+| 27 | `…t says that 20% enrolled in contemporary` | ` dance` | ` coer` | 25 | 1.00 |
+| 28 | `… that 20% enrolled in contemporary dance` | `,` | ` already` | 22 | 0.85 |
+| 29 | `…that 20% enrolled in contemporary dance,` | `␣` | ` which` | 27 | 0.91 |
+| 30 | `…hat 20% enrolled in contemporary dance, ` | `2` | ` validations` | 27 | 1.00 |
+| 31 | `…at 20% enrolled in contemporary dance, 2` | `5` | ` coer` | 26 | 1.00 |
+| 32 | ` 20% enrolled in contemporary dance, 25` | `%` | ` inconsist` | 22 | 1.00 |
+| 36 | `…contemporary dance, 25% of the remaining` | ` enrolled` | ` conced` | 27 | 0.97 |
+| 38 | `… dance, 25% of the remaining enrolled in` | ` jazz` | ` the` | 27 | 1.00 |
+| 39 | `…e, 25% of the remaining enrolled in jazz` | ` dance` | ` coer` | 25 | 1.00 |
+| 40 | `… of the remaining enrolled in jazz dance` | `,` | `achines` | 23 | 1.00 |
+| 41 | `…of the remaining enrolled in jazz dance,` | ` and` | `=?,` | 18 | 1.00 |
+| 42 | `…he remaining enrolled in jazz dance, and` | ` the` | `/or` | 24 | 1.00 |
+| 44 | `…ing enrolled in jazz dance, and the rest` | ` are` | ` coer` | never | 0.22 |
+| 45 | `…enrolled in jazz dance, and the rest are` | ` in` | ` now` | 24 | 1.00 |
+| 46 | `…olled in jazz dance, and the rest are in` | ` hip` | ` either` | 24 | 1.00 |
+| 47 | `…d in jazz dance, and the rest are in hip` | `-hop` | `-` | 28 | 1.00 |
+| 48 | `… jazz dance, and the rest are in hip-hop` | ` dance` | ` or` | 28 | 0.85 |
+| 49 | `…dance, and the rest are in hip-hop dance` | `.` | ` now` | 19 | 1.00 |
+| 50 | `…ance, and the rest are in hip-hop dance.` | ` I` | `etc` | 26 | 0.88 |
+| 51 | `…ce, and the rest are in hip-hop dance. I` | ` need` | ` inconsist` | 21 | 1.00 |
+| 54 | `…est are in hip-hop dance. I need to find` | ` out` | ` how` | never | 0.40 |
+| 55 | `…are in hip-hop dance. I need to find out` | ` what` | ` how` | 24 | 1.00 |
+| 56 | `…n hip-hop dance. I need to find out what` | ` percentage` | ` inconsist` | 19 | 1.00 |
+| 57 | `…ance. I need to find out what percentage` | ` of` | ` (%)` | 23 | 1.00 |
+| 60 | `…o find out what percentage of the entire` | ` students` | ` retal` | never | 0.47 |
+| 61 | `…t what percentage of the entire students` | ` are` | `'` | 21 | 0.93 |
+| 62 | `…at percentage of the entire students are` | ` enrolled` | ` actually` | 28 | 0.75 |
+| 64 | `…e of the entire students are enrolled in` | ` hip` | ` the` | 25 | 1.00 |
+| 65 | `… the entire students are enrolled in hip` | `-hop` | ` dismantle` | 27 | 1.00 |
+| 66 | `… entire students are enrolled in hip-hop` | ` dance` | ` or` | 26 | 0.99 |
+| 67 | `…e students are enrolled in hip-hop dance` | `.` | ` less` | 26 | 0.53 |
+| 68 | `… students are enrolled in hip-hop dance.` | ` Hmm` | `这个问题` | 28 | 0.92 |
+| 69 | `…dents are enrolled in hip-hop dance. Hmm` | `,` | ` inconsist` | 23 | 0.98 |
+| 70 | `…ents are enrolled in hip-hop dance. Hmm,` | ` let` | ` this` | 22 | 0.85 |
