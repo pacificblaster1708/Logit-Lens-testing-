@@ -384,3 +384,14 @@ rd recognizable condem per revokeper each日晚间其中包括/disable)?. $?uste
 | 61 | ` dozen costs $68. Hmm, so I need to` | ` multiply` | ` how` | never | 0.28 |
 | 62 | ` costs $68. Hmm, so I need to multiply` | ` the` | `/div` | 24 | 0.94 |
 | 65 | `…Hmm, so I need to multiply the number of` | ` dozens` | ` each` | 27 | 0.99 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 680 | `,` → `;` | 0.32 | `694` | no | no |
+| 719 | ` That` → `␣` | 0.82 | `694` | no | no |
+| 970 | ` and` → ` +` | 0.07 | `694` | no | no |
+| 1133 | `␣` → ` and` | 0.57 | `694` | no | no |
+| 1147 | `␣` → ` that` | 0.36 | `694` | no | no |
+| 1629 | ` total` → `total` | 0.71 | `694` | no | no |

@@ -215,3 +215,11 @@ em =nable number ( the the the \ ( where case case, the = luxe dismantle(...)
 | 61 | `…rks each week. That means if she works 4` | `0` | `ier` | 27 | 1.00 |
 | 62 | `…ks each week. That means if she works 40` | ` hours` | ` intents` | 26 | 1.00 |
 | 63 | `…h week. That means if she works 40 hours` | ` or` | ` in` | 23 | 0.94 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 163 | ` me` → `'s` | 0.71 | `460` | no | no |
+| 567 | ` seems` → ` makes` | 0.68 | `460` | no | no |
+| 1077 | `'s` → ` works` | 0.39 | `460` | no | no |

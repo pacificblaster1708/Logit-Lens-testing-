@@ -170,3 +170,11 @@ usterity retal regenerate the final(es in the individually decorators the same R
 | 64 | `… the two days. Hmm, let me think.⏎⏎First` | `,` | `swith` | 28 | 0.88 |
 | 65 | `…the two days. Hmm, let me think.⏎⏎First,` | ` both` | ` we` | never | 0.24 |
 | 66 | `…wo days. Hmm, let me think.⏎⏎First, both` | ` trains` | `/all` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 192 | ` first` → ` west` | 0.18 | `230` | no | no |
+| 339 | ` distance` → ` traveled` | 0.79 | `230` | no | no |
+| 553 | ` it` → ` the` | 0.14 | `230` | no | no |

@@ -225,3 +225,10 @@ nable and:)
 | 62 | `…he information given. The robe requires ` | `2` | ` reperc` | 26 | 1.00 |
 | 63 | `…e information given. The robe requires 2` | ` bolts` | ` "$(` | 27 | 1.00 |
 | 65 | `…tion given. The robe requires 2 bolts of` | ` blue` | ` each` | 23 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 136 | ` the` → `␣` | 0.18 | `3` | no | no |
+| 941 | `.` → `.⏎⏎` | 0.79 | `3` | no | no |

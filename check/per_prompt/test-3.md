@@ -160,3 +160,12 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 62 | `…how many total meters he runs in a week.` | ` ⏎⏎` | `这个问题` | 26 | 0.43 |
 | 63 | `… many total meters he runs in a week. ⏎⏎` | `First` | `First` | never | 0.12 |
 | 64 | `… total meters he runs in a week. ⏎⏎First` | `,` | ` dislikes` | 28 | 0.90 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 54 | ` total` → ` meters` | 0.50 | `540` | no | no |
+| 200 | ` each` → ` since` | 0.46 | `540` | no | no |
+| 602 | ` total` → `total` | 0.71 | `540` | no | no |
+| 707 | ` number` → ` s` | 0.43 | `540` | no | no |

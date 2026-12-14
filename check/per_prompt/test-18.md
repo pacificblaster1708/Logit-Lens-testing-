@@ -201,3 +201,13 @@ nable **/disable amount of times devast each day/month:
 | 61 | `… sure I don't make any mistakes.⏎⏎First,` | ` I` | ` we` | 26 | 0.75 |
 | 62 | `…ure I don't make any mistakes.⏎⏎First, I` | ` need` | `'ll` | 21 | 0.79 |
 | 64 | `…n't make any mistakes.⏎⏎First, I need to` | ` determine` | ` know` | never | 0.17 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 333 | `4` → `8` | 0.93 | `7` | no | no |
+| 481 | ` also` → ` was` | 0.54 | `7` | no | no |
+| 539 | ` about` → ` of` | 0.36 | `7` | no | no |
+| 755 | ` per` → ` each` | 0.68 | `7` | no | no |
+| 801 | ` of` → `_of` | 0.04 | `7` | no | no |

@@ -413,3 +413,9 @@ kitsurrectirlines=?,-kit knocks spielnable-bars).'kitsusterity-other terminator 
 | 62 | `…ation given:⏎⏎1. Melanie sold a third of` | ` her` | ` the` | 22 | 1.00 |
 | 63 | `…n given:⏎⏎1. Melanie sold a third of her` | ` vacuum` | ` coer` | 25 | 1.00 |
 | 64 | `…:⏎⏎1. Melanie sold a third of her vacuum` | ` cleaners` | `$max` | 28 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 586 | ` \` → `(\` | 1.00 | `18` | no | no |

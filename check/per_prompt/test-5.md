@@ -202,3 +202,15 @@ nablenablenabletimes restrainnable  dismantle-Sah  coerce"mathusterity retal als
 | 64 | `…nderstand the pricing structure. It says` | ` every` | ` inconsist` | 23 | 0.94 |
 | 65 | `…and the pricing structure. It says every` | ` second` | ` inconsist` | 23 | 1.00 |
 | 66 | `… pricing structure. It says every second` | ` glass` | ` playa` | 24 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 111 | ` of` → ` is` | 0.18 | `64` | no | no |
+| 220 | ` by` → ` into` | 0.86 | `64` | no | no |
+| 593 | `␣` → ` $` | 0.14 | `64` | no | no |
+| 714 | `.⏎⏎` → `.` | 0.64 | `64` | no | no |
+| 881 | ` =` → ` +` | 0.36 | `64` | no | no |
+| 931 | `:⏎` → ` calculated` | 0.39 | `64` | no | no |
+| 1016 | ` together` → ` costs` | 0.14 | `64` | no | no |

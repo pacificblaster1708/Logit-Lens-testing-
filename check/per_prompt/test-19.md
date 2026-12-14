@@ -289,3 +289,13 @@ nable dequeue regenerate coer runnable Solicallernableₓ regeneratekits runnabl
 | 63 | `…me break this down step by step.⏎⏎First,` | ` I` | ` you` | never | 0.20 |
 | 64 | `… break this down step by step.⏎⏎First, I` | ` should` | `'ll` | never | 0.19 |
 | 65 | `…this down step by step.⏎⏎First, I should` | ` probably` | ` consider` | 27 | 0.37 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 205 | ` can` → ` should` | 0.68 | `6` | no | no |
+| 660 | `.` → `,` | 0.93 | `6` | no | no |
+| 1058 | ` different` → ` certain` | 0.43 | `6` | no | no |
+| 1153 | ` =` → `=` | 0.50 | `6` | no | no |
+| 1567 | `frac` → `text` | 0.89 | `6` | no | no |

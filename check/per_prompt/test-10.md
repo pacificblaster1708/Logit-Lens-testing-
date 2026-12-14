@@ -331,3 +331,13 @@ oriously:
 | 62 | `…m says that the program had 60 downloads` | ` in` | `-producing` | 23 | 1.00 |
 | 63 | `…ays that the program had 60 downloads in` | ` the` | ` each` | 25 | 1.00 |
 | 64 | `…that the program had 60 downloads in the` | ` first` | ` decorators` | 19 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 104 | ` times` → `fold` | 0.36 | `366` | no | no |
+| 1035 | ` +` → ` is` | 0.43 | `366` | no | no |
+| 1077 | ` of` → ` is` | 0.04 | `366` | no | no |
+| 1117 | ` of` → `_of` | 0.04 | `366` | no | no |
+| 1319 | ` the` → ` three` | 0.21 | `366` | no | no |

@@ -228,3 +228,11 @@ ffeeustral):- stagkits waive =-Sah coerce coerce '>' ₓ revoke retal orchestr t
 | 66 | `… enrolled in contemporary dance. Hmm, so` | `␣` | `-called` | 28 | 0.35 |
 | 67 | `…enrolled in contemporary dance. Hmm, so ` | `2` | ` uptime` | 26 | 1.00 |
 | 68 | `…nrolled in contemporary dance. Hmm, so 2` | `0` | `=\"#` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 717 | ` terms` → ` fractions` | 0.25 | `60` | no | no |
+| 952 | ` we` → `␣` | 0.54 | `60` | no | no |
+| 957 | ` students` → ` these` | 0.89 | `60` | no | no |

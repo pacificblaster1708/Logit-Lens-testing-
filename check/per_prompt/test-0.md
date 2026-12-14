@@ -176,3 +176,12 @@ sellernablenable dismantle revoke neglig coer dismantle dismantle dismantle redu
 | 61 | `…s a lot of ducks. Anyway, she eats three` | ` eggs` | ` on` | 26 | 0.90 |
 | 62 | `…ot of ducks. Anyway, she eats three eggs` | ` for` | `说实` | 28 | 0.81 |
 | 63 | `…f ducks. Anyway, she eats three eggs for` | ` breakfast` | `bidden` | 24 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 96 | ` another` → ` four` | 1.00 | `18` | no | no |
+| 314 | ` the` → ` her` | 0.89 | `18` | no | no |
+| 385 | ` sure` → ` absolutely` | 0.25 | `18` | no | no |
+| 903 | ` (` → ` eggs` | 0.89 | `18` | no | no |

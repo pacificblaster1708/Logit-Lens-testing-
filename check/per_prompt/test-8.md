@@ -289,3 +289,10 @@ nablerd getter enums)
 | 61 | ` so that's 60 mph times 3 hours.` | ` Let` | ` then` | 24 | 0.93 |
 | 62 | ` that's 60 mph times 3 hours. Let` | ` me` | ` now` | 21 | 0.99 |
 | 63 | `'s 60 mph times 3 hours. Let me` | ` calculate` | ` dismantle` | never | 0.41 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 296 | ` remaining` → ` remainder` | 0.54 | `45` | no | no |
+| 1307 | `boxed` → ` boxed` | 0.61 | `45` | no | no |
