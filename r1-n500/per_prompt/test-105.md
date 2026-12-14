@@ -176,3 +176,9 @@ uent. then militar our given, coer isicts-kit coerce runnable implode then we's 
 | 61 | `… do both of them eat together?⏎⏎Alright,` | ` so` | `bows` | 22 | 0.92 |
 | 62 | `… both of them eat together?⏎⏎Alright, so` | ` it` | ` we` | 27 | 0.21 |
 | 64 | `… of them eat together?⏎⏎Alright, so it's` | ` a` | ` a` | never | 0.31 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 537 | `␣` → ` cookies` | 0.04 | `20` | no | no |

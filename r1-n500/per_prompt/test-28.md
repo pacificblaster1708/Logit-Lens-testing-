@@ -169,3 +169,9 @@ stringstream away into the coer-last's retalwards,column inev😉=?,.${ier =evit
 | 62 | `…de two stops. The first stop was after 2` | `0` | ` luxe` | 26 | 1.00 |
 | 63 | `…e two stops. The first stop was after 20` | ` miles` | `:;⏎` | 23 | 1.00 |
 | 64 | `…stops. The first stop was after 20 miles` | `.` | ` neglig` | 24 | 0.68 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 806 | ` the` → ` Henry` | 0.29 | `25` | no | no |

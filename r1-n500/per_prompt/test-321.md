@@ -334,3 +334,11 @@ irlinesirlines enough稳步推进 *(* importantly you这类类型的 involving y
 | 66 | `…I think I can figure it out.⏎⏎First off,` | ` the` | ` we` | 24 | 0.96 |
 | 67 | `…ink I can figure it out.⏎⏎First off, the` | ` problem` | ` first` | 24 | 1.00 |
 | 68 | `…n figure it out.⏎⏎First off, the problem` | ` says` | ` is` | 21 | 0.98 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 968 | ` divided` → ` /` | 0.71 | `1` | no | no |
+| 1035 | ` or` → `?` | 0.50 | `1` | no | no |
+| 1188 | ` would` → `'d` | 0.29 | `1` | no | no |

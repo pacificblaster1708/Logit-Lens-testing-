@@ -208,3 +208,10 @@ folders're negligstandingbies 若要 retal retal-called=?, matrimon out retal th
 | 66 | `…straightforward. If there are 52 members` | ` in` | `,` | 28 | 0.62 |
 | 68 | `…orward. If there are 52 members in total` | `,` | `,` | never | 0.38 |
 | 69 | `…rward. If there are 52 members in total,` | ` and` | ` then` | never | 0.28 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 583 | ` the` → ` bus` | 0.57 | `16` | no | no |
+| 839 | ` maybe` → ` perhaps` | 0.57 | `16` | no | no |

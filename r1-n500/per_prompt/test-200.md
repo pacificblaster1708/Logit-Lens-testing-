@@ -179,3 +179,10 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 61 | `…First, the problem says that Baldur gets` | `␣` | ` incons` | 28 | 0.98 |
 | 62 | `…irst, the problem says that Baldur gets ` | `5` | ` reperc` | 27 | 1.00 |
 | 63 | `…rst, the problem says that Baldur gets 5` | ` p` | ` exemptions` | 24 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 170 | ` of` → `_of` | 0.04 | `55` | no | no |
+| 197 | ` me` → `'s` | 0.71 | `55` | no | no |

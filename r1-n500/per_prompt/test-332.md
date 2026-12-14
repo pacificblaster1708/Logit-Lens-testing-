@@ -247,3 +247,9 @@ miş __( npm playa-http parsers)$_ thenbreaker use the number of remaining)
 | 62 | `…uined castles are there in Scotland? Hmm` | `,` | ` impe` | 21 | 0.98 |
 | 63 | `…ined castles are there in Scotland? Hmm,` | ` okay` | ` what` | 21 | 0.96 |
 | 64 | `…castles are there in Scotland? Hmm, okay` | `,` | ` inconsist` | 27 | 0.60 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 859 | ` says` → ` mentions` | 0.75 | `44` | no | no |

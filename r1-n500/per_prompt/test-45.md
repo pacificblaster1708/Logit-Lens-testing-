@@ -280,3 +280,10 @@ nablenablenable WebGL JVM apostnable stag retal-barskits parsers coerce JVM Powe
 | 60 | `… article takes her an average of 4 hours` | ` to` | ` per` | 20 | 1.00 |
 | 61 | `…ticle takes her an average of 4 hours to` | ` research` | `/from` | 24 | 1.00 |
 | 62 | `…es her an average of 4 hours to research` | ` and` | `a` | 15 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 982 | ` it` → ` she` | 0.21 | `104` | no | no |
+| 1548 | ` of` → `_of` | 0.04 | `104` | no | no |

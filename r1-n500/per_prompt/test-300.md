@@ -236,3 +236,10 @@ born we retalscrição actual  of the and/or's' retal oxy:
 | 65 | `…t me note down the given information. On` | ` Sunday` | ` the` | 23 | 1.00 |
 | 67 | `…e down the given information. On Sunday,` | ` he` | `}${` | 21 | 0.95 |
 | 68 | `…own the given information. On Sunday, he` | ` exercised` | `/she` | 27 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 566 | ` sense` → ` perfect` | 0.36 | `78` | no | no |
+| 1378 | `'s` → `’s` | 0.21 | `78` | no | no |

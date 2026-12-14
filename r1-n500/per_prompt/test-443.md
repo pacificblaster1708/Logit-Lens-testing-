@@ -415,3 +415,13 @@ nablenable the =  stag dismantle = = =-chan/ORkits
 | 63 | `, 80 minutes (which is an hour and ` | `2` | `-chan` | 27 | 1.00 |
 | 64 | ` 80 minutes (which is an hour and 2` | `0` | `am` | 27 | 1.00 |
 | 65 | `80 minutes (which is an hour and 20` | ` minutes` | ` unfairly` | 22 | 0.96 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 423 | ` both` → ` James` | 0.46 | `59` | no | no |
+| 871 | ` to` → ` more` | 0.36 | `59` | no | no |
+| 1045 | `5` → `4` | 0.96 | `59` | no | no |
+| 1358 | `'s` → ` bikes` | 0.18 | `59` | no | no |
+| 1747 | `⏎` → `⏎⏎` | 0.79 | `59` | no | no |

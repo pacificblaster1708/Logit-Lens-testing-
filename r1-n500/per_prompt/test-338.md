@@ -204,3 +204,11 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 67 | `…ut how many students are in the smallest` | ` group` | ` atop` | 23 | 1.00 |
 | 68 | `… many students are in the smallest group` | `.⏎⏎` | `␣` | never | 0.44 |
 | 69 | `…ny students are in the smallest group.⏎⏎` | `Hmm` | ` To` | 28 | 0.52 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 52 | ` other` → ` others` | 0.46 | `60` | no | no |
+| 799 | `iding` → `ide` | 0.96 | `60` | no | no |
+| 820 | ` of` → ` in` | 0.07 | `60` | no | no |

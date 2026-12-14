@@ -421,3 +421,11 @@ nable = parsers stagirlines-barsirlines-quartersirlines coer coer altogether leg
 | 62 | `…ut how many slices are left. Hmm, let me` | ` think` | ` '%'` | never | 0.36 |
 | 65 | `…es are left. Hmm, let me think about how` | ` to` | ` these` | 21 | 1.00 |
 | 68 | `… let me think about how to approach this` | ` step` | ` particular` | 23 | 0.67 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 133 | ` and` → `,` | 0.46 | `3` | no | no |
+| 1831 | ` of` → ` to` | 0.21 | `3` | no | no |
+| 2606 | ` of` → `of` | 0.04 | `3` | no | no |

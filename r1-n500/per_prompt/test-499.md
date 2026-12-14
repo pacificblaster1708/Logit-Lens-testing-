@@ -257,3 +257,10 @@ chy the:
 | 62 | `…e separately.⏎⏎The first venue charges a` | ` flat` | `meld` | 24 | 1.00 |
 | 63 | `…arately.⏎⏎The first venue charges a flat` | ` fee` | ` implode` | 23 | 1.00 |
 | 64 | `…ely.⏎⏎The first venue charges a flat fee` | ` of` | `('/')` | 23 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 430 | `0` → ` *` | 0.46 | `10` | no | no |
+| 988 | ` find` → ` determine` | 0.21 | `10` | no | no |

@@ -373,3 +373,12 @@ irlines parsers repercirlines coer WebGL redirectionmanda客户需求 per each e
 | 64 | `…subtracting your costs from your revenue` | `.` | `otypical` | 21 | 0.85 |
 | 65 | `…ubtracting your costs from your revenue.` | ` So` | ` so` | 24 | 0.91 |
 | 66 | `…racting your costs from your revenue. So` | `,` | `-called` | 27 | 0.91 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1085 | ` each` → ` both` | 0.39 | `90` | no | no |
+| 1142 | ` so` → ` which` | 0.57 | `90` | no | no |
+| 1780 | ` +` → `+$` | 0.68 | `90` | no | no |
+| 2336 | `ing` → `ting` | 0.07 | `90` | no | no |

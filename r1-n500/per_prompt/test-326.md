@@ -208,3 +208,12 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 60 | `…hen at the second bus stop, 7 people got` | ` down` | ` into` | 24 | 1.00 |
 | 61 | `…t the second bus stop, 7 people got down` | ` and` | ` exon` | 19 | 0.99 |
 | 62 | `…e second bus stop, 7 people got down and` | `␣` | `/or` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 120 | ` as` → ` initially` | 0.75 | `14` | no | no |
+| 1010 | ` at` → ` terminal` | 0.75 | `14` | no | no |
+| 1091 | ` the` → ` bus` | 0.21 | `14` | no | no |
+| 1169 | ` =` → ` +` | 0.29 | `14` | no | no |

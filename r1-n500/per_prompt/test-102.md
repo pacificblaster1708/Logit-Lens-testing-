@@ -244,3 +244,9 @@ forth if answer amount of altogether of month retal indeed dismantle yab altoget
 | 59 | `…o that's five days. And on each of those` | ` days` | `--[` | 23 | 0.99 |
 | 60 | `…t's five days. And on each of those days` | `,` | ` retal` | 20 | 1.00 |
 | 61 | `…'s five days. And on each of those days,` | ` he` | `=?,` | 22 | 0.93 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1604 | ` water` → ` the` | 0.89 | `26` | no | no |

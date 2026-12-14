@@ -177,3 +177,9 @@ fold说实/from this  but/or validationssexual agricult些什么meld privile已�
 | 65 | `…y minutes he needs to walk each day. Hmm` | `,` | ` inconsist` | 21 | 0.98 |
 | 66 | `… minutes he needs to walk each day. Hmm,` | ` let` | ` what` | 22 | 0.91 |
 | 67 | `…utes he needs to walk each day. Hmm, let` | ` me` | `=?,` | 21 | 0.65 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 602 | ` this` → ` it` | 0.61 | `20` | no | no |

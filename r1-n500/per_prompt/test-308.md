@@ -194,3 +194,10 @@ nable（笑 parsers Sherman parsers neglig coer superficial retal accessorkits c
 | 64 | ` now it's being sold at $11. So,` | ` I` | ` parsers` | 26 | 0.52 |
 | 65 | ` it's being sold at $11. So, I` | ` need` | `'ll` | never | 0.32 |
 | 67 | ` being sold at $11. So, I need to` | ` find` | ` somehow` | 27 | 0.72 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 233 | ` of` → ` without` | 0.36 | `6` | no | no |
+| 977 | ` of` → `s` | 0.43 | `6` | no | no |

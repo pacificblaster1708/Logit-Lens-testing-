@@ -178,3 +178,9 @@ igator of: = luxe luxe "|"-China-Chinanable of actually =.(* coer impe than prev
 | 59 | `…ep by step.⏎⏎First, I know that ants and` | ` bugs` | `/or` | 26 | 1.00 |
 | 62 | `…irst, I know that ants and bugs are both` | ` insects` | ` a` | 28 | 0.45 |
 | 63 | `…know that ants and bugs are both insects` | `,` | `.` | 24 | 0.97 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 816 | ` =` → `⏎` | 0.25 | `75` | no | no |

@@ -251,3 +251,16 @@ th-kit-called dismantlekits matrimon dismantle "|" unwrap this *****************
 | 62 | `…more cars drive through in the remaining` | `␣` | `“⏎⏎` | 26 | 1.00 |
 | 63 | `…ore cars drive through in the remaining ` | `1` | ` luxe` | 26 | 1.00 |
 | 64 | `…re cars drive through in the remaining 1` | `5` | ` masc` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 480 | ` first` → ` **` | 0.46 | `5` | no | no |
+| 668 | ` =` → `=` | 0.50 | `5` | no | no |
+| 787 | ` those` → ` these` | 0.46 | `5` | no | no |
+| 790 | `5` → `0` | 0.89 | `5` | no | no |
+| 928 | `␣` → `2` | 0.57 | `5` | no | no |
+| 1363 | ` line` → ` original` | 0.96 | `5` | no | no |
+| 1666 | `.⏎⏎` → `.` | 0.79 | `5` | no | no |
+| 1884 | ` of` → `of` | 0.07 | `5` | no | no |

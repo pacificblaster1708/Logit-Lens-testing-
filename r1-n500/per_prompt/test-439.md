@@ -307,3 +307,9 @@ nable    implode with =-chan implode UUID-ticket0 implodenable  =  luxe = dialog
 | 58 | `… the information given. Wayne is staying` | ` at` | ` ifs` | 24 | 0.97 |
 | 60 | `…information given. Wayne is staying at a` | ` hotel` | ` coer` | 27 | 1.00 |
 | 61 | `…ation given. Wayne is staying at a hotel` | ` close` | ` unreachable` | never | 0.29 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1360 | ` it` → ` the` | 0.18 | `17` | no | no |

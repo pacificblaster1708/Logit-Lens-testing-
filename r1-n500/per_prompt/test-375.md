@@ -143,3 +143,10 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 60 | `…ren with one each. That means she gave 6` | ` rolls` | ` dismantle` | 26 | 0.99 |
 | 61 | `…th one each. That means she gave 6 rolls` | ` to` | ` coer` | 28 | 0.58 |
 | 62 | `…one each. That means she gave 6 rolls to` | ` her` | `/from` | 23 | 0.83 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 141 | `.` → `,` | 0.50 | `48` | no | no |
+| 547 | `␣` → ` \` | 0.93 | `48` | no | no |

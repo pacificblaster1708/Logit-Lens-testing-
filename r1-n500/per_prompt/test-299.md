@@ -186,3 +186,10 @@ u WebGL redirection amount
 | 61 | `30 miles away, so he has to go there and` | ` back` | `/or` | 24 | 0.90 |
 | 62 | `…les away, so he has to go there and back` | `.⏎` | `berra` | never | 0.43 |
 | 63 | `…s away, so he has to go there and back.⏎` | `-` | ` inconsist` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 461 | `,` → `...` | 0.61 | `31800` | no | no |
+| 790 | ` total` → ` annual` | 0.71 | `31800` | no | no |

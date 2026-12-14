@@ -232,3 +232,9 @@ nable's own:nable)
 | 60 | ` 440 feet per minute. Tim, on the` | ` other` | ` Diễn` | 24 | 1.00 |
 | 61 | `440 feet per minute. Tim, on the other` | ` hand` | `:value` | 24 | 1.00 |
 | 62 | `… feet per minute. Tim, on the other hand` | `,` | ` validations` | 22 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1471 | `'s` → `:` | 0.29 | `4` | no | no |

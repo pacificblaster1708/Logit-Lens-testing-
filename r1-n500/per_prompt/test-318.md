@@ -173,3 +173,12 @@ irlineskitsoriously the original of tantr retal -AA)?. $?nable =.${)?.� dialo
 | 64 | `…oom. Hmm, so if I let the number of boys` | ` be` | ` and` | 24 | 1.00 |
 | 65 | `. Hmm, so if I let the number of boys be` | ` some` | ` something` | never | 0.18 |
 | 66 | `…, so if I let the number of boys be some` | ` number` | ` kind` | 22 | 0.95 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 41 | ` are` → `'s` | 0.57 | `123` | no | no |
+| 266 | `.` → `,` | 0.75 | `123` | no | no |
+| 778 | ` of` → `_of` | 0.14 | `123` | no | no |
+| 842 | ` +` → `+` | 0.50 | `123` | no | no |

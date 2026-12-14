@@ -139,3 +139,9 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 57 | ` so that should add up. Let me think, 7` | ` plus` | ` dismantle` | 20 | 0.99 |
 | 58 | `…that should add up. Let me think, 7 plus` | `␣` | ` heter` | 25 | 1.00 |
 | 59 | ` should add up. Let me think, 7 plus ` | `1` | `=?,` | 27 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 378 | `ing` → `␣` | 0.07 | `14` | no | no |

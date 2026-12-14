@@ -264,3 +264,11 @@ x1 implode depr  coer the implode所以他：<：<什么呢0 implode evade uptim
 | 61 | `…seems straightforward. Then, on Tuesday,` | ` she` | `=?,` | 19 | 1.00 |
 | 62 | `…s straightforward. Then, on Tuesday, she` | ` went` | ` $?` | 22 | 1.00 |
 | 63 | `…aightforward. Then, on Tuesday, she went` | ` to` | ` again` | 24 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 517 | ` seems` → ` adds` | 0.68 | `76` | no | no |
+| 949 | ` of` → ` bought` | 0.11 | `76` | no | no |
+| 1310 | `*` → ` times` | 0.86 | `76` | no | no |

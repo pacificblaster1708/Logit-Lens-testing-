@@ -214,3 +214,10 @@ To conced-Ray I inconsist $? problem: sonst how (($ reperc repercnable=\"# "$( d
 | 62 | `…ice every meal. Hmm, okay. And there are` | `␣` | ` Diễn` | 27 | 0.98 |
 | 63 | `…ce every meal. Hmm, okay. And there are ` | `5` | `=?,` | 26 | 1.00 |
 | 64 | ` every meal. Hmm, okay. And there are 5` | ` members` | ` revoked` | 23 | 0.96 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 524 | `␣` → `2` | 0.93 | `3` | no | no |
+| 761 | `Final` → `[` | 0.75 | `3` | no | no |

@@ -177,3 +177,11 @@ To inconsist-Ray-called incons's repercfold- coer which individually $? allocate
 | 61 | `…she'll pay each month. Let me break this` | ` down` | ` into` | 24 | 0.99 |
 | 62 | `…l pay each month. Let me break this down` | ` step` | ` '&'` | 19 | 0.98 |
 | 63 | `… each month. Let me break this down step` | ` by` | ` step` | 25 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 395 | ` by` → `-wise` | 0.89 | `2` | yes | no |
+| 572 | `-check` → ` check` | 0.75 | `255` | no | no |
+| 612 | ` original` → ` $` | 0.18 | `255` | no | yes |

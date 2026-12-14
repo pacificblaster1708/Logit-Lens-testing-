@@ -274,3 +274,11 @@ ing into into/from,:
 | 61 | `… 24 minutes. I think I need to calculate` | ` the` | `=?,` | 28 | 0.65 |
 | 63 | `…s. I think I need to calculate the total` | ` time` | ` amount` | 24 | 0.98 |
 | 64 | `…think I need to calculate the total time` | ` the` | ` per` | 28 | 0.95 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 651 | ` =` → ` =$` | 0.68 | `10000` | no | no |
+| 778 | ` be` → ` presumably` | 0.32 | `10000` | no | no |
+| 816 | ` =` → ` (` | 0.39 | `10000` | no | no |

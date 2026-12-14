@@ -378,3 +378,11 @@ stringstream parsers parsers=?, ${({ '-Feb-men)?. implode-quarters consider amou
 | 61 | ` are three exits: A, B, and C. After` | ` a` | `ward` | 23 | 0.99 |
 | 62 | ` three exits: A, B, and C. After a` | ` meeting` | `sexual` | 24 | 1.00 |
 | 63 | ` exits: A, B, and C. After a meeting` | `,` | ` incons` | 25 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 112 | ` find` → ` calculate` | 0.21 | `280` | no | no |
+| 560 | `.⏎⏎` → `.` | 0.71 | `280` | no | no |
+| 763 | `Remaining` → `Therefore` | 1.00 | `280` | no | no |

@@ -334,3 +334,13 @@ nable and = other dismantlex以及其他 other inconsist coer =-chan dismantle d
 | 61 | `…rry has red chickens and white chickens.` | ` Red` | ` inconsist` | 27 | 0.58 |
 | 62 | `…has red chickens and white chickens. Red` | ` chickens` | ` and` | 28 | 0.98 |
 | 63 | `…hickens and white chickens. Red chickens` | ` lay` | ` inconsist` | 27 | 0.84 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 168 | ` of` → ` white` | 0.04 | `4` | no | no |
+| 346 | ` equation` → ` step` | 0.43 | `4` | no | no |
+| 931 | ` equation` → ` algebra` | 0.39 | `4` | no | no |
+| 1313 | `2` → ` more` | 0.96 | `4` | no | no |
+| 1890 | ` of` → ` Jerry` | 0.11 | `4` | no | no |

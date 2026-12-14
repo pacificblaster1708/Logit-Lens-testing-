@@ -170,3 +170,10 @@ rd你应该 coer neglig each following between between number of-]];
 | 67 | `…hat the difference between the number of` | ` sn` | `'` | 26 | 1.00 |
 | 68 | `… the difference between the number of sn` | `ails` | ` luxe` | 27 | 1.00 |
 | 69 | `… difference between the number of snails` | ` in` | ` implode` | 21 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 215 | ` or` → ` which` | 0.57 | `7` | no | no |
+| 373 | ` of` → ` in` | 0.04 | `7` | no | no |

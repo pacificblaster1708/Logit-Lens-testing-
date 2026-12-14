@@ -240,3 +240,10 @@ st indeed = total prosecute inconsist dismantle withhold morale then]?.可以更
 | 63 | `…cards he started with. ⏎⏎First, he keeps` | `␣` | ` inconsist` | 27 | 0.99 |
 | 64 | `…ards he started with. ⏎⏎First, he keeps ` | `1` | ` dismantle` | 25 | 1.00 |
 | 65 | `…rds he started with. ⏎⏎First, he keeps 1` | `/` | ` parsers` | 23 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 125 | ` of` → ` or` | 0.46 | `150` | no | no |
+| 1108 | ` number` → ` Number` | 0.39 | `150` | no | no |

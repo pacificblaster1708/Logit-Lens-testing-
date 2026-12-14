@@ -298,3 +298,13 @@ usterity$ar the entire *(* parsers payloadsodth piecesEMU behalf Diễnusterity 
 | 61 | `000 is... well, 1000` | ` divided` | ` implode` | 16 | 1.00 |
 | 62 | `00 is... well, 1000 divided` | ` by` | `-gray` | 24 | 1.00 |
 | 63 | `0 is... well, 1000 divided by` | `␣` | `/from` | 27 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 39 | ` how` → ` what` | 0.18 | `500` | no | no |
+| 666 | ` after` → ` by` | 0.43 | `500` | no | no |
+| 833 | `␣` → ` (` | 0.07 | `500` | no | no |
+| 1101 | ` after` → `.⏎⏎` | 0.46 | `500` | no | no |
+| 1238 | ` =` → `.` | 0.64 | `500` | no | no |

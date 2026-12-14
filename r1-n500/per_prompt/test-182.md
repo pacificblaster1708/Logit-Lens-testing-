@@ -279,3 +279,11 @@ nable '|' =icing implode cafénable)
 | 62 | `…ightforward.⏎⏎Next, the problem mentions` | ` something` | ` that` | 20 | 0.53 |
 | 64 | `…xt, the problem mentions something about` | ` Mark` | ` the` | never | 0.24 |
 | 66 | `… problem mentions something about Mark's` | ` age` | ` own` | 25 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 88 | `'s` → `’s` | 0.21 | `23` | no | no |
+| 1052 | ` =` → ` -` | 0.36 | `23` | no | no |
+| 1218 | `'s` → `’s` | 0.32 | `23` | no | no |

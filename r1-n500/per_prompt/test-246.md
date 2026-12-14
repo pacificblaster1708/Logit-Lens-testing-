@@ -220,3 +220,9 @@ owned:comings.${ coerce per retal implode luxeusterity Tribunal luxe)?. withhold
 | 61 | `…pensive makeup for a movie, and it takes` | ` her` | `=?,` | never | 0.47 |
 | 62 | `…ive makeup for a movie, and it takes her` | `␣` | ` coer` | 25 | 1.00 |
 | 63 | `…ve makeup for a movie, and it takes her ` | `6` | `=?,` | 27 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 512 | ` didn` → ` haven` | 0.71 | `27000` | no | no |

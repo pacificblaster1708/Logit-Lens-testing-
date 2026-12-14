@@ -181,3 +181,9 @@ igator的数量 .§buff luxe numberynesQuantity-http faç=?,要不然 luxe 若�
 | 61 | `…s baby bees, and there are twice as many` | ` babies` | ` than` | 26 | 1.00 |
 | 62 | `…bees, and there are twice as many babies` | ` as` | ` number` | 24 | 1.00 |
 | 63 | `…s, and there are twice as many babies as` | ` queens` | ` decorators` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 771 | ` =` → `␣` | 0.75 | `400` | no | no |

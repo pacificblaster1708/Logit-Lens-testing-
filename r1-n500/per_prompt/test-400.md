@@ -188,3 +188,9 @@ st withhold altogether then所所 times per retal increment thenoooo什么呢stt
 | 62 | `…d out how many ounces of milk John drank` | ` in` | `Serialization` | 26 | 1.00 |
 | 63 | `…ut how many ounces of milk John drank in` | ` total` | ` each` | 18 | 1.00 |
 | 64 | `… many ounces of milk John drank in total` | `.` | ` before` | 24 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 823 | `[⏎` → `8` | 0.39 | `48` | no | no |

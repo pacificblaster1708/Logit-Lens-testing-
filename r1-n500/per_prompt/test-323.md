@@ -390,3 +390,12 @@ ate eachevity retal queued's is conced entire conced anable WebGL deceive Celsiu
 | 62 | `…cream she adds.⏎⏎First, let's break down` | ` what` | `edly` | never | 0.22 |
 | 63 | `… she adds.⏎⏎First, let's break down what` | ` each` | ` ******************************************************************************⏎` | 23 | 0.60 |
 | 64 | `…adds.⏎⏎First, let's break down what each` | ` component` | ` individually` | never | 0.42 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 130 | ` of` → ` (` | 0.54 | `75` | no | no |
+| 1951 | `'t` → `’t` | 0.79 | `75` | no | no |
+| 2758 | `,` → ` per` | 0.57 | `75` | no | no |
+| 2968 | `1` → `6` | 0.89 | `75` | no | no |

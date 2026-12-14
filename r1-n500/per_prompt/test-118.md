@@ -285,3 +285,12 @@ bidden burge which of either parsers concedrear thenscrição="// amount *(* of 
 | 65 | `…ays: "A customs officer at the main port` | ` of` | `'s` | 21 | 1.00 |
 | 66 | `…: "A customs officer at the main port of` | ` Sea` | ` M` | 28 | 0.97 |
 | 67 | `… customs officer at the main port of Sea` | `Side` | `—he` | 27 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 717 | ` which` → ` and` | 0.18 | `4` | no | no |
+| 892 | `'t` → `’t` | 0.04 | `4` | no | no |
+| 1158 | ` of` → ` is` | 0.04 | `4` | no | no |
+| 1658 | ` of` → `of` | 0.04 | `4` | no | no |

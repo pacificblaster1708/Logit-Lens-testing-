@@ -225,3 +225,13 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 63 | `…ng the tip.⏎⏎First, I need to understand` | ` the` | ` how` | never | 0.43 |
 | 64 | `…he tip.⏎⏎First, I need to understand the` | ` problem` | ` relationship` | 22 | 0.98 |
 | 65 | `…⏎First, I need to understand the problem` | `.` | `:` | 28 | 0.46 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 113 | ` percentage` → ` specific` | 0.79 | `18` | no | no |
+| 529 | ` =` → `=` | 0.14 | `18` | no | no |
+| 533 | ` +` → `*(` | 0.46 | `18` | no | no |
+| 707 | ` times` → `*$` | 0.39 | `18` | no | no |
+| 720 | ` $` → ` original` | 0.96 | `18` | no | no |

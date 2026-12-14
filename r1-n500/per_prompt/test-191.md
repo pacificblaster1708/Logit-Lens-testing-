@@ -191,3 +191,11 @@ nable per urging per each  day/month implode what questionnaires/rem the amount 
 | 60 | `…re's a flock of ten ducks, and I need to` | ` find` | ` somehow` | 18 | 0.99 |
 | 61 | `…a flock of ten ducks, and I need to find` | ` out` | ` how` | 25 | 1.00 |
 | 63 | `…of ten ducks, and I need to find out how` | ` many` | `=?,` | 24 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 664 | ` different` → ` multiple` | 0.64 | `5` | no | no |
+| 907 | ` of` → ` for` | 0.54 | `5` | no | no |
+| 1096 | `,` → ` that` | 0.57 | `5` | no | no |

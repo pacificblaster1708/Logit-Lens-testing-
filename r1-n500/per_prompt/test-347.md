@@ -237,3 +237,12 @@ em inconsist of the stag implode-China:
 | 61 | `…iscount, the total cost would be 2 times` | ` $` | ` the` | 25 | 0.88 |
 | 62 | `…count, the total cost would be 2 times $` | `3` | ` temporarily` | 26 | 1.00 |
 | 63 | `…ount, the total cost would be 2 times $3` | `0` | ` now` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 363 | ` of` → ` as` | 0.18 | `36` | no | no |
+| 646 | ` of` → ` is` | 0.18 | `36` | no | no |
+| 950 | ` the` → `␣` | 0.82 | `36` | no | no |
+| 1543 | ` any` → ` discount` | 0.46 | `36` | no | no |

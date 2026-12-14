@@ -208,3 +208,10 @@ seller-END parsers dismantle =tons);
 | 61 | `…and Benji is renting a banana boat raft.` | ` ⏎⏎` | ` inconsist` | 25 | 0.49 |
 | 62 | `… Benji is renting a banana boat raft. ⏎⏎` | `First` | `\` | 25 | 0.89 |
 | 63 | `…i is renting a banana boat raft. ⏎⏎First` | `,` | `born` | 27 | 0.85 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 743 | ` sure` → ` a` | 0.29 | `180` | no | no |
+| 849 | ` together` → ` gives` | 0.21 | `180` | no | no |

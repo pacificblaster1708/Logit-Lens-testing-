@@ -180,3 +180,9 @@ setter parsersoriously parsersirlines neglig total which of validations rid至�
 | 62 | `…old records and leave with 7 new records` | ` between` | ` unus` | 26 | 0.88 |
 | 63 | `…rds and leave with 7 new records between` | ` them` | ` each` | 19 | 1.00 |
 | 65 | `…d leave with 7 new records between them.` | ` The` | `-floor` | 28 | 0.59 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 770 | ` of` → ` new` | 0.04 | `14` | no | no |

@@ -278,3 +278,11 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 67 | `… by step.⏎⏎First, I know that each penny` | ` is` | `,` | 25 | 1.00 |
 | 68 | `… step.⏎⏎First, I know that each penny is` | ` worth` | ` a` | 22 | 1.00 |
 | 69 | `…⏎⏎First, I know that each penny is worth` | ` $` | ` assays` | 27 | 0.84 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 111 | ` makes` → ` seems` | 0.93 | `62` | no | no |
+| 123 | ` the` → ` all` | 0.25 | `62` | no | no |
+| 1636 | ` the` → ` a` | 0.75 | `62` | no | no |

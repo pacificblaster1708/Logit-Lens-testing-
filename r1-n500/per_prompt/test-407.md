@@ -228,3 +228,10 @@ irlines（笑 sophistic to slashes neighb own provinc slashes amount of remainin
 | 63 | ` like a common goal, so I guess 10,` | `0` | `-⏎` | 26 | 1.00 |
 | 64 | ` a common goal, so I guess 10,0` | `0` | ` playa` | 24 | 1.00 |
 | 65 | ` common goal, so I guess 10,00` | `0` | `)?.` | 27 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 625 | ` from` → ` fro` | 0.86 | `2000` | no | no |
+| 800 | ` took` → ` had` | 0.86 | `2000` | no | no |

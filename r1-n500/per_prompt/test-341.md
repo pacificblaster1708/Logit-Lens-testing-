@@ -378,3 +378,9 @@ kits-quarters retal-lines inflict/rem together together retalcomings '|'nable_ T
 | 66 | `…he problem says: "A pink frog weighs the` | ` same` | ` coer` | 19 | 1.00 |
 | 67 | `…oblem says: "A pink frog weighs the same` | ` as` | ` amount` | 24 | 1.00 |
 | 68 | `…em says: "A pink frog weighs the same as` | ` a` | `基准` | 23 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 994 | ` =` → ` is` | 0.32 | `260` | no | no |

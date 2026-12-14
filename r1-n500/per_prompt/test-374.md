@@ -231,3 +231,10 @@ kits shadersirlines coer coer runnable dialogsₓffee.${-MM-quarters implode imp
 | 62 | `… every day.⏎⏎Hmm, let me break this down` | `.` | ` '¦'` | 28 | 0.88 |
 | 63 | `…every day.⏎⏎Hmm, let me break this down.` | ` First` | ` first` | 25 | 0.70 |
 | 64 | `…day.⏎⏎Hmm, let me break this down. First` | `,` | `swith` | 23 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 417 | ` way` → ` angle` | 0.36 | `45` | no | no |
+| 577 | ` each` → ` example` | 0.68 | `45` | no | no |

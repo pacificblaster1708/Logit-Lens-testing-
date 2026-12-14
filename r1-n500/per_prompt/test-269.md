@@ -188,3 +188,10 @@ nable Zenleticsnableoriously LLVM-Sah-chan neglig.${$max retal of the entire bot
 | 64 | `…tep by step.⏎⏎First, the total number of` | ` balls` | ` possible` | 23 | 1.00 |
 | 65 | `… step.⏎⏎First, the total number of balls` | ` the` | ` in` | never | 0.47 |
 | 66 | `…p.⏎⏎First, the total number of balls the` | ` jugg` | ` entire` | 27 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 446 | ` of` → ` is` | 0.43 | `4` | no | no |
+| 697 | ` it` → ` down` | 0.46 | `4` | no | no |

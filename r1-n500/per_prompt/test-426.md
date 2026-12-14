@@ -255,3 +255,9 @@ urrect׳onne ( the preval recurse a-chan overridden so isempty the/rem together 
 | 62 | `…he problem says the bagel costs $4. That` | ` seems` | ` luxe` | never | 0.30 |
 | 63 | `…blem says the bagel costs $4. That seems` | ` straightforward` | ` reasonable` | 19 | 1.00 |
 | 64 | `…gel costs $4. That seems straightforward` | `.` | `ly` | 27 | 0.99 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 842 | ` of` → `_of` | 0.18 | `11` | no | no |

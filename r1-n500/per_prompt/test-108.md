@@ -174,3 +174,9 @@ nd=?, -pages now coer℠ provinc now faç dismantle distractadays this get this 
 | 59 | `…ies while cooling them, and now he has 1` | `1` | ` parsers` | 26 | 1.00 |
 | 60 | `…es while cooling them, and now he has 11` | `0` | ` retal` | 26 | 1.00 |
 | 61 | ` while cooling them, and now he has 110` | ` left` | ` dismantle` | 24 | 0.72 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 563 | ` \(` → ` aiming` | 0.86 | `50` | no | no |

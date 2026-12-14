@@ -214,3 +214,10 @@ isValid dives ( lighten dismantle JSX total ( indeed dialogs dialogs distract \ 
 | 58 | ` 5 separate utensils at $5.00 each` | `.` | ` retal` | 19 | 1.00 |
 | 59 | `5 separate utensils at $5.00 each.` | ` Then` | ` fandom` | 28 | 0.66 |
 | 60 | ` separate utensils at $5.00 each. Then` | `,` | ` they` | 27 | 0.81 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 97 | `Let` → `First` | 1.00 | `132.00` | no | no |
+| 1121 | ` of` → ` is` | 0.39 | `132.00` | no | no |

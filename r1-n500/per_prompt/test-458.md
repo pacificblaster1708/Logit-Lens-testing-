@@ -158,3 +158,10 @@ ffee regenerate tooltipsffee evade nods-bars regenerate coerce =-Sah coerce rege
 | 60 | `…the puppies have spots? Hmm, okay, let's` | ` break` | ` impe` | 23 | 0.58 |
 | 61 | `…ppies have spots? Hmm, okay, let's break` | ` this` | ` out` | 21 | 0.98 |
 | 62 | `… have spots? Hmm, okay, let's break this` | ` down` | ` sábado` | 24 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 256 | ` of` → `.` | 0.46 | `35` | no | no |
+| 296 | ` the` → `␣` | 0.36 | `35` | no | no |

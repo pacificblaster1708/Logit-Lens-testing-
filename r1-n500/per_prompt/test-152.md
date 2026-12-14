@@ -161,3 +161,10 @@ get ${({ total amount of required symlink we retal the number of times altogethe
 | 62 | `… total number of cookies Carl is buying.` | ` He` | ` by` | 27 | 0.58 |
 | 63 | `…tal number of cookies Carl is buying. He` | ` has` | `/her` | 27 | 0.73 |
 | 64 | `…number of cookies Carl is buying. He has` | ` ten` | ` actually` | 24 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 403 | ` then` → ` and` | 0.14 | `4` | no | no |
+| 703 | ` which` → ` or` | 0.50 | `4` | no | no |

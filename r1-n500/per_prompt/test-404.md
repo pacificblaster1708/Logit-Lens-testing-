@@ -221,3 +221,10 @@ nablenable of nable dismantle dismantle retal-kit retal deallocirlines coer __(-
 | 62 | `…tripes each. Hmm, okay, so that's two ze` | `bras` | ` incons` | 25 | 1.00 |
 | 63 | ` each. Hmm, okay, so that's two zebras` | `.` | ` inconsist` | never | 0.12 |
 | 64 | `. Hmm, okay, so that's two zebras.` | ` Each` | ` but` | 26 | 0.96 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 776 | ` of` → `of` | 0.04 | `22` | no | no |
+| 801 | ` each` → ` Each` | 0.54 | `22` | no | no |

@@ -428,3 +428,10 @@ usterityst = ANC endure stag incom0 =-Sah luxe000 implodequad neglig disgoriousl
 | 62 | `…erstand the problem. Blake runs back and` | ` forth` | `/or` | 23 | 1.00 |
 | 63 | `…d the problem. Blake runs back and forth` | `␣` | ` abandon` | 25 | 0.96 |
 | 64 | `… the problem. Blake runs back and forth ` | `1` | `entimes` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1628 | `.` → `.⏎⏎` | 0.54 | `80` | no | no |
+| 1919 | ` which` → ` and` | 0.86 | `80` | no | no |

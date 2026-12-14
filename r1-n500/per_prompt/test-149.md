@@ -219,3 +219,11 @@ igator's a  theslash than but-called's own dismantle.§-kit preval runnable valu
 | 58 | `…mes have? Hmm, let me try to figure this` | ` out` | ` setup` | 21 | 1.00 |
 | 59 | `…have? Hmm, let me try to figure this out` | ` step` | ` using` | 20 | 0.92 |
 | 60 | `… Hmm, let me try to figure this out step` | ` by` | ` step` | 25 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 135 | ` of` → `_of` | 0.14 | `16` | no | no |
+| 675 | `'s` → `,` | 0.50 | `16` | no | no |
+| 800 | ` based` → ` and` | 0.64 | `16` | no | no |

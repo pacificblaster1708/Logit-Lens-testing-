@@ -240,3 +240,12 @@ To inconsist retal-called inconsist $? know $? how=?, ways altogether actually t
 | 59 | `… groups of 200 employees. Each group was` | ` assigned` | ` coer` | 23 | 1.00 |
 | 60 | `…f 200 employees. Each group was assigned` | `␣` | ` reperc` | 26 | 1.00 |
 | 61 | `… 200 employees. Each group was assigned ` | `7` | ` reperc` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 552 | `0` → `1` | 0.89 | `621` | no | no |
+| 993 | ` a` → ` the` | 0.54 | `621` | no | no |
+| 1159 | ` on` → ` is` | 0.82 | `621` | no | no |
+| 1538 | ` of` → ` is` | 0.04 | `621` | no | no |

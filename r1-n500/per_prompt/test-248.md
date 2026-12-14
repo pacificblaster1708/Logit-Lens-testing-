@@ -154,3 +154,9 @@ nothing total then we the并不意味-legged emojis = recre-Sah per perdeclaring
 | 63 | `…out step by step.⏎⏎First, I need to find` | ` out` | ` the` | 25 | 0.62 |
 | 64 | `…step by step.⏎⏎First, I need to find out` | ` the` | ` how` | 27 | 0.98 |
 | 66 | `…ep.⏎⏎First, I need to find out the total` | ` weight` | ` amount` | 26 | 0.89 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 252 | ` write` → ` jot` | 0.79 | `300` | no | no |

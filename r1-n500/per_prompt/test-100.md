@@ -445,3 +445,9 @@ nable haute bytecode retalsettersetter-required-chan inconsist retal dismantle n
 | 63 | `…step.⏎⏎First, the problem says the first` | ` friend` | ` inconsist` | 26 | 1.00 |
 | 64 | `…First, the problem says the first friend` | ` pressed` | `liness` | 25 | 1.00 |
 | 65 | `…he problem says the first friend pressed` | ` the` | ` reperc` | 25 | 0.97 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 113 | ` okay` → ` this` | 1.00 | `175` | no | no |

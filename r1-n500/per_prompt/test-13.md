@@ -495,3 +495,10 @@ leanor אש $? implode $?换句话 implode it orchestr actualffee $? dismantle h
 | 57 | `…e orange house. After all that, she has ` | `5` | `自然而` | 27 | 1.00 |
 | 58 | `… orange house. After all that, she has 5` | ` left` | ` inflicted` | never | 0.27 |
 | 59 | `…ge house. After all that, she has 5 left` | `.` | ` coer` | 24 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 2128 | ` vacuum` → `真空` | 0.86 | `18` | no | no |
+| 2381 | `}` → ` -` | 0.96 | `18` | no | no |

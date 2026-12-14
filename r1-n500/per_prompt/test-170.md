@@ -243,3 +243,12 @@ To inconsist dismantle-called inconsist $? find $? how amount amount of each ind
 | 62 | `…ghtforward. So, I can write that down:⏎⏎` | `Cost` | ` escalate` | never | 0.30 |
 | 64 | `…ard. So, I can write that down:⏎⏎Cost of` | ` hat` | ` individual` | 25 | 0.99 |
 | 65 | `… So, I can write that down:⏎⏎Cost of hat` | ` =` | ` symlink` | 19 | 0.99 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 924 | ` =` → `(H` | 0.29 | `150` | no | no |
+| 1075 | ` is` → ` per` | 0.50 | `150` | no | no |
+| 1113 | ` multiple` → ` three` | 0.93 | `150` | no | no |
+| 1232 | ` the` → `the` | 0.29 | `150` | no | no |

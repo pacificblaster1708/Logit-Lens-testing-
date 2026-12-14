@@ -186,3 +186,11 @@ validated0- a serialize0 implode, and/or traffickingx the sanctioned destruct0 i
 | 65 | `…w Grace's weight is given directly as 12` | `5` | `naire` | 26 | 1.00 |
 | 66 | `… Grace's weight is given directly as 125` | ` pounds` | `x` | 23 | 1.00 |
 | 68 | `… weight is given directly as 125 pounds.` | ` That` | ` we` | 22 | 0.97 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 390 | ` me` → `'s` | 0.75 | `623` | no | no |
+| 554 | ` me` → `'s` | 0.75 | `623` | no | no |
+| 785 | ` plus` → ` add` | 0.79 | `623` | no | no |

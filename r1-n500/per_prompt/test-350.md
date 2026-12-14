@@ -272,3 +272,9 @@ AzureChrome-kit legis-kit dismantle coer-MM retal-kit inconsistburst matrimon "$
 | 62 | `…hat seems straightforward. So, Monday is` | `␣` | `=?,` | 28 | 0.76 |
 | 63 | `…at seems straightforward. So, Monday is ` | `1` | `.(*` | 26 | 1.00 |
 | 64 | `…t seems straightforward. So, Monday is 1` | ` hour` | `st` | 24 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1157 | ` total` → `总` | 0.54 | `8` | no | no |

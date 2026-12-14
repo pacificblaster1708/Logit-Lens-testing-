@@ -140,3 +140,9 @@ nablenable WebGL "$( coer coer of ' and要不然 npm decorator coerirlines coer 
 | 63 | `…e blue fiber. It clearly states that the` | ` robe` | ` amount` | 27 | 1.00 |
 | 64 | `…e fiber. It clearly states that the robe` | ` needs` | `'s` | never | 0.11 |
 | 65 | `…r. It clearly states that the robe needs` | `␣` | `!",⏎` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 127 | ` so` → ` right` | 0.57 | `3` | no | no |

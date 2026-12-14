@@ -315,3 +315,14 @@ nable WebGL pauses syncing a apost clipboard (()kitsar bytecode =-bars-bars coer
 | 59 | `…e times that number. Hmm, so three times` | ` her` | ` the` | never | 0.49 |
 | 60 | `…mes that number. Hmm, so three times her` | ` initial` | ` own` | 22 | 0.99 |
 | 61 | `… number. Hmm, so three times her initial` | ` amount` | ` binder` | 21 | 0.85 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 622 | `␣` → `6` | 0.93 | `320` | no | no |
+| 645 | ` total` → ` the` | 0.75 | `320` | no | no |
+| 965 | ` of` → ` after` | 0.04 | `320` | no | no |
+| 1488 | ` month` → `,` | 0.79 | `320` | no | no |
+| 2080 | ` of` → `.⏎⏎` | 0.04 | `320` | no | no |
+| 2270 | ` of` → ` she` | 0.18 | `320` | no | no |

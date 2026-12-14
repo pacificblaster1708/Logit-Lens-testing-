@@ -261,3 +261,11 @@ nd presum aconfirmx = we just just reperc/rem extra place place end accus so $?-
 | 61 | `… bought 20 packets of tomato seeds. Each` | ` packet` | ` retal` | 27 | 0.91 |
 | 62 | `… 20 packets of tomato seeds. Each packet` | ` of` | ` of` | never | 0.41 |
 | 63 | `… packets of tomato seeds. Each packet of` | ` tomato` | ` that` | 27 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 235 | ` of` → ` by` | 0.04 | `3200` | no | no |
+| 1020 | `.` → `,` | 0.79 | `3200` | no | no |
+| 1110 | `*` → `*(` | 0.89 | `3200` | no | no |

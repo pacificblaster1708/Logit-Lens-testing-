@@ -219,3 +219,11 @@ leases restnaires whether how impe=?,-chan each coer's orchestr's's slashes negl
 | 64 | `…other calls them to tell them that their` | ` two` | ` own` | 23 | 1.00 |
 | 65 | `…r calls them to tell them that their two` | ` house` | `-dimensional` | 23 | 1.00 |
 | 66 | `…s them to tell them that their two house` | ` cats` | `-` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 389 | ` of` → ` they` | 0.25 | `40` | no | no |
+| 719 | ` of` → ` each` | 0.04 | `40` | no | no |
+| 848 | ` the` → `␣` | 0.71 | `40` | no | no |

@@ -150,3 +150,9 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 60 | `… many messages to Mr. Yu. I need to find` | ` out` | ` how` | never | 0.27 |
 | 61 | `…y messages to Mr. Yu. I need to find out` | ` the` | ` how` | 27 | 0.89 |
 | 62 | `…ssages to Mr. Yu. I need to find out the` | ` total` | ` amount` | 19 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 366 | `␣` → `...` | 0.43 | `88` | no | no |

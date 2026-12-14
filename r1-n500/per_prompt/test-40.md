@@ -349,3 +349,14 @@ omethinghift if's now.${ "$()?$'s Diễn passphrase dismantle slashes-called if 
 | 71 | `…hone is 1 year old. The question is, how` | ` old` | ` impe` | 25 | 1.00 |
 | 72 | ` is 1 year old. The question is, how old` | ` is` | `pin` | 23 | 1.00 |
 | 73 | ` 1 year old. The question is, how old is` | ` Brandon` | ` altogether` | 27 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 779 | `'s` → `’s` | 0.21 | `8` | no | no |
+| 1529 | `'s` → ` is` | 0.21 | `8` | no | no |
+| 1547 | ` meaning` → ` which` | 0.39 | `8` | no | no |
+| 1675 | `'s` → `’s` | 0.25 | `8` | no | no |
+| 1796 | `'s` → ` is` | 0.29 | `8` | no | no |
+| 1829 | ` =` → `=` | 0.29 | `8` | no | no |

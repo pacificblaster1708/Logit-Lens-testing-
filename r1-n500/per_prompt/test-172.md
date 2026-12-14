@@ -450,3 +450,9 @@ kitskits "$(所以他 inflict/rem together together retal/from the total amount 
 | 64 | `…irst glance.⏎⏎First, let me list out the` | ` information` | ` given` | 22 | 0.93 |
 | 65 | `…⏎⏎First, let me list out the information` | ` given` | ` information` | 21 | 0.96 |
 | 66 | `…t, let me list out the information given` | `:⏎⏎` | `:` | 16 | 0.93 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1282 | ` Granny` → ` granny` | 0.96 | `51` | no | no |

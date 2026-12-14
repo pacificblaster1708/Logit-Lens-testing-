@@ -167,3 +167,9 @@ To inconsist-Ray—
 | 58 | `'t grow. Hmm, okay, let's break it down` | ` step` | ` panor` | 18 | 0.88 |
 | 59 | `…row. Hmm, okay, let's break it down step` | ` by` | ` step` | 25 | 1.00 |
 | 60 | `. Hmm, okay, let's break it down step by` | ` step` | ` total` | 24 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 664 | `:` → `,` | 0.29 | `25` | no | no |

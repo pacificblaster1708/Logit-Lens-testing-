@@ -247,3 +247,10 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 70 | `…ent the number of gold and silver coins.` | ` Let` | ` we` | 24 | 0.53 |
 | 71 | `…the number of gold and silver coins. Let` | `'s` | `Instagram` | never | 0.18 |
 | 72 | `…e number of gold and silver coins. Let's` | ` say` | ` consider` | 17 | 0.93 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 715 | `5` → `0` | 0.93 | `70` | no | no |
+| 1094 | ` =` → `=` | 0.36 | `70` | no | no |

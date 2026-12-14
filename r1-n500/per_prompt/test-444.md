@@ -245,3 +245,10 @@ $maxowned risking is ( just什么呢 coer propelled XO so altogether（笑0 WebG
 | 69 | `…ld be able to figure it out.⏎⏎First, let` | `'s` | ` passphrase` | never | 0.47 |
 | 70 | `… be able to figure it out.⏎⏎First, let's` | ` go` | ` impe` | never | 0.07 |
 | 71 | `… able to figure it out.⏎⏎First, let's go` | ` through` | ` into` | 25 | 0.99 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 170 | `'s` → ` plus` | 0.14 | `20` | no | no |
+| 875 | `-` → `If` | 0.57 | `20` | no | no |

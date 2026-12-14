@@ -194,3 +194,10 @@ born we retalscrição amount amount of altogether total in each first are:
 | 59 | `… down step by step.⏎⏎First, let's tackle` | ` the` | `:?` | 18 | 0.99 |
 | 60 | `…n step by step.⏎⏎First, let's tackle the` | ` clusters` | ` number` | 26 | 0.99 |
 | 61 | `… step.⏎⏎First, let's tackle the clusters` | `.` | ` number` | 22 | 0.99 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 389 | `␣` → ` another` | 0.32 | `187` | no | no |
+| 818 | `␣` → `6` | 0.75 | `187` | no | no |

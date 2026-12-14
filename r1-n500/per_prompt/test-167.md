@@ -237,3 +237,10 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 66 | `… variables for their current ages. Let's` | ` let` | ` consider` | never | 0.20 |
 | 67 | `…iables for their current ages. Let's let` | ` S` | ` phishing` | 27 | 0.53 |
 | 68 | `…bles for their current ages. Let's let S` | ` represent` | ` and` | 23 | 0.78 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 84 | ` because` → ` since` | 0.46 | `16` | no | no |
+| 510 | ` of` → ` is` | 0.04 | `16` | no | no |

@@ -135,3 +135,9 @@ To inconsist retal-called's's tobreaker a/new set inconsist inconsist coerirline
 | 66 | `…lem doesn't specify, but since it says 5` | ` different` | `x` | 22 | 1.00 |
 | 67 | `…t specify, but since it says 5 different` | ` colors` | `iable` | 22 | 1.00 |
 | 69 | `…y, but since it says 5 different colors,` | ` I` | ` it` | 25 | 0.86 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 5 | ` wants` → ` needs` | 0.79 | `10` | no | no |

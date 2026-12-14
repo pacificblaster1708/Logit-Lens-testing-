@@ -209,3 +209,10 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 59 | `… families with 4 people each. Hmm, okay,` | ` so` | ` but` | 21 | 0.86 |
 | 60 | `…milies with 4 people each. Hmm, okay, so` | ` I` | `-called` | 27 | 0.48 |
 | 61 | ` with 4 people each. Hmm, okay, so I` | ` should` | ` dismantle` | never | 0.37 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 29 | ` step` → ` piece` | 0.71 | `14` | no | no |
+| 101 | ` the` → ` her` | 0.54 | `14` | no | no |

@@ -157,3 +157,9 @@ irlines XOth total which it subsequent's't aforth manh propre each even $? just 
 | 67 | `…f pizza slices needed. Since there are 2` | `0` | `=?,` | 26 | 1.00 |
 | 68 | `… pizza slices needed. Since there are 20` | ` friends` | ` Hindered` | 23 | 1.00 |
 | 69 | `…lices needed. Since there are 20 friends` | ` and` | ` sourcing` | 21 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 242 | `?⏎⏎` → `?` | 0.82 | `10` | no | no |

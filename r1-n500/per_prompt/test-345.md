@@ -408,3 +408,13 @@ breaker主要原因 AJAX +-CS coer coer runnable dismantle dialogs stag WebGL犯
 | 71 | `…e information given. There are two types` | ` of` | ` inconsist` | 17 | 1.00 |
 | 72 | `…nformation given. There are two types of` | ` tables` | ` types` | 26 | 1.00 |
 | 73 | `…ion given. There are two types of tables` | `:` | ` incons` | 27 | 0.89 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1578 | ` about` → ` of` | 0.36 | `310` | no | no |
+| 1673 | ` which` → ` leading` | 0.18 | `310` | no | no |
+| 2696 | ` be` → ` just` | 0.18 | `310` | no | no |
+| 3642 | `:` → ` by` | 0.68 | `310` | no | no |
+| 3870 | ` of` → `_of` | 0.04 | `310` | no | no |

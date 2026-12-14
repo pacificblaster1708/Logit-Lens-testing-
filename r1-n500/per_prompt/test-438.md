@@ -267,3 +267,11 @@ irlines '&' implode implode **,(s needed׳Serialization conced recre ingr gnome:
 | 60 | `…ble that amount. So, instead of 2 pounds` | `,` | ` of` | 22 | 1.00 |
 | 61 | `…le that amount. So, instead of 2 pounds,` | ` he` | ` instead` | 22 | 1.00 |
 | 62 | `…that amount. So, instead of 2 pounds, he` | ` uses` | `/she` | never | 0.27 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 329 | ` be` → ` cost` | 0.04 | `2` | no | no |
+| 354 | ` =` → `.` | 0.50 | `2` | no | no |
+| 605 | ` $` → `␣` | 0.89 | `2` | no | no |

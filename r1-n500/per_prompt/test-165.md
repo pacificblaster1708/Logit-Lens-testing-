@@ -229,3 +229,10 @@ boxed escalate?): retal Hindered Hindered altogether staminabidden coer-related 
 | 61 | `…money for herself to buy a garment. Hmm,` | ` that` | ` dismantle` | 28 | 0.21 |
 | 62 | `… for herself to buy a garment. Hmm, that` | `'s` | ` restrain` | 28 | 0.47 |
 | 63 | `…or herself to buy a garment. Hmm, that's` | ` a` | ` arrog` | 28 | 0.27 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 296 | `5` → `0` | 0.93 | `77` | no | no |
+| 1083 | `1` → `2` | 0.93 | `77` | no | no |

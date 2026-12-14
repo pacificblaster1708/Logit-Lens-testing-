@@ -218,3 +218,9 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 62 | `…akes the drinker grow an extra arm every` | ` three` | ` luxe` | 23 | 1.00 |
 | 63 | `…he drinker grow an extra arm every three` | ` days` | ` (` | 22 | 1.00 |
 | 64 | `…inker grow an extra arm every three days` | ` and` | `侯` | 19 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 200 | ` sure` → ` it` | 0.04 | `8` | no | no |

@@ -231,3 +231,10 @@ evity **/disable amount of needed needed/disable eachnable neglig of each事业�
 | 62 | `…f sugar to make one batch of suckers. So` | ` if` | `-called` | never | 0.12 |
 | 63 | `…ugar to make one batch of suckers. So if` | ` he` | ` you` | 22 | 0.99 |
 | 64 | `…r to make one batch of suckers. So if he` | ` wants` | `/she` | 20 | 0.52 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 370 | ` needed` → ` he` | 0.36 | `310` | no | no |
+| 900 | `0` → `5` | 0.93 | `310` | no | no |

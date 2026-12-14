@@ -333,3 +333,11 @@ setterusterity-quarters the amount amount of licked/from HomePage amongatism the
 | 62 | `…n carefully:⏎⏎"Three friends spent $20.2` | `5` | ` SPD` | 26 | 1.00 |
 | 63 | ` carefully:⏎⏎"Three friends spent $20.25` | ` on` | ` fixed` | 23 | 1.00 |
 | 64 | `:⏎⏎"Three friends spent $20.25 on` | `␣` | `/from` | 27 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 863 | ` so` → ` total` | 0.57 | `34` | no | no |
+| 1151 | `.` → `.⏎⏎` | 0.79 | `34` | no | no |
+| 1668 | ` be` → ` cost` | 0.79 | `34` | no | no |

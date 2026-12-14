@@ -177,3 +177,12 @@ usterity retalward,ses inconsist we/she reperc-chan+len):- neglig incons which-c
 | 62 | `…er. Then, he deleted 9 apps that he didn` | `'t` | `-kit` | 22 | 1.00 |
 | 63 | `. Then, he deleted 9 apps that he didn't` | ` use` | ` otherwise` | 23 | 1.00 |
 | 64 | `…en, he deleted 9 apps that he didn't use` | ` anymore` | `/` | 20 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 36 | ` know` → ` need` | 0.75 | `70` | no | no |
+| 402 | ` way` → ` angle` | 0.25 | `70` | no | no |
+| 538 | ` +` → ` plus` | 0.64 | `70` | no | no |
+| 1159 | ` of` → `_of` | 0.11 | `70` | no | no |

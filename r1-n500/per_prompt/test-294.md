@@ -176,3 +176,11 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 58 | ` old. Hmm, so the oldest son is 8 years` | ` old` | ` segreg` | 24 | 1.00 |
 | 59 | `. Hmm, so the oldest son is 8 years old` | `,` | ` coer` | 25 | 0.92 |
 | 60 | ` Hmm, so the oldest son is 8 years old,` | ` and` | ` luxe` | 15 | 0.93 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 61 | ` the` → ` I` | 0.79 | `3` | no | no |
+| 111 | `.` → `,` | 0.86 | `3` | no | no |
+| 525 | ` together` → ` separately` | 0.57 | `3` | no | no |

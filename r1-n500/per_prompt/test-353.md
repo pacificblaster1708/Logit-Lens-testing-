@@ -176,3 +176,10 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 62 | `…em says he spends 6 hours boating. Okay,` | ` that` | `⏎     ⏎` | 26 | 0.55 |
 | 63 | `…ys he spends 6 hours boating. Okay, that` | `'s` | ` luxe` | 26 | 0.95 |
 | 64 | ` he spends 6 hours boating. Okay, that's` | ` straightforward` | `什么意思` | 19 | 0.97 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 6 | ` problem` → ` word` | 0.43 | `6` | yes | yes |
+| 22 | ` solve` → ` approach` | 0.79 | `20` | no | yes |

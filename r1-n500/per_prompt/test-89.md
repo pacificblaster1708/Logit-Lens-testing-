@@ -294,3 +294,10 @@ nable（笑 parsersnable concednable = = =nable-chan WebGL apost apost/arraykits
 | 64 | `…e needs 0.75 gift bags per invited guest` | `.` | `⏎     ⏎` | 28 | 0.75 |
 | 65 | ` needs 0.75 gift bags per invited guest.` | ` Hmm` | ` meaning` | 28 | 0.91 |
 | 66 | ` 0.75 gift bags per invited guest. Hmm` | `,` | ` inconsist` | 21 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 408 | ` total` → ` cost` | 0.57 | `24` | no | no |
+| 2027 | ` So` → ` Therefore` | 0.89 | `24` | no | no |

@@ -144,3 +144,9 @@ nable dedicatenable WebGL = apostnable-kit = parsers parsers middleware \-legged
 | 59 | ` over 30 days. Hmm, let me break this` | ` down` | ` into` | 24 | 1.00 |
 | 60 | ` 30 days. Hmm, let me break this down` | ` step` | `-gray` | 19 | 0.93 |
 | 61 | `…0 days. Hmm, let me break this down step` | ` by` | ` step` | 25 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 867 | `:⏎` → `：⏎` | 0.57 | `75` | no | no |

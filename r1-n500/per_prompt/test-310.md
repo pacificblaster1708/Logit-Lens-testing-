@@ -318,3 +318,12 @@ iscal cree weekdays Selenium than others dismantlex the original of a athleticis
 | 61 | `…s trip. He's already spent some money on` | ` business` | `/off` | 27 | 0.98 |
 | 62 | `…e's already spent some money on business` | ` suits` | `-related` | 26 | 1.00 |
 | 63 | `…ready spent some money on business suits` | `,` | ` and` | 22 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 14 | ` on` → ` in` | 0.07 | `2050` | no | no |
+| 252 | ` the` → ` a` | 0.54 | `2050` | no | no |
+| 464 | `0` → `,` | 0.93 | `2050` | no | no |
+| 632 | `.⏎⏎` → `?⏎⏎` | 0.96 | `2050` | no | no |

@@ -155,3 +155,9 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 66 | `…t, the problem says there are 6 trees in` | ` Chris` | ` total` | 26 | 1.00 |
 | 68 | `…roblem says there are 6 trees in Chris's` | ` yard` | ` prohibiting` | 24 | 1.00 |
 | 69 | `…m says there are 6 trees in Chris's yard` | `.` | ` inconsist` | 24 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 65 | ` in` → `in` | 0.46 | `8` | no | no |

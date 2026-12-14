@@ -216,3 +216,12 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 61 | `…layers on the offense as there is on the` | ` defense` | ` total` | 24 | 1.00 |
 | 62 | `…n the offense as there is on the defense` | `.` | ` inconsist` | 23 | 0.87 |
 | 63 | `… the offense as there is on the defense.` | ` Also` | `=?,` | 24 | 0.39 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 114 | ` of` → ` in` | 0.11 | `30` | no | no |
+| 161 | ` the` → ` special` | 0.68 | `30` | no | no |
+| 178 | ` would` → ` should` | 0.68 | `30` | no | no |
+| 962 | ` the` → ` The` | 0.32 | `30` | no | no |

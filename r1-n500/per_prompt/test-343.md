@@ -382,3 +382,14 @@ eters by dismantle prox conced -drive abolish?): nostalg: prependodore amount-we
 | 60 | `… if he followed his coach's advice. Hmm,` | ` okay` | ` this` | never | 0.16 |
 | 61 | `…e followed his coach's advice. Hmm, okay` | `,` | ` inconsist` | 27 | 0.87 |
 | 62 | `… followed his coach's advice. Hmm, okay,` | ` let` | `-gray` | 17 | 0.99 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 458 | ` the` → `.` | 0.86 | `180000` | no | no |
+| 1436 | ` would` → ` might` | 0.32 | `180000` | no | no |
+| 1749 | `␣` → `7` | 0.96 | `180000` | no | no |
+| 2077 | ` of` → ` is` | 0.04 | `180000` | no | no |
+| 2867 | ` the` → ` previous` | 0.93 | `180000` | no | no |
+| 2920 | ` case` → ` context` | 0.14 | `180000` | no | no |

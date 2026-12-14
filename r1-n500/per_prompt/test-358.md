@@ -214,3 +214,10 @@ setter withhold lighten dismantle = endure upfrontirlines equal划算 =也就是
 | 58 | `25 cents is a quarter, right? So, ` | `4` | ` dismantle` | 27 | 1.00 |
 | 59 | `5 cents is a quarter, right? So, 4` | ` quarters` | ` times` | 27 | 0.82 |
 | 60 | `…ents is a quarter, right? So, 4 quarters` | `.` | `$ar` | 28 | 0.26 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 75 | ` day` → ` week` | 0.43 | `20` | no | no |
+| 186 | ` day` → ` weekday` | 0.39 | `20` | no | no |

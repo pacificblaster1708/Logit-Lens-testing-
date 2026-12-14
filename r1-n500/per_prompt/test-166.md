@@ -197,3 +197,9 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 62 | `…or gives her a basket containing 9 eggs.` | ` So` | `⏎     ⏎` | never | 0.35 |
 | 63 | `…gives her a basket containing 9 eggs. So` | `,` | `-called` | 27 | 0.89 |
 | 64 | `…ives her a basket containing 9 eggs. So,` | ` for` | ` each` | 28 | 0.35 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 984 | ` =` → ` \` | 0.50 | `5` | no | no |

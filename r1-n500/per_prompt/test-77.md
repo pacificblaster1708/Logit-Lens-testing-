@@ -205,3 +205,9 @@ ou = =-Sah dismantle dismantle runnable value于是 this the value we retal't.§
 | 60 | `…h does 4 times as much laundry as David.` | ` So` | ` implode` | 28 | 0.42 |
 | 61 | `…oes 4 times as much laundry as David. So` | `,` | ` inconsist` | 27 | 0.88 |
 | 62 | `…es 4 times as much laundry as David. So,` | ` I` | ` starting` | 26 | 0.47 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 842 | ` which` → ` so` | 0.36 | `100` | no | no |

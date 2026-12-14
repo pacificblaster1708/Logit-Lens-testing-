@@ -161,3 +161,9 @@ ustral=?, parsers setters retal-Sah parsers dialogs=?, \ dialogs-HT retal final 
 | 58 | `… That means for every orange he eats, he` | ` loses` | `/she` | 25 | 0.76 |
 | 59 | `…means for every orange he eats, he loses` | ` $` | ` burge` | 27 | 0.97 |
 | 60 | `…ans for every orange he eats, he loses $` | `1` | ` per` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 220 | ` each` → ` every` | 0.46 | `240` | no | no |

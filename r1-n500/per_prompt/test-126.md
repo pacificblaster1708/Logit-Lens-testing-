@@ -197,3 +197,12 @@ scrição:?:
 | 59 | `…en sausages. That seems straightforward.` | ` So` | ` you` | 26 | 0.71 |
 | 60 | `…sausages. That seems straightforward. So` | `,` | ` $?` | 25 | 0.91 |
 | 61 | `…ausages. That seems straightforward. So,` | ` chicken` | ` we` | 28 | 0.48 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 235 | ` of` → ` he` | 0.04 | `82` | no | no |
+| 557 | ` If` → ` Suppose` | 0.93 | `82` | no | no |
+| 1033 | `[⏎` → `text` | 0.68 | `82` | no | no |
+| 1110 | ` total` → ` final` | 0.71 | `82` | no | no |

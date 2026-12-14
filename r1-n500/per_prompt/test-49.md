@@ -193,3 +193,9 @@ irlinesirlines of the entire's being,, we retal-expand所所 stanzairlines of th
 | 68 | `… me break this down step by step.⏎⏎First` | `,` | `swith` | 28 | 0.80 |
 | 69 | `…me break this down step by step.⏎⏎First,` | ` the` | ` we` | never | 0.27 |
 | 70 | `…reak this down step by step.⏎⏎First, the` | ` building` | ` total` | 26 | 0.99 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 966 | ` correct` → ` right` | 0.39 | `30` | no | no |

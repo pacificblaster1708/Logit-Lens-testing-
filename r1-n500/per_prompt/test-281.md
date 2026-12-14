@@ -259,3 +259,10 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 60 | ` many spots as a mamba. If there are 4` | `0` | ` neglig` | 27 | 1.00 |
 | 61 | ` spots as a mamba. If there are 40` | ` cob` | ` coer` | 27 | 1.00 |
 | 62 | ` as a mamba. If there are 40 cob` | `ras` | `-` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 200 | ` of` → ` on` | 0.04 | `2450` | no | no |
+| 602 | ` need` → ` should` | 0.79 | `2450` | no | no |

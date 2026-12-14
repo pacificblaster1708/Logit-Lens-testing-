@@ -150,3 +150,9 @@ nablenable-kit =/rem cuc =-Sahkitsirlines dialogs-legged retaloretical the's a(\
 | 63 | ` $8, right? So, Ethel's amount is` | ` given` | ` going` | 23 | 0.41 |
 | 64 | `8, right? So, Ethel's amount is given` | `,` | ` upfront` | 28 | 0.55 |
 | 65 | `, right? So, Ethel's amount is given,` | ` which` | ` but` | 24 | 0.68 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 470 | ` money` → ` Eth` | 0.79 | `18` | no | no |

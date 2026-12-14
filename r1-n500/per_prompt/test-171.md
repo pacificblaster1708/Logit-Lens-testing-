@@ -319,3 +319,11 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 60 | `…s down step by step.⏎⏎First, let me list` | ` out` | ` list` | 23 | 0.97 |
 | 62 | `…ep by step.⏎⏎First, let me list out what` | ` I` | ` ******************************************************************************⏎` | 27 | 0.68 |
 | 64 | `…tep.⏎⏎First, let me list out what I know` | ` from` | ` '%'` | never | 0.24 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 133 | ` number` → ` legs` | 0.57 | `1210` | no | no |
+| 931 | ` +` → ` is` | 0.54 | `1210` | no | no |
+| 1836 | ` of` → `_of` | 0.07 | `1210` | no | no |

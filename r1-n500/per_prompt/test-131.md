@@ -165,3 +165,10 @@ To inconsist retal-called inconsist $? find $? how's own and和个人bidden inco
 | 61 | `, I can write that down as May: $50` | `0` | ` implode` | 24 | 1.00 |
 | 62 | ` I can write that down as May: $500` | `.⏎⏎` | ` JVM` | 19 | 0.96 |
 | 63 | ` can write that down as May: $500.⏎⏎` | `Now` | `然后` | 28 | 0.57 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 509 | ` \$` → ` \` | 0.89 | `940` | no | no |
+| 572 | ` the` → ` Joseph` | 0.54 | `940` | no | no |

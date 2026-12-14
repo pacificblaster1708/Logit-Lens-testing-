@@ -218,3 +218,10 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 60 | `…me write that down.⏎⏎Johnny's allowance:` | ` $` | `␣` | 25 | 1.00 |
 | 61 | `… write that down.⏎⏎Johnny's allowance: $` | `2` | ` vigil` | 26 | 1.00 |
 | 62 | `…write that down.⏎⏎Johnny's allowance: $2` | `0` | `主要原因` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 460 | ` which` → `which` | 0.50 | `90` | no | no |
+| 840 | ` amount` → ` becomes` | 0.25 | `90` | no | no |

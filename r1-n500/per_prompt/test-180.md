@@ -192,3 +192,9 @@ nable of 若要 of the otherwise submits then。
 | 73 | `…⏎First, let's make sure I understand the` | ` problem` | ` situation` | 21 | 0.92 |
 | 74 | `…let's make sure I understand the problem` | ` correctly` | `:` | 23 | 0.96 |
 | 75 | `… sure I understand the problem correctly` | `.` | `:` | 20 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 125 | ` how` → ` the` | 0.04 | `20` | no | no |

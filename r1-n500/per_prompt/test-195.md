@@ -237,3 +237,10 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 61 | `…okay, let me try to figure this out step` | ` by` | ` step` | 25 | 1.00 |
 | 62 | `…y, let me try to figure this out step by` | ` step` | ` figure` | 24 | 1.00 |
 | 63 | `…t me try to figure this out step by step` | `.` | ` steps` | never | 0.15 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 403 | ` ×` → ` *` | 0.50 | `12` | no | no |
+| 1510 | ` together` → ` amounts` | 0.18 | `12` | no | no |

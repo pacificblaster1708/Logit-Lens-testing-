@@ -251,3 +251,13 @@ nable legis each recurse =nable)?.x ANC ${({-bars inconsist rushes-bars coer-Sah
 | 64 | `… out how much change he got. Hmm, let me` | ` break` | ` '&'` | 23 | 0.76 |
 | 65 | `…ow much change he got. Hmm, let me break` | ` this` | ` out` | 21 | 0.95 |
 | 66 | `…ch change he got. Hmm, let me break this` | ` down` | ` into` | 24 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 589 | ` =` → `,` | 0.50 | `3` | no | no |
+| 1116 | ` terms` → ` reverse` | 0.07 | `3` | no | no |
+| 1312 | `,` → `'s` | 0.21 | `3` | no | no |
+| 1487 | ` =` → ` =>` | 0.64 | `3` | no | no |
+| 1789 | `[⏎` → `]⏎` | 0.82 | `3` | no | no |

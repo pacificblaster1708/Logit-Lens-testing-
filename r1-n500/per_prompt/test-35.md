@@ -328,3 +328,11 @@ ate- of- than previous previous inconsist manhirlines influencers inconsist whic
 | 60 | ` 4 points. In the second 20 minutes,` | ` he` | `=?,` | 21 | 1.00 |
 | 61 | `4 points. In the second 20 minutes, he` | ` scores` | `/she` | 24 | 1.00 |
 | 62 | `…nts. In the second 20 minutes, he scores` | `␣` | ` equal` | 25 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 607 | ` it` → `␣` | 0.68 | `9` | no | no |
+| 1454 | ` =` → `,` | 0.39 | `9` | no | no |
+| 1553 | ` same` → ` equivalent` | 0.29 | `9` | no | no |

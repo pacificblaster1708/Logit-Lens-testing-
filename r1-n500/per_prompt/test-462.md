@@ -139,3 +139,9 @@ $max incons him/her coer its ownown increment coerth implode impe what'll $? kno
 | 61 | `…s with $21. That part is straightforward` | `.` | ` $?` | 26 | 1.00 |
 | 62 | `… with $21. That part is straightforward.` | ` Now` | ` we` | 24 | 0.82 |
 | 63 | `…h $21. That part is straightforward. Now` | `,` | ` firmly` | 24 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 248 | ` this` → ` it` | 0.57 | `71` | no | no |

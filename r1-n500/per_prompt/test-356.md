@@ -214,3 +214,9 @@ nable shaders neglig parsers-kit PowerShell-schema-bars parsers parsers retal in
 | 62 | `…starting amount. So, I'll note that as $` | `2` | ` Gale` | 26 | 1.00 |
 | 63 | `…tarting amount. So, I'll note that as $2` | `8` | ` legis` | 26 | 1.00 |
 | 64 | ` amount. So, I'll note that as $28` | `.⏎⏎` | `-China` | 20 | 0.81 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 183 | ` and` → ` ($` | 0.43 | `21` | no | no |

@@ -282,3 +282,12 @@ irlines légère then is previews panor earlier earlier $? but implode this vali
 | 62 | ` Jessa is 20 years old. Hmm, okay` | `,` | ` inconsist` | 26 | 0.84 |
 | 63 | `a is 20 years old. Hmm, okay,` | ` let` | ` but` | 24 | 0.48 |
 | 64 | ` is 20 years old. Hmm, okay, let` | ` me` | ` Pins` | 19 | 0.62 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 317 | ` +` → ` (` | 0.61 | `68` | no | no |
+| 504 | `,` → `;` | 0.54 | `68` | no | no |
+| 1127 | ` that` → ` of` | 0.39 | `68` | no | no |
+| 1370 | ` them` → ` all` | 0.57 | `68` | no | no |

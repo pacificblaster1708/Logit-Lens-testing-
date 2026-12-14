@@ -232,3 +232,12 @@ nd neglig than the theviso-option什么意思什么呢nd ""; the = the reperc si
 | 60 | `. ⏎⏎So, 6 multiplied by 6 is ` | `3` | ` preval` | 27 | 1.00 |
 | 61 | ` ⏎⏎So, 6 multiplied by 6 is 3` | `6` | ` now` | 26 | 1.00 |
 | 62 | `So, 6 multiplied by 6 is 36` | `.` | ` altogether` | 22 | 0.99 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 141 | ` then` → ` doubling` | 0.14 | `92` | no | no |
+| 651 | ` of` → `...` | 0.04 | `92` | no | no |
+| 777 | ` of` → `,"` | 0.04 | `92` | no | no |
+| 2216 | `times` → ` times` | 0.86 | `92` | no | no |

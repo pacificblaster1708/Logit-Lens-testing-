@@ -296,3 +296,10 @@ boxed escalate runnable syncingingly per day at-END nonatomic### incons's其所 
 | 58 | `…pitchers of lemonade. Each pitcher holds` | `␣` | ` capacity` | 26 | 1.00 |
 | 59 | `…itchers of lemonade. Each pitcher holds ` | `1` | `$max` | 27 | 1.00 |
 | 60 | `…tchers of lemonade. Each pitcher holds 1` | `2` | `=?,` | 25 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 438 | ` the` → ` profit` | 0.96 | `2` | no | no |
+| 1270 | `8` → `6` | 0.93 | `2` | no | no |

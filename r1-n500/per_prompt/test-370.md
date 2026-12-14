@@ -250,3 +250,13 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 59 | `…ter considering the materials cost. Hmm,` | ` I` | ` this` | 26 | 0.56 |
 | 60 | `…r considering the materials cost. Hmm, I` | ` need` | `'ll` | 20 | 0.99 |
 | 61 | `…sidering the materials cost. Hmm, I need` | ` to` | ` $?` | 16 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1025 | ` which` → ` so` | 0.21 | `320` | no | no |
+| 1214 | ` say` → ` let` | 0.36 | `320` | no | no |
+| 1496 | ` if` → ` let` | 0.14 | `320` | no | no |
+| 1791 | ` way` → ` angle` | 0.36 | `320` | no | no |
+| 2301 | ` how` → ` the` | 0.39 | `320` | no | no |

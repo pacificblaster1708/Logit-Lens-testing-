@@ -323,3 +323,15 @@ breaker dismantle dismantle/rem stag XF neglig-SahDrinkcess retal dismantle-quar
 | 70 | `…k about how to approach this.⏎⏎First off` | `,` | ` dislikes` | 24 | 1.00 |
 | 71 | `… about how to approach this.⏎⏎First off,` | ` ratios` | ` we` | 26 | 0.92 |
 | 72 | `…how to approach this.⏎⏎First off, ratios` | `.` | ` of` | never | 0.39 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 160 | `'s` → `.⏎⏎` | 0.54 | `109` | no | no |
+| 168 | ` know` → ` have` | 0.46 | `109` | no | no |
+| 351 | ` divide` → ` solve` | 0.75 | `109` | no | no |
+| 830 | `␣` → ` almost` | 0.04 | `109` | no | no |
+| 1387 | `,` → `.` | 0.57 | `109` | no | no |
+| 1445 | ` again` → `.` | 0.75 | `109` | no | no |
+| 2685 | `␣` → ` \(` | 0.04 | `109` | no | no |

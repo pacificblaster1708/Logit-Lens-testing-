@@ -216,3 +216,9 @@ icingicts 请求 setters retal the number number of original forbid [= used-excl
 | 66 | ` this.⏎⏎Alright, so he sold 3/5 of` | ` his` | ` the` | 21 | 1.00 |
 | 67 | `.⏎⏎Alright, so he sold 3/5 of his` | ` land` | ` own` | 24 | 1.00 |
 | 68 | `Alright, so he sold 3/5 of his land` | `.` | ` conced` | 26 | 0.73 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 743 | ` \` → `\` | 0.93 | `32` | no | no |

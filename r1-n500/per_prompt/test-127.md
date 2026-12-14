@@ -239,3 +239,15 @@ olate-chan inconsist WebGL so-called \ into we = =-chan dismantle incom CDN/rem 
 | 59 | `…e out how many friends Lily and Amy have` | ` together` | ` their` | 24 | 1.00 |
 | 60 | `… many friends Lily and Amy have together` | `.` | ` retal` | 26 | 0.71 |
 | 61 | `…many friends Lily and Amy have together.` | ` Let` | `这个问题` | 28 | 0.52 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 468 | ` of` → ` Lily` | 0.07 | `120` | no | no |
+| 753 | ` it` → ` you` | 0.25 | `120` | no | no |
+| 979 | ` would` → `'d` | 0.32 | `120` | no | no |
+| 1053 | ` way` → ` real` | 0.36 | `120` | no | no |
+| 1179 | `'s` → `’s` | 0.21 | `120` | no | no |
+| 1266 | `,` → ` with` | 0.14 | `120` | no | no |
+| 1829 | ` \` → ` ⏎⏎` | 0.89 | `120` | no | no |

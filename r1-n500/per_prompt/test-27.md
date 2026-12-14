@@ -228,3 +228,12 @@ breaker WebGLustral neglig coer还不是 coerPlugustral/OR1 withhold totaleach e
 | 61 | `…ans every day, she consumes one serving.` | ` If` | ` so` | never | 0.13 |
 | 62 | `… every day, she consumes one serving. If` | ` she` | ` you` | never | 0.12 |
 | 63 | `…ry day, she consumes one serving. If she` | ` does` | ` coer` | 26 | 0.88 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1057 | `,` → ` per` | 0.54 | `16` | no | no |
+| 1224 | ` just` → ` says` | 0.39 | `16` | no | no |
+| 1456 | ` assume` → ` make` | 0.64 | `16` | no | no |
+| 1591 | ` every` → ` each` | 0.57 | `16` | no | no |

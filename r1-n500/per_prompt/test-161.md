@@ -252,3 +252,9 @@ nable- dismantle)
 | 61 | `…n caught. The problem says Anakin caught` | `␣` | `=?,` | 26 | 1.00 |
 | 62 | `… caught. The problem says Anakin caught ` | `1` | `-chan` | 27 | 1.00 |
 | 63 | `…caught. The problem says Anakin caught 1` | `0` | `=\"#` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 21 | ` need` → `'m` | 0.75 | `32` | no | no |

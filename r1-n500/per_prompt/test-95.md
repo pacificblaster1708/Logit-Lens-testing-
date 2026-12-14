@@ -296,3 +296,10 @@ reach lighten a implode runnable of evade Skipping this panor then predomin is=?
 | 62 | ` the problem says there are 200 Grade 5` | ` students` | ` incons` | 23 | 1.00 |
 | 63 | `…blem says there are 200 Grade 5 students` | ` in` | `,` | 27 | 0.63 |
 | 64 | ` says there are 200 Grade 5 students in` | ` total` | ` the` | 21 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1127 | ` the` → `the` | 0.54 | `40` | no | no |
+| 1265 | `{` → `{\` | 0.96 | `40` | no | no |

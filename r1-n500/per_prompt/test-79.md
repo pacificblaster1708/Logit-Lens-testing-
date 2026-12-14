@@ -235,3 +235,9 @@ rdth of the stag-AA XO Using strands[
 | 60 | `…, okay, so I need to figure out how much` | ` the` | ` Actually` | 26 | 0.85 |
 | 61 | `…ay, so I need to figure out how much the` | ` grooming` | ` actual` | 28 | 0.95 |
 | 62 | `…need to figure out how much the grooming` | ` will` | `-related` | 24 | 0.82 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 600 | ` good` → ` relief` | 0.43 | `70` | no | no |

@@ -403,3 +403,11 @@ st " times \ -called eachmissive = devast devast devast dismantlest per times de
 | 70 | `…ay.⏎⏎First, let me parse the information` | ` given` | `:` | 23 | 0.99 |
 | 71 | `…irst, let me parse the information given` | `.` | `:` | 27 | 0.65 |
 | 72 | `…rst, let me parse the information given.` | ` Dana` | ` we` | 28 | 0.53 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 578 | ` =` → ` \` | 0.75 | `18` | no | no |
+| 1384 | ` =` → ` miles` | 0.64 | `18` | no | no |
+| 1878 | ` Dana` → ` traveled` | 1.00 | `18` | no | no |

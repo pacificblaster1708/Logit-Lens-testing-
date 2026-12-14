@@ -160,3 +160,9 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 65 | `…ut how to approach this. So, the cake is` | `␣` | `olate` | 27 | 0.83 |
 | 66 | `…t how to approach this. So, the cake is ` | `2` | `nable` | 26 | 1.00 |
 | 67 | ` how to approach this. So, the cake is 2` | `0` | ` coer` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 67 | `0` → ` ounces` | 0.93 | `15` | no | no |

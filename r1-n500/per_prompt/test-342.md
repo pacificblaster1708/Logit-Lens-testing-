@@ -181,3 +181,10 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 60 | ` So, starting with 24 outfits.⏎⏎Then, at` | ` her` | `tempts` | 22 | 1.00 |
 | 61 | `… starting with 24 outfits.⏎⏎Then, at her` | ` baby` | ` own` | 27 | 1.00 |
 | 62 | `…ting with 24 outfits.⏎⏎Then, at her baby` | ` shower` | `'s` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 399 | ` Let` → `␣` | 0.79 | `87` | no | no |
+| 718 | ` which` → ` that` | 0.39 | `87` | no | no |

@@ -197,3 +197,9 @@ irlines devast disg equivalents \ instantiate npmkitsirlines finalize regenerate
 | 58 | `…minutes at a speed of 32 miles per hour.` | ` Michael` | `=?,` | 28 | 0.90 |
 | 59 | `…at a speed of 32 miles per hour. Michael` | ` has` | `'s` | 23 | 1.00 |
 | 60 | `… speed of 32 miles per hour. Michael has` | ` six` | ` enough` | 24 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 893 | ` total` → ` cost` | 0.68 | `6` | no | no |

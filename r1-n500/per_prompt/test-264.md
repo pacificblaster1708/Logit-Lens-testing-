@@ -219,3 +219,14 @@ st- + the and's's and another preval️ inconsist = the WebGL and coer这个人 
 | 64 | `…break this down step by step.⏎⏎First off` | `,` | ` dislikes` | 24 | 1.00 |
 | 65 | `…reak this down step by step.⏎⏎First off,` | ` I` | ` we` | never | 0.20 |
 | 66 | `…ak this down step by step.⏎⏎First off, I` | ` know` | `'ll` | 23 | 0.69 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 86 | ` than` → `.` | 0.04 | `400` | no | no |
+| 274 | `'s` → ` ($` | 0.11 | `400` | no | no |
+| 1186 | `␣` → ` (` | 0.29 | `400` | no | no |
+| 1457 | ` down` → `␣` | 0.79 | `400` | no | no |
+| 1536 | ` is` → ` together` | 0.57 | `400` | no | no |
+| 1603 | ` =` → ` +` | 0.32 | `400` | no | no |

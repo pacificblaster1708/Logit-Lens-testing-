@@ -198,3 +198,10 @@ nable gaucheirlines dismantle-kit coersetterₓ retalis for the (!( WebGL retal 
 | 60 | `…w that Peter's locker is 5 cubic inches.` | ` So` | `__;` | never | 0.18 |
 | 61 | `…hat Peter's locker is 5 cubic inches. So` | `,` | `-called` | 27 | 0.88 |
 | 62 | `…at Peter's locker is 5 cubic inches. So,` | ` we` | ` what` | 24 | 0.66 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 142 | `␣` → ` a` | 0.89 | `40` | no | no |
+| 729 | `'s` → `’s` | 0.21 | `40` | no | no |

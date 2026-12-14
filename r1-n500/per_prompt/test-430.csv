@@ -1,1490 +1,1490 @@
-pos,token,teacher_prob,teacher_top1,token_is_top1,commit_layer,L7_top1,L14_top1,L21_top1,middle_L14_agrees_with_final,instructiveness
-0,Okay,0.8219,Okay,True,24,主要原因, parseInt,To,False,81.8397
-1,",",1.0000,",",True,26, inconsist, inconsist, inconsist,False,-11.3152
-2, so,0.8503, so,True,26, devast, retal, *(*,False,204.3758
-3, Charlotte,0.9444, Charlotte,True,27,-purple,-called, $?,False,246.4863
-4, went,0.9319, went,True,23,'s,'s,'s,False,-30.3794
-5, to,0.7933, to,True,25, into, inconsist, into,False,-65.9773
-6, the,0.9748, the,True,27,gether,/from, reperc,False,17.8664
-7, kitchen,0.9948, kitchen,True,24,uspended, reperc, reperc,False,-16.6029
-8, supply,0.9995, supply,True,27,<O, $?, inconsist,False,6.8905
-9, store,1.0000, store,True,24, canv, reperc, realloc,False,-0.0928
-10, and,0.6244, and,True,27,-backed,oriously, $?,False,7.9482
-11, bought,0.2356, she,False,never,/or,/or, she,False,-3.4848
-12, some,0.4346, a,False,never,"=?,",Confirmation, several,False,-73.0812
-13, stuff,0.7169, stuff,True,27, intends,/all, things,False,-15.6785
-14,.,0.5893,.,True,28, enjo, incons, $?,False,-2.5724
-15, She,0.2794, Let,False,never, inconsist, inconsist, I,False,-10.9374
-16, needed,0.2380, wanted,False,never, coer, coer, specifically,False,-57.8366
-17, a,0.9523, a,True,23,"=?,", $?, some,False,18.3662
-18, set,0.8271, set,True,23, coer, coer, lot,False,-1.8038
-19, of,0.9999, of,True,17, of, consisting, of,False,-0.0265
-20, pots,0.8933, pots,True,28, , consisting, everything,False,-19.0507
-21, and,1.0000, and,True,12, dece, and, and,True,-1.1733
-22, pans,1.0000, pans,True,27,/or,/or,/or,False,-0.0618
-23, for,0.6843, for,True,25, redo, incons, incons,False,11.4372
-24, $,0.9980, $,True,25,bidden, $?,.§,False,-0.8130
-25,1,1.0000,1,True,26,usterity,iscal,etect,False,0.0205
-26,2,1.0000,2,True,26, implode, total, total,False,-0.0240
-27,0,1.0000,0,True,26,urrect, conced,$max,False,-0.0571
-28,.,0.9325,.,True,26, implode,oner,$max,False,-2.2751
-29,0,0.9999,0,True,26, implode,------------⏎,重要因素,False,-0.5377
-30,0,1.0000,0,True,26,-flat,-flat,$max,False,-0.0075
-31,",",0.9841,",",True,22,-cancel,USB, Icelandic,False,-2.2081
-32, a,0.9411, a,True,23, implode, and, another,False,-3.7207
-33, set,0.9818, set,True,23, coer, coer, bunch,False,-0.4688
-34, of,1.0000, of,True,15, of, consisting, of,False,-0.0424
-35, mixing,1.0000, mixing,True,24, , non,—you,False,-2.1929
-36, bowls,1.0000, bowls,True,26, defensively, defensively, hovered,False,-0.0744
-37, for,0.9992, for,True,23,utes,FDA, which,False,-0.0941
-38, $,1.0000, $,True,25,bidden, fandom, another,False,-0.0665
-39,2,1.0000,2,True,26,oriously, specials,:;⏎,False,-0.0172
-40,0,1.0000,0,True,26, coer, coer,-China,False,-0.0065
-41,.,1.0000,.,True,27, implode,赛后, ${({,False,-0.1119
-42,0,1.0000,0,True,27,"-⏎",-MM,stairs,False,-0.0061
-43,0,1.0000,0,True,27,-flat, parsers, parsers,False,-0.0023
-44,",",1.0000,",",True,25,ffee, coer, altogether,False,-2.6726
-45, and,1.0000, and,True,18, implode, fandom, and,False,0.1724
-46, ,0.6056, ,True,28,/or,/or, some,False,-1.7255
-47,5,1.0000,5,True,27, uptime,"=?,","=?,",False,-0.0456
-48, separate,0.9992, separate,True,23, uptime, uptime,neath,False,-2.6455
-49, utens,1.0000, utens,True,27, '|', reperc, reperc,False,-0.7748
-50,ils,1.0000,ils,True,25,-reported,constitution,neath,False,-0.0015
-51, at,0.4279, at,True,27,-switch,Inspect, each,False,0.9053
-52, $,1.0000, $,True,25, inconsist, fandom, each,False,-0.1685
-53,5,1.0000,5,True,26,oriously,ier, listens,False,0.0053
-54,.,0.9998,.,True,27, coer, coer, each,False,-0.5295
-55,0,1.0000,0,True,27, implode,-chan, altogether,False,-0.0055
-56,0,1.0000,0,True,27,-flat,)?., parsers,False,-0.0017
-57, each,1.0000, each,True,18,ffee, coer, each,False,-0.1425
-58,.,0.9999,.,True,19, retal, retal,.,False,-2.5203
-59, Then,0.6578, Then,True,28,-floor, fandom,然后,False,-52.8233
-60,",",0.8118,",",True,27, plaza, they, they,False,-25.8174
-61, at,0.7396, at,True,26,formats, they, they,False,1.6628
-62, checkout,0.9953, checkout,True,28,tempts,tempts, the,False,8.2052
-63,",",1.0000,",",True,25, herr,oriously, regenerate,False,-1.3522
-64, the,0.4036, everything,False,never,alted,"=?,", they,False,-8.2757
-65, clerk,0.9996, clerk,True,27,"=?,", preval, restrain,False,-35.8007
-66, told,0.6512, told,True,26,所以他, RIP, antic,False,-1.6045
-67, her,1.0000, her,True,26, us, us, me,False,0.2462
-68, everything,0.9903, everything,True,21, own, antic, everything,False,-29.6066
-69, was,1.0000, was,True,23, else,abcdefgh, kinds,False,-1.2471
-70, ,1.0000, ,True,26, consect, dismantle, dismantle,False,-0.4451
-71,2,1.0000,2,True,26,-floor, dismantle,hydr,False,-0.0200
-72,0,1.0000,0,True,26,-floor, parsers, parsers,False,-0.0092
-73,%,1.0000,%,True,23, decorators, inconsist,th,False,-0.3628
-74, off,1.0000, off,True,23,☉,thr, off,False,-0.0748
-75,.,0.9996,.,True,26, lul, dismantle, innovate,False,-11.0598
-76, Hmm,0.1239, I,False,never,-floor, evacuate, so,False,64.7485
-77,",",0.9967,",",True,23, inev, divul, inconsist,False,-0.6490
-78, okay,0.1079, I,False,never, dismantle, what, so,False,12.9247
-79,",",0.8753,",",True,26, inconsist, inconsist, inconsist,False,-25.0649
-80, so,0.7022, so,True,20, dismantle,⏎     ⏎, so,False,17.9606
-81, I,0.5072, I,True,27,-called,-called, we,False,28.9317
-82, need,0.9700, need,True,18, inconsist, inconsist, need,False,-4.4975
-83, to,0.9999, to,True,23, '|', $?, $?,False,-0.1479
-84, figure,0.9598, figure,True,26, know, calculate, calculate,False,-4.9701
-85, out,1.0000, out,True,21, namespaces, $?, out,False,-0.5356
-86, the,0.3191, how,False,never, how, how, how,True,17.3194
-87, total,1.0000, total,True,11, actual, total, total,True,0.2831
-88, cost,0.9777, cost,True,25, , amount, amount,False,2.1770
-89, of,0.9598, of,True,25, of, of, of,True,-15.8082
-90, her,0.9968, her,True,23, each, the, these,False,-28.4860
-91, order,0.9986, order,True,26,mit,ding, entire,False,-4.3043
-92, after,0.9952, after,True,21,atical,@brief, after,False,-41.0955
-93, the,0.8887, the,True,27, inconsist, slashes, slashes,False,-3.6769
-94, discount,0.9859, discount,True,22,-too, usual, entrusted,False,-22.9719
-95,.,0.4997,.,True,27, slid, applied,是多少,False,25.9343
-96, ⏎⏎,0.4418, Let,False,never," """";⏎⏎"," ""==", ⏎⏎,False,-54.6322
-97,Let,0.5608,Let,True,28, ,1,首先,False,-34.0402
-98, me,0.9980, me,True,22, '|', wur,先,False,26.3501
-99, break,0.7301, break,True,24," ""@"""," ""|""", first,False,-83.6753
-100, this,0.8984, this,True,21,ighted, out, this,False,18.0320
-101, down,0.9940, down,True,24, endure, into, down,False,0.4839
-102, step,0.7751, step,True,20,💪, implode, step,False,-30.1331
-103, by,0.9999, by,True,25,-by,-by, step,False,2.5631
-104, step,1.0000, step,True,24,:⏎⏎,------------⏎, parsers,False,-0.0190
-105,.,0.9433,.,True,26," ""|""", incent,.,False,99.0154
-106, First,0.9918, First,True,25, as, first,首先,False,13.6440
-107,",",0.9959,",",True,23, sucht,swith, esl,False,-0.4559
-108, I,0.8067, I,True,26, we, we, we,False,25.0062
-109, should,0.7358, should,True,26, inconsist,'ll, need,False,-11.5042
-110, calculate,0.4827, calculate,True,28, be, have, calculate,False,-5.4546
-111, the,0.9881, the,True,26,".""\",.(*, each,False,0.0176
-112, total,0.9364, total,True,12, amount, total, total,True,-0.7080
-113, cost,0.9912, cost,True,25, , amount, amount,False,1.1890
-114, before,0.8473, before,True,22, of, of, of,False,-15.5437
-115, the,0.5286, the,True,28, invoking, ;), the,False,0.3817
-116, discount,1.0000, discount,True,22, actual, actual, burge,False,-0.5442
-117,.,0.9705,.,True,26,-tip, anything,是多少,False,5.9352
-118, So,0.2085, That,False,never, which, as, then,False,7.5170
-119,",",0.8726,",",True,27,-called,-called, inconsist,False,-9.5995
-120, she,0.5768, she,True,26, if, parsers, first,False,24.9799
-121, bought,0.5875, bought,True,27,俩,igh,'s,False,-24.2234
-122, three,0.8420, three,True,19,"=?,", two, three,False,-13.0513
-123, things,0.5198, things,True,25, , different, things,False,7.1504
-124,:,0.9919,:,True,12, inconsist,:,:,True,-3.1758
-125, pots,0.9744, pots,True,26,(super, a,"},${",False,-0.4838
-126, and,0.9984, and,True,20, made, and, and,True,-1.0178
-127, pans,1.0000, pans,True,26,/or,/or,/or,False,-0.1851
-128,",",0.8963,",",True,27,实惠,/or,",",False,-9.8976
-129, mixing,1.0000, mixing,True,25,",…⏎⏎",<script, which,False,-6.1262
-130, bowls,1.0000, bowls,True,26,enate, defensively, predomin,False,-0.1045
-131,",",1.0000,",",True,22,utes, and, and,False,-0.1831
-132, and,1.0000, and,True,10, etc, and, and,True,0.1673
-133, utens,0.9740, utens,True,28,/or,/or, some,False,-5.4063
-134,ils,1.0000,ils,True,24,spoken,ARTH,es,False,-0.0028
-135,.,0.9466,.,True,24,布,",",.⏎⏎,False,-0.3913
-136, The,0.2108, Let,False,never, ⏎⏎, each, each,False,5.1327
-137, pots,0.9848, pots,True,28, amount, total, first,False,28.7857
-138, and,0.9994, and,True,11, and, and, and,True,-0.0756
-139, pans,1.0000, pans,True,26,/or,/or,/or,False,-0.0928
-140, are,0.7198, are,True,28, added, retiring, is,False,9.5214
-141, $,0.9797, $,True,25, themselves, now, already,False,-3.0774
-142,1,1.0000,1,True,26, upfront, contractual,:this,False,-0.1968
-143,2,1.0000,2,True,26, implode, each,$max,False,-0.0425
-144,0,1.0000,0,True,26,urrect, conced,$max,False,-0.0048
-145,.,0.9579,.,True,25,nothing,赛后,$max,False,0.0396
-146,0,0.9968,0,True,26,"=?,","=?,",原因之一,False,-0.0364
-147,0,1.0000,0,True,26,-flat,-flat, predomin,False,-0.0002
-148,",",0.7700,",",True,27, '&', npm, equivalents,False,-12.2146
-149, the,0.3605, mixing,False,never, inconsist, but, which,False,1.9250
-150, mixing,0.9947, mixing,True,25, coer,breaker, other,False,-8.4729
-151, bowls,1.0000, bowls,True,26, defensively, defensively, Alright,False,-0.1687
-152, are,0.9913, are,True,23, ,FDA, is,False,-0.0934
-153, $,0.9983, $,True,25, inconsist, Diễn, another,False,-0.0441
-154,2,1.0000,2,True,26, inconsist,一贯,:;⏎,False,-0.0172
-155,0,1.0000,0,True,26, coer, coer, parsers,False,-0.0019
-156,.,1.0000,.,True,27, clashes,uur,-China,False,-0.0245
-157,0,1.0000,0,True,27,"-⏎",-MM,-China,False,-0.0008
-158,0,1.0000,0,True,26,-flat, regenerate, parsers,False,-0.0004
-159,",",0.9572,",",True,25, runnable,oriously,"=?,",False,-0.5042
-160, and,0.9981, and,True,6, and, and, and,True,-0.0121
-161, each,0.6364, each,True,19,/or,/or, each,False,6.8638
-162, utens,0.9961, utens,True,27, retal, subsequent, individual,False,-8.6838
-163,il,0.9987,il,True,27, vars,�, Rencontre,False,0.0649
-164, is,0.9954, is,True,18,'s, is, is,True,14.9692
-165, $,1.0000, $,True,25, either, individually, individually,False,-0.6063
-166,5,1.0000,5,True,24, curses, prohib, listens,False,-0.0030
-167,.,1.0000,.,True,25, coerce, inconsist,-China,False,-0.0085
-168,0,0.9998,0,True,27, implode,"=?,", since,False,0.0049
-169,0,1.0000,0,True,26,-flat,kits,kits,False,-0.0008
-170,.,0.2618,",",False,never, '%', inconsist, individually,False,-5.3421
-171, She,0.6852, She,True,27, then,"=?,", since,False,33.3941
-172, bought,0.7695, bought,True,24, then, then, specifically,False,-1.4822
-173, ,0.9707, ,True,27,"=?,","=?,", three,False,-1.5522
-174,5,1.0000,5,True,27,"=?,","=?,",ffee,False,-0.4793
-175, utens,0.2209, of,False,never, inconsist, revoked, altogether,False,-1.3333
-176,ils,1.0000,ils,True,24,简直就是,Hardware,ites,False,0.0726
-177,",",0.7292,",",True,26,iten, each, altogether,False,7.5601
-178, so,0.8856, so,True,27, which, which, so,False,-0.1470
-179, I,0.6244, I,True,26,-called,-called, we,False,-9.2779
-180, need,0.8956, need,True,18, inconsist,'ll, need,False,5.6508
-181, to,0.9999, to,True,20, rune,lessly, to,False,-0.0194
-182, calculate,0.6842, calculate,True,20, accordingly, find, calculate,False,18.0447
-183, that,0.2480, the,False,never,".""\","=?,", those,False,3.2376
-184, part,0.0745, separately,False,never, inconsist, arrog,这部分,False,-23.2779
-185, first,0.5684, first,True,28, titular,-cancel, too,False,-13.9632
-186,.⏎⏎,0.8581,.⏎⏎,True,27, curses,"""..", before,False,-8.7074
-187,So,0.2072,Let,False,never,-quarters, before, To,False,10.8663
-188,",",0.9461,",",True,26,-called,-called,First,False,-3.4307
-189, the,0.3648, the,True,28, if, if, let,False,9.1852
-190, utens,0.5532, utens,True,28, first,breaker, total,False,39.3869
-191,ils,0.9947,ils,True,24,spoken, initially,es,False,1.2495
-192,:,0.3267, cost,False,never,.mov, amount, are,False,-18.0851
-193, ,0.9320, ,True,27, all, café, each,False,-3.6284
-194,5,1.0000,5,True,26, uptime,breaker,"=?,",False,-0.1746
-195, utens,0.3357, utens,True,28,-, inconsist,-China,False,-39.0330
-196,ils,1.0000,ils,True,26,/security,醍, each,False,0.0148
-197, at,0.6675, at,True,27, total, revoke, each,False,4.6919
-198, $,1.0000, $,True,24, inconsist, deceive, each,False,-0.1400
-199,5,1.0000,5,True,26,usterity, per, per,False,-0.0371
-200,.,0.8520,.,True,28, ethers, revoke, each,False,-0.1567
-201,0,1.0000,0,True,27, implode, implode, implode,False,-0.0019
-202,0,1.0000,0,True,27,-flat, aficion, per,False,-0.0017
-203, each,1.0000, each,True,20,ffee, each, each,True,1.9769
-204,.,0.9558,.,True,27, predomin, retal, means,False,10.5431
-205, That,0.6339, That,True,22, inconsist,ights, so,False,-11.4580
-206, should,0.5388, should,True,24,麽,-http, means,False,33.5720
-207, be,0.9998, be,True,1, be, be, be,True,3.0953
-208, ,0.9848, ,True,26, able, a, simply,False,2.7368
-209,5,1.0000,5,True,26, uptime,什么呢,"=?,",False,-0.3017
-210, multiplied,0.8337, multiplied,True,27,-,x, times,False,-11.0337
-211, by,1.0000, by,True,21,/div,)(((, by,False,-0.0160
-212, ,0.6225, ,True,27, the, the,的那一,False,9.9213
-213,5,0.9996,5,True,27, implode,kits, parsers,False,-0.0424
-214,.,0.4979,.,True,never, coerce,x, equals,False,8.1243
-215, Let,0.8367, Let,True,23, inconsist, evade, That,False,-11.5856
-216, me,0.9669, me,True,21, inconsist, us, me,False,23.4813
-217, write,0.8322, write,True,23," ""@""", mentally, calculate,False,30.0320
-218, that,0.9768, that,True,25,(PR,(light, this,False,-0.6923
-219, down,0.4840, down,True,23, XO,-http,科研院,False,-1.4569
-220,:,0.6540,:,True,25, ancest, ancest,:,False,-4.7231
-221, ,0.9947, ,True,24,.';⏎,(light,-grey,False,-6.1044
-222,5,1.0000,5,True,24,—⏎⏎,nable,nable,False,-0.0452
-223, *,0.7688, *,True,27,0,x, ×,False,-5.9670
-224, ,0.6224, ,True,28, prepend, UUID,有序推进,False,1.3879
-225,5,1.0000,5,True,27, implode, matrimon, panor,False,-0.0104
-226, =,0.7181, =,True,26, coerce, =, =,True,-0.7240
-227, $,0.1634, ,False,never, retal,-kit,$max,False,11.9577
-228,2,1.0000,2,True,26, obsolete, coerce, runnable,False,-0.3962
-229,5,1.0000,5,True,26, coerce,slash, finalize,False,-0.0204
-230,.,0.9999,.,True,22,0,0,$max,False,-0.7781
-231,0,0.9961,0,True,27, then, then, so,False,-3.3638
-232,0,1.0000,0,True,26,-flat,-lined,stairs,False,-0.0179
-233,.,0.9633,.,True,24, '&',)$_,$max,False,-8.0998
-234, Okay,0.6055, Okay,True,28, then,然后, so,False,38.1702
-235,",",0.9996,",",True,26, inconsist, inconsist, inconsist,False,-1.2375
-236, so,0.8831, so,True,19,:start, now, so,False,17.6342
-237, the,0.8784, the,True,27,-called,-called, altogether,False,2.9200
-238, utens,0.9344, utens,True,28,"=?,", total, total,False,-12.1158
-239,ils,0.9996,ils,True,24,spoken,constitution, alone,False,-0.2321
-240, cost,0.8177, cost,True,25, dismantle, portion, alone,False,-11.2058
-241, $,0.8633, $,True,25,basePath,spi, altogether,False,-2.2570
-242,2,1.0000,2,True,26,ights, superficial,:;⏎,False,-0.0468
-243,5,1.0000,5,True,26, coerce,主要原因, altogether,False,-0.0065
-244,.,0.9793,.,True,27,0, total, altogether,False,-0.1206
-245,0,0.9915,0,True,27, you,-HT, Now,False,-0.0212
-246,0,1.0000,0,True,27,-flat, parsers, parsers,False,-0.0018
-247,.⏎⏎,0.5597,.⏎⏎,True,27, '&', npm, altogether,False,6.1342
-248,Now,0.9367,Now,True,26,然后,角度来看,Now,False,-3.1352
-249,",",0.9935,",",True,23,adays,adays, total,False,-5.3135
-250, adding,0.5305, adding,True,28, if, the, total,False,-0.7164
-251, up,0.8066, up,True,25,/rem,/rem, together,False,-7.0251
-252, all,0.9515, all,True,18, , all, all,True,-4.4073
-253, her,0.6736, her,True,26,↩,"=?,", together,False,38.8034
-254, purchases,0.3770, items,False,never,/her, own, dismantle,False,9.7797
-255,:,0.6566,:,True,28, , before,:,False,-0.8931
-256, pots,0.8608, pots,True,27,℅, there,"=?,",False,-6.3595
-257, and,0.9974, and,True,22, and, and, &,True,-0.2908
-258, pans,1.0000, pans,True,27,/or,/or,/or,False,-0.0960
-259, ($,0.5788, ($,True,25,实惠, dismantle, plus,False,-16.4960
-260,1,1.0000,1,True,25,�, videog,neath,False,-0.0339
-261,2,1.0000,2,True,26, implode, *(*,-China,False,-0.0144
-262,0,1.0000,0,True,26, financier, accus, accus,False,-0.0028
-263,),0.6074,),True,26,nothing,reach, JVM,False,25.5980
-264, +,0.6224, +,True,28, , and, plus,False,-0.3115
-265, mixing,1.0000, mixing,True,24, implode, uptime, bytecode,False,-3.4443
-266, bowls,1.0000, bowls,True,26,-quarters, defensively, predomin,False,-0.0586
-267, ($,1.0000, ($,True,25,utes,FDA, (,False,-0.1469
-268,2,1.0000,2,True,26,�,Serialization,neath,False,-0.0070
-269,0,1.0000,0,True,26, coer, sidewalks, parsers,False,-0.0054
-270,),0.9999,),True,24, clashes,:;⏎,-China,False,3.5132
-271, +,0.9998, +,True,23, then, and, plus,False,-0.1426
-272, utens,1.0000, utens,True,27, uptime, other,irlines,False,-1.8078
-273,ils,1.0000,ils,True,24,简直就是,CSI,ites,False,-0.0176
-274, ($,1.0000, ($,True,24, offend,ahr, pik,False,0.1239
-275,2,1.0000,2,True,26, either,neath,neath,False,-0.2412
-276,5,1.0000,5,True,24, coer, coer, coer,False,-0.0104
-277,).,0.9919,).,True,25, implode," ""#{",.,False,7.7676
-278, Let,0.6746, Let,True,24,换句话,"=?,", so,False,7.3730
-279, me,0.8807, me,True,21," ""|""","=?,", me,False,12.7709
-280, add,0.7789, add,True,24," ""@""", dismantle, calculate,False,3.5512
-281, those,0.7029, those,True,25,/remove, them, these,False,-5.5701
-282, together,0.7763, together,True,20, invalidate, lighten, together,False,1.0882
-283,.,0.7048,.,True,27, reassure, retal,:,False,7.9726
-284, ,0.7061, ,True,27,reat, getNext, first,False,10.4001
-285,1,1.0000,1,True,25, uptime, npm,先是,False,-0.2349
-286,2,1.0000,2,True,26, uptime,st, big,False,-0.0755
-287,0,1.0000,0,True,26, uptime, incom, viper,False,-0.0137
-288, +,0.8519, +,True,27, -, and, +,False,1.6711
-289, ,1.0000, ,True,26, the, '|', ,False,-0.0327
-290,2,1.0000,2,True,27, uptime, parsers, parsers,False,0.0030
-291,0,1.0000,0,True,26,0,主要原因, abide,False,0.0091
-292, is,0.9826, is,True,25, finalize, neglig, gives,False,-61.3325
-293, ,0.9645, ,True,27,什么意思,olate, obviously,False,-5.5395
-294,1,1.0000,1,True,26, uptime,什么呢, parsers,False,-0.0358
-295,4,1.0000,4,True,26, sum, parsers,justify,False,-0.2133
-296,0,1.0000,0,True,26, uptime,$max,$max,False,-0.0098
-297,",",0.9691,",",True,24, -, unconstitutional,再加上,False,-5.8498
-298, and,0.9089, and,True,27, which, then, then,False,-2.1179
-299, then,0.6221, then,True,14,/or, then, then,True,-1.2461
-300, ,0.8216, ,True,27, we, another,再加上,False,-4.9954
-301,1,1.0000,1,True,25, uptime, panor,-pad,False,0.0186
-302,4,1.0000,4,True,27, can, total,neath,False,-0.0188
-303,0,1.0000,0,True,27, uptime,"=?,",⏎   ⏎,False,-0.0277
-304, +,0.9983, +,True,23, -, npm,再加上,False,0.0006
-305, ,0.9933, ,True,24, the, another, another,False,-1.3613
-306,2,1.0000,2,True,27, dismantle, parsers, emojis,False,-0.2067
-307,5,1.0000,5,True,24,0, rooft,__;,False,-0.0061
-308, is,0.9777, is,True,20, =, =, is,False,-0.5773
-309, ,0.9115, ,True,26, a,-kit, total,False,-1.8118
-310,1,1.0000,1,True,26, uptime, parsers,ABCDEFG,False,-0.0123
-311,6,1.0000,6,True,26, implode, total, total,False,-0.0196
-312,5,1.0000,5,True,26, uptime,$max,$max,False,-0.0048
-313,.,0.9997,.,True,17, (,",",.,False,-4.7101
-314, So,0.9865, So,True,25, then,"=?,", so,False,-8.6568
-315,",",0.9348,",",True,26,-called,-called, total,False,-7.3159
-316, before,0.1713, the,False,never, if, total, total,False,7.3245
-317, any,0.8247, any,True,19, inconsist, final, any,False,26.1341
-318, discounts,0.6792, discounts,True,28, inconsist, risking, deductions,False,3.9238
-319,",",0.9999,",",True,21,-responsive, JSX,",",False,0.2570
-320, her,0.9772, her,True,25, '=', total, total,False,3.9200
-321, total,0.9395, total,True,20, inconsist, coer, total,False,1.9678
-322, order,0.2291, is,False,never, , calculated,是多少,False,3.7535
-323, is,0.7886, is,True,28,%X,@brief, would,False,-1.7670
-324, $,0.9998, $,True,25, going,breaker, going,False,-0.4169
-325,1,1.0000,1,True,26, predomin,走向,:;⏎,False,-0.0087
-326,6,1.0000,6,True,27, coerce, yab, total,False,-0.0717
-327,5,1.0000,5,True,26, newline, ||=,$max,False,-0.0060
-328,.,0.9998,.,True,26, ,.,.⏎⏎,True,-0.7753
-329,0,1.0000,0,True,26, , now, now,False,-0.0632
-330,0,1.0000,0,True,26, uptime, uptime, uptime,False,-0.0035
-331,.⏎⏎,0.9044,.⏎⏎,True,19, coerce,pecting,.⏎⏎,False,2.0225
-332,But,0.7538,But,True,27, uninitialized,然后,Next,False,-10.4784
-333, wait,0.7213, wait,True,25, if, what, there,False,-17.2538
-334,",",0.9980,",",True,26, inconsist, conced,"!,",False,0.9222
-335, the,0.6929, the,True,27, if, we, there,False,-2.7954
-336, clerk,0.9454, clerk,True,28, only, actual, actual,False,-14.7179
-337, said,0.8221, said,True,22,'s,'s,'s,False,-8.1005
-338, everything,0.9994, everything,True,20, nothing, something, everything,False,-11.9521
-339, was,0.9841, was,True,23, else,/all, dismantle,False,-2.3123
-340, ,1.0000, ,True,25, parch,irlines, intents,False,0.1676
-341,2,1.0000,2,True,26,所所,划算, dismantle,False,-0.0087
-342,0,1.0000,0,True,26, enums, coer, parsers,False,-0.0061
-343,%,1.0000,%,True,23, unreachable, inconsist, inconsist,False,-0.0746
-344, off,1.0000, off,True,23,☉, off, off,True,-0.0476
-345,.,0.9921,.,True,22, retal, dismantle, innovate,False,3.0208
-346, So,0.5662, So,True,27, enums, inconsist, meaning,False,-12.0523
-347,",",0.9211,",",True,27,-called,-called, we,False,-1.3542
-348, that,0.3594, that,True,28, it, we, we,False,28.3196
-349, means,0.9829, means,True,20,麽, gql, means,False,-0.0696
-350, Charlotte,0.1467, she,False,never,什么呢,什么呢,⏎      ⏎,False,-50.2845
-351, has,0.3595, has,True,27,'s,'s,'s,False,3.2696
-352, to,0.9933, to,True,25, been, been, been,False,0.8839
-353, pay,0.9998, pay,True,24,A, be, subtract,False,-1.5291
-354, ,0.9968, ,True,27, out,实际行动, less,False,-0.1435
-355,2,0.9762,2,True,26,什么呢, plein, enact,False,24.6447
-356,0,1.0000,0,True,26,-legged, conced, XF,False,-0.0998
-357,%,1.0000,%,True,25, clashes, inconsist, less,False,-0.6678
-358, less,1.0000, less,True,21, gauche, of, less,False,2.2716
-359, than,0.9925, than,True,13,-than, than, than,True,-3.4380
-360, $,0.6220, $,True,25,!--, the, the,False,2.5661
-361,1,1.0000,1,True,25, incent, vigil, vigil,False,-0.0103
-362,6,1.0000,6,True,26, coerce, now, entire,False,-0.0405
-363,5,1.0000,5,True,26, newline, total, total,False,-0.0060
-364,.,0.9999,.,True,15, , ,.,False,-0.2694
-365,0,0.9710,0,True,27, , implode, To,False,-0.2135
-366,0,1.0000,0,True,26,-flat, parsers, parsers,False,-0.0017
-367,.,0.9973,.,True,24, '&', pressing,-meta,False,-4.8095
-368, To,0.1340, Hmm,False,never, inconsist, because, To,False,-10.9749
-369, find,0.7628, find,True,26, get, this, find,False,-3.1735
-370, out,0.5767, out,True,25, WebGL, out, out,True,-1.3373
-371, how,0.7727, how,True,25, how, how, how,True,-0.9786
-372, much,1.0000, much,True,22, quickly, amount, amount,False,-0.0697
-373, she,0.6596, she,True,22,/how, we, they,False,-0.3637
-374,'ll,0.2542,'ll,True,28,/her, actually, actually,False,-10.8811
-375, pay,0.6504, pay,True,27, incontro,u, actually,False,0.1273
-376, after,0.2444,",",False,never, homage,实际行动, instead,False,-3.4883
-377, the,0.9990, the,True,26, inconsist,ward, deduct,False,-0.3485
-378, discount,0.9988, discount,True,22, initial, actual, entrusted,False,-1.2870
-379,",",0.9996,",",True,22,Seeing,reveal,和个人,False,-0.0642
-380, I,0.9410, I,True,24,再加上, we, we,False,1.9271
-381, need,0.5793, need,True,17, inconsist,'ll, need,False,1.9568
-382, to,1.0000, to,True,15, runnable,lessly, to,False,-0.0174
-383, calculate,0.8995, calculate,True,22, consider, find, either,False,-2.3314
-384, ,0.9412, ,True,27,".""\",/vector, what,False,-1.7281
-385,2,0.9939,2,True,26, inconsist, uptime,nable,False,-0.3262
-386,0,1.0000,0,True,26,-legged, recurse, XF,False,-0.0646
-387,%,1.0000,%,True,23, inconsist, inconsist, inconsist,False,-0.1960
-388, of,0.9954, of,True,26, off, of, of,True,-0.4298
-389, $,0.9635, $,True,25, the, the, the,False,-0.5588
-390,1,1.0000,1,True,24, subtotal, OSS, npm,False,-0.0054
-391,6,1.0000,6,True,26, increment, WebGL, entire,False,-0.0178
-392,5,1.0000,5,True,26, newline,⏎  ⏎,ToDelete,False,-0.0025
-393,.,0.5617,.,True,28, , ,然后,False,-0.5252
-394,0,0.9999,0,True,26, , right,然后,False,-0.2181
-395,0,1.0000,0,True,26,-flat,自然而,stairs,False,-0.0012
-396, and,0.9957, and,True,22, '&',是多少,然后,False,2.6213
-397, then,0.9149, then,True,18,/or, then, then,True,2.6323
-398, subtract,1.0000, subtract,True,15,:on, tooltips, subtract,False,0.0940
-399, that,0.9994, that,True,25,/add,/add, it,False,2.4536
-400, from,0.9839, from,True,24, incontro, plein, ugl,False,-1.1194
-401, the,0.9626, the,True,25,.Guid, the, the,True,-3.4236
-402, original,0.7549, original,True,6, original, original, original,True,5.4987
-403, total,0.9951, total,True,21, , haute, total,False,-0.8057
-404,.⏎⏎,0.9208,.⏎⏎,True,19, , ,.⏎⏎,False,4.7535
-405,First,0.1864,Let,False,never, dismantle, because, To,False,-6.1938
-406,",",0.9967,",",True,27, validations,ly,ly,False,-0.1845
-407, let,0.8128, let,True,24,ottenham, a, let,False,-4.0804
-408, me,0.6791, me,True,20, implode,去找, me,False,7.9220
-409, figure,0.4856, figure,True,26,先把,先把, calculate,False,16.1332
-410, out,1.0000, out,True,21, &:, &:, out,False,-0.2831
-411, what,0.8507, what,True,23, how, how, how,False,7.5112
-412, ,0.9993, ,True,25, inconsist, coer,manda,False,-0.7281
-413,2,0.9997,2,True,26,所所, inconsist, uptime,False,-0.0514
-414,0,1.0000,0,True,26,-legged, Sty,-legged,False,-0.0097
-415,%,1.0000,%,True,23, inconsist, inconsist, inconsist,False,-0.0194
-416, of,0.9992, of,True,8, off, of, of,True,0.1611
-417, $,0.8808, $,True,25, the, the, the,False,-0.1370
-418,1,1.0000,1,True,24,ights, Claus, npm,False,-0.0030
-419,6,1.0000,6,True,26, dismantle,紧密结合, individually,False,-0.0158
-420,5,1.0000,5,True,26, newline, `${,*scale,False,-0.0023
-421, is,0.2227,.,False,never, , , is,False,45.0969
-422,.,0.9999,.,True,19, concede, hovered,.,False,-0.9427
-423, To,0.1713, ,False,never, it, , To,True,-15.6237
-424, calculate,0.3318, find,False,never,/from, this, do,False,10.4984
-425, a,0.8138, a,True,28,".""\",).', this,False,-9.5505
-426, percentage,1.0000, percentage,True,18, inconsist, percentage, percentage,True,-0.3671
-427, of,0.6223, of,True,23,-desc, (%), of,False,2.0913
-428, a,1.0000, a,True,25, the, the, a,False,-0.6731
-429, number,0.9999, number,True,26, inconsist, whole, devast,False,0.0066
-430,",",1.0000,",",True,22," ""*"","," ""."",", you,False,-0.0409
-431, I,0.7190, I,True,27, inconsist, you, you,False,12.7614
-432, can,0.8224, can,True,27, inconsist, discredit, just,False,-11.0248
-433, multiply,0.2222, convert,False,never,'t, use, use,False,0.3616
-434, the,0.9318, the,True,20,/div,/div, the,False,1.8311
-435, percentage,0.5909, percentage,True,22, entire, number, number,False,-11.2910
-436, (,0.9659, (,True,27,--;,-expand, (,False,-9.3455
-437,in,0.4844,as,False,28, or,or, expressed,False,7.2814
-438, decimal,0.9999, decimal,True,20, the, the, decimal,False,6.0679
-439, form,0.9996, form,True,19, or,",", form,False,-0.2102
-440,),1.0000,),True,19, ,",",),False,1.9123
-441, by,0.9999, by,True,24, , , onto,False,-0.2193
-442, the,0.7773, the,True,7, the, the, the,True,-0.1211
-443, number,0.9843, number,True,26, number, number, original,True,2.2979
-444,.,1.0000,.,True,19, , ,.,False,-3.1358
-445, So,0.8991, So,True,25,AXB, then, so,False,-1.0316
-446,",",0.9820,",",True,20,-called, $?,",",False,-0.8881
-447, ,0.9997, ,True,23, if, if, since,False,-0.9572
-448,2,1.0000,2,True,26, uptime, uptime, panor,False,-0.1434
-449,0,1.0000,0,True,25,-legged,em, parsers,False,-0.0052
-450,%,0.9997,%,True,21, inconsist, inconsist,%,False,-0.3618
-451, is,0.8790, is,True,26, of, of, is,False,1.4101
-452, ,0.2728, the,False,never, a, a, equivalent,False,6.9663
-453,0,1.0000,0,True,26, uptime,什么呢, neoliberal,False,2.4241
-454,.,1.0000,.,True,27,xffffffff, regenerate, playa,False,-0.0016
-455,2,1.0000,2,True,25,xffffffff,代表着, runnable,False,-0.0020
-456,0,0.9656,0,True,27,eing,hood, negotiated,False,-0.3300
-457, in,0.8188, in,True,22,USB,ournament, so,False,7.2404
-458, decimal,0.9992, decimal,True,21, the, the, decimal,False,0.3277
-459,.,0.9385,.,True,28, , ,.,False,-7.1154
-460, Therefore,0.5299, Therefore,True,28, then, , So,False,12.1095
-461,",",0.9990,",",True,22, inconsist, ingr, inconsist,False,-0.0395
-462, ,0.9689, ,True,25,"}}},⏎", dialogs, we,False,-0.9824
-463,0,0.9626,0,True,26, uptime, uptime,"=?,",False,7.4173
-464,.,1.0000,.,True,26, uptime, implode, sidewalks,False,-0.0022
-465,2,1.0000,2,True,26, can,代表着, devs,False,-0.0245
-466,0,1.0000,0,True,26,eing, portion, accus,False,-0.0550
-467, *,0.7714, *,True,25, can,USB, ×,False,11.2533
-468, ,0.9968, ,True,24, prepend, lighten, syncing,False,16.3155
-469,1,1.0000,1,True,26, dismantle, testimon, somewhere,False,-0.0122
-470,6,1.0000,6,True,26, prepend, RIP, accus,False,-0.0087
-471,5,1.0000,5,True,26, coerce, coerce,ournament,False,-0.0015
-472,.,0.4663,.,True,28, , =, =,False,-10.9509
-473, Let,0.9028, Let,True,22, if, amount, let,False,46.6702
-474, me,0.9149, me,True,21,ₓ, us, me,False,2.0105
-475, do,0.5829, do,True,26," ""@""", mentally, calculate,False,4.1014
-476, that,0.8666, that,True,26, an, this, this,False,-1.9605
-477, multiplication,0.9122, multiplication,True,26,anity,akest, calculation,False,-5.9906
-478,.,0.1615,:,False,never,/div,低迷, right,False,13.7054
-479, ,0.5434, ,True,27, then, getNext, ⏎⏎,False,0.6145
-480,0,0.8322,0,True,26, uptime, npm,akening,False,-0.1484
-481,.,1.0000,.,True,27, uptime,-seat, parsers,False,-0.0722
-482,2,1.0000,2,True,25, can,代表着,乘,False,-0.0370
-483,0,0.8185,0,True,28, isValid,(gcf, times,False,-0.3546
-484, *,0.6664, *,True,28, can,USB, multiplied,False,5.8378
-485, ,1.0000, ,True,26, prepend, lighten, dismantle,False,-0.0102
-486,1,1.0000,1,True,26, prepend, parsers, coer,False,-0.0064
-487,6,0.5621,6,True,28, prepend, parsers, Validates,False,-0.0044
-488,5,0.7549,5,True,27, coerce, newline,-chan,False,-0.0013
-489,.⏎⏎,0.1255,.,False,never, , , =,False,17.1757
-490,Hmm,0.5898,Hmm,True,28, inconsist, , To,False,61.2038
-491,",",0.9986,",",True,14, inconsist,",",",",True,1.7333
-492, ,0.7697, ,True,26, dismantle, , I,True,-5.5074
-493,0,0.8657,0,True,26, panor, panor, reperc,False,-20.1005
-494,.,1.0000,.,True,27,-legged,-seat, playa,False,-0.1483
-495,2,0.9954,2,True,26, can,doing,乘,False,-0.2072
-496,0,0.8293,0,True,28, isValid,(gcf, times,False,-0.3353
-497, *,0.3526, times,False,never, can, is, multiplied,False,25.6769
-498, ,1.0000, ,True,26, prepend, lighten, reperc,False,-0.0054
-499,1,1.0000,1,True,24, implode, titular, reperc,False,0.0070
-500,0,0.9046,0,True,27, can, parsers, coer,False,-18.1495
-501,0,1.0000,0,True,14, inconsist,0,0,True,-0.1671
-502, is,0.9836, is,True,22, =, =, =,False,-5.1341
-503, ,0.9973, ,True,26, a, a, ,False,-0.2909
-504,2,1.0000,2,True,26, uptime,kits, dismantle,False,-0.1085
-505,0,1.0000,0,True,26, coerce, coer,0,False,-0.0001
-506,",",0.9591,",",True,22, inconsist,th,ustral,False,2.1927
-507, and,0.5171, and,True,27, inconsist, but, so,False,-1.0230
-508, ,0.9996, ,True,23,/or,/or, then,False,1.8480
-509,0,0.9999,0,True,26, inconsist, panor,cake,False,0.1619
-510,.,1.0000,.,True,26,-legged,kits, parsers,False,-0.0626
-511,2,1.0000,2,True,26, do, to,׳,False,0.0120
-512,0,1.0000,0,True,26, isValid, extra,️,False,-1.0787
-513, *,0.9988, *,True,24, can, infra,omas,False,-0.0184
-514, ,0.9999, ,True,26, prepend, summon,"."");⏎⏎",False,-0.0631
-515,6,0.9995,6,True,27, prepend, dismantle,—⏎⏎,False,2.1828
-516,5,0.8519,5,True,24, coerce,x, thai,False,8.4737
-517, is,0.9947, is,True,23, =, =, =,False,0.1370
-518, ,0.9501, ,True,26, inconsist, inconsist, another,False,-1.9537
-519,1,1.0000,1,True,26, implode,-chan, parsers,False,-0.1440
-520,3,1.0000,3,True,27, coerce, empowerment, railing,False,-0.0606
-521,",",0.2211,.,False,never,urrect,ṁ, because,False,2.2584
-522, so,0.7585, so,True,27,-horizontal,-kit, so,False,0.8584
-523, ,0.5380, ,True,27,-called,-called, total,False,-2.2959
-524,2,0.9993,2,True,25,（笑, panor, endure,False,-0.6194
-525,0,1.0000,0,True,18,nd,nd,0,False,-0.0259
-526, +,0.9994, +,True,24, inconsist, undone, +,False,-19.6098
-527, ,0.9796, ,True,22,/rem, undone, whispers,False,-0.0786
-528,1,1.0000,1,True,27,-floor, coer, Alternatively,False,-0.3035
-529,3,1.0000,3,True,26, for, Brah, endorse,False,-0.0986
-530, is,0.8196, is,True,27, retal, offend, =,False,1.2113
-531, ,0.9625, ,True,21, a, parsers, ,False,-0.0693
-532,3,1.0000,3,True,26, uptime, parsers, total,False,-0.0757
-533,3,1.0000,3,True,27, ,rd,0,False,-0.1065
-534,.,0.9995,.,True,18, (,rd,.,False,-1.7944
-535, So,0.8593, So,True,24, then, result, so,False,1.0969
-536,",",0.9977,",",True,20,-called,-called,",",False,-0.2886
-537, ,0.9944, ,True,23, , the, the,False,-1.2901
-538,2,0.8164,2,True,26, uptime, parsers,kits,False,0.1227
-539,0,1.0000,0,True,26, inconsist, amount, parsers,False,-0.0245
-540,%,1.0000,%,True,23, inconsist, undone, undone,False,-0.0313
-541, of,0.9997, of,True,10, '%', of, of,True,-1.5179
-542, $,0.7773, $,True,25, the, the, the,False,-0.1241
-543,1,1.0000,1,True,24,ights, vigil,xes,False,-0.0067
-544,6,1.0000,6,True,27,-floor, now, parsers,False,-0.0155
-545,5,1.0000,5,True,26,urrect,Holder,*scale,False,-0.0030
-546,.,0.4378, is,False,never, , , is,False,-11.1581
-547,0,1.0000,0,True,26, you, right,oidal,False,-0.1164
-548,0,1.0000,0,True,26,-flat, panor, predomin,False,-0.0031
-549, is,1.0000, is,True,20, '%', inconsist, is,False,0.0608
-550, $,0.9998, $,True,25, implode, parsers, indeed,False,1.0738
-551,3,1.0000,3,True,25, predomin, coerce, parsers,False,-1.2898
-552,3,1.0000,3,True,26, ,0, dismantle,False,-0.0832
-553,.,1.0000,.,True,24, ,Clause,:this,False,-0.3690
-554,0,0.9977,0,True,27, it, then, Therefore,False,-0.7019
-555,0,1.0000,0,True,26,-flat, out, predomin,False,-0.0040
-556,.⏎⏎,0.3205,.,False,never, coerce, protobuf,__;,False,7.5552
-557,Therefore,0.2659,Now,False,never, inconsist,于是, now,False,44.9010
-558,",",1.0000,",",True,22, inconsist, invalidate, implode,False,-0.0084
-559, the,0.9588, the,True,25, a, the, the,True,-1.4652
-560, discount,0.9853, discount,True,27, original, amount, amount,False,13.5261
-561, is,0.6089, is,True,28, undefeated, contempl, amount,False,28.3010
-562, $,0.9996, $,True,25,otope, going, amount,False,-1.3849
-563,3,1.0000,3,True,25, predomin, upfront,neath,False,-1.6908
-564,3,1.0000,3,True,25, , to, acting,False,-0.0570
-565,.,0.9999,.,True,22,-quarters,Clause, accus,False,-0.2889
-566,0,0.9905,0,True,27, for, if, now,False,-0.0934
-567,0,1.0000,0,True,26, out, parsers, parsers,False,-0.0014
-568,.,0.9120,.,True,28, '&', protobuf, altogether,False,-4.8357
-569, So,0.6388, So,True,27, inconsist,于是, Therefore,False,-2.2216
-570,",",0.9800,",",True,27,-called,-called, now,False,-0.4318
-571, Charlotte,0.5594, Charlotte,True,28, if, the, subtract,False,13.6444
-572, will,0.4205, will,True,24,'s,'s,'s,False,-2.1443
-573, pay,0.8726, pay,True,24, inconsist, coer, be,False,-2.5719
-574, the,0.8118, the,True,27, out,⏎     ⏎,⏎     ⏎,False,-7.3776
-575, original,0.8776, original,True,19, entire, same, original,False,-6.0262
-576, total,0.9698, total,True,24, ,/original, minus,False,0.3299
-577, minus,0.9758, minus,True,17, , , minus,False,5.6575
-578, the,0.5188, the,True,28, playa, coer, this,False,0.9891
-579, discount,1.0000, discount,True,24, coer, amount, dismantle,False,-0.3483
-580,.,0.7704,.,True,27,-tip, legis,所以他,False,-4.2789
-581, That,0.6943, That,True,24," """";⏎⏎", now, So,False,4.1582
-582, would,0.3472, is,False,never, gql, validations,也就是,False,-2.8434
-583, be,1.0000, be,True,18,-kit,-kit, be,False,0.1180
-584, $,0.9524, $,True,25," ==""", the, subtract,False,-1.0805
-585,1,1.0000,1,True,24, coerce, principals,neath,False,-0.0386
-586,6,1.0000,6,True,27, coerce, USD, original,False,-0.0364
-587,5,1.0000,5,True,26,urrect,:;⏎,⏎   ⏎,False,-0.0076
-588,.,0.9891,.,True,27, , -, minus,False,-1.2260
-589,0,1.0000,0,True,26, if, now, right,False,-0.0100
-590,0,1.0000,0,True,26, uptime, ((),slash,False,-0.0007
-591, -,0.9947, -,True,26, '&', npm, minus,False,-5.3233
-592, $,1.0000, $,True,25, npm, npm,/+,False,-0.3028
-593,3,1.0000,3,True,24, coer,严厉打击, enact,False,-0.0200
-594,3,1.0000,3,True,26, , to, dismantle,False,-0.0039
-595,.,1.0000,.,True,24, , lighten, dismantle,False,-0.1122
-596,0,1.0000,0,True,27, it,irlines, parsers,False,-0.0256
-597,0,1.0000,0,True,26,-flat, layoffs, parsers,False,-0.0043
-598,.⏎⏎,0.1787,.,False,never, protobuf, ingr,是多少,False,26.3295
-599,Let,0.5304,Let,True,27, if, invalidate, let,False,-9.3235
-600, me,0.9707, me,True,22, now, now, now,False,6.6346
-601, subtract,0.7930, subtract,True,22," ""|"""," ""|""", calculate,False,-18.0527
-602, those,0.3896, that,False,never,ed, the, these,False,8.6685
-603,:,0.6228,:,True,28, invalidate, lighten, two,False,2.8899
-604, ,0.9859, ,True,25,什么呢,/from, subtract,False,11.5785
-605,1,1.0000,1,True,25,—⏎⏎,。⏎⏎⏎⏎⏎⏎, subtract,False,-0.0601
-606,6,1.0000,6,True,27, evade, parsers, subtract,False,-0.0377
-607,5,0.9999,5,True,26, '|', out, minus,False,-0.0049
-608, -,0.6754, -,True,28, , , minus,False,13.6390
-609, ,1.0000, ,True,26, prepend,/from,/+,False,-0.0319
-610,3,1.0000,3,True,27, uptime, coer, coer,False,-0.0530
-611,3,0.9975,3,True,25, (,0, withhold,False,-0.0060
-612,.,0.8429,.,True,27, prepend, lighten, =,False,1.5579
-613, ,0.3505, ,True,28, , now, result,False,41.5852
-614,1,0.9897,1,True,26,iline,什么呢, subtract,False,-0.0443
-615,6,0.9665,6,True,27, then, then, subtract,False,-1.4632
-616,5,0.8805,5,True,26, '|',",", minus,False,-0.1954
-617, minus,0.8160, minus,True,20, -, , minus,False,-3.2250
-618, ,1.0000, ,True,26, prepend,/from, dismantle,False,-0.1139
-619,3,0.9999,3,True,26, uptime, parsers, enact,False,-0.1048
-620,0,0.9998,0,True,26,-,-, whole,False,24.1751
-621, is,0.9841, is,True,25,0, unconstitutional, would,False,6.4194
-622, ,1.0000, ,True,21, luxe,/from, ,False,-0.6164
-623,1,1.0000,1,True,26, implode, coer, runnable,False,-0.3295
-624,3,1.0000,3,True,26, coerce, then, subtract,False,-0.1482
-625,5,1.0000,5,True,24, retal, retal, retal,False,-0.1708
-626,",",0.9998,",",True,17, -, -,",",False,-11.0139
-627, and,0.8037, and,True,27, then, then, then,False,-10.2322
-628, then,0.9534, then,True,14,/or, then, then,True,1.8185
-629, minus,0.9799, minus,True,24,"=""""><",再加上,再加上,False,37.6835
-630, ,0.9045, ,True,28, unus, coer, another,False,-3.1030
-631,3,1.0000,3,True,27, uptime, enforce, another,False,-2.4374
-632, more,0.9526, more,True,25,0,0, again,False,34.8845
-633, is,0.9972, is,True,22, ,A, gives,False,28.3955
-634, ,0.9740, ,True,21,turned, enjo, ,False,-1.6906
-635,1,1.0000,1,True,26, implode, parsers, runnable,False,0.0558
-636,3,1.0000,3,True,26, implode, parsers, WebGL,False,5.6604
-637,2,1.0000,2,True,26, retal, retal,Resultado,False,4.3795
-638,.,0.9983,.,True,18, -, \,.,False,-3.9355
-639, So,0.9960, So,True,25, then, result, so,False,-0.6900
-640,",",0.9990,",",True,17,-called,-called,",",False,-0.5471
-641, $,0.7013, $,True,27, , parsers, the,False,-8.9946
-642,1,1.0000,1,True,24, uptime, Claus, runnable,False,-0.4306
-643,3,0.8519,3,True,26, uptime, now, total,False,5.7161
-644,2,0.9993,2,True,26,-quarters, retal, dismantle,False,0.3785
-645,.,0.9995,.,True,25, -, -, accus,False,-1.4759
-646,0,0.9997,0,True,27, , now, Therefore,False,-0.1250
-647,0,1.0000,0,True,26,-flat,school,⏎   ⏎,False,-0.0042
-648,.⏎⏎,0.6956,.⏎⏎,True,27, coerce, parsers, altogether,False,23.2924
-649,Wait,0.7697,Wait,True,26,然后, bytecode, Alternatively,False,53.9096
-650,",",0.7769,",",True,28, inconsist, coer, recap,False,0.1085
-651, let,0.4292, let,True,22, dismantle, dismantle, another,False,-10.2782
-652, me,0.9992, me,True,22," ""|""", instincts, another,False,3.7742
-653, double,0.4619, double,True,27," ""|""", another, another,False,-17.1673
-654,-check,0.9996,-check,True,22,ruby,-,-,False,-2.4618
-655, that,0.4585, that,True,28, $?, escalate, this,False,-1.7911
-656,.,0.3246,.,True,28, withd, restrain, evade,False,13.4263
-657, $,0.0351, So,False,never,。www, dismantle, If,False,3.6831
-658,1,0.9832,1,True,23," ""|""", Claus, prohib,False,-0.0050
-659,6,0.7974,6,True,27, uptime, USD, original,False,-2.9383
-660,5,0.9997,5,True,26, '|', LLVM, minus,False,0.0212
-661, minus,0.5868, minus,True,20, , =, minus,False,-4.6724
-662, ,0.7632, ,True,26, prepend, orchestrated, dismantle,False,9.7096
-663,2,0.9455,2,True,27, uptime, dismantle, dismantle,False,10.6667
-664,0,0.9999,0,True,26, exon, extents, enact,False,0.2785
-665,%,0.8096,%,True,24, inconsist, inconsist, inconsist,False,8.0891
-666, is,0.3789, is,True,28, deselect,是多少, means,False,6.2027
-667, $,0.5682, $,True,27,什么意思, indeed, indeed,False,2.5205
-668,1,0.9954,1,True,24, predomin,iscal,什么呢,False,-0.1326
-669,3,0.9768,3,True,25, coerce, RIP, negotiated,False,8.7505
-670,2,0.9999,2,True,26, implode, retal, endorse,False,0.5098
-671,.,0.7007,.,True,14, ,.,.,True,-0.5128
-672, Alternatively,0.3098, Alternatively,True,27, , so, Alternatively,False,1.5692
-673,",",1.0000,",",True,14,thon,",",",",True,-0.0476
-674, I,0.3014, another,False,never, a, you, if,False,3.3009
-675, can,0.6269, can,True,28, validations, can, can,True,-4.5380
-676, calculate,0.3932, think,False,never,'t, use, directly,False,0.1350
-677, ,0.5343, ,True,27, ・,/vector, directly,False,3.7831
-678,8,0.7979,8,True,26, inconsist, adaptor,所所,False,-2.4653
-679,0,1.0000,0,True,26, inconsist,th,0,False,0.0120
-680,%,1.0000,%,True,22, -, =, (,False,-0.0277
-681, of,0.9993, of,True,7, of, of, of,True,1.6431
-682, $,0.7031, $,True,26, the, the, the,False,-0.5055
-683,1,1.0000,1,True,24,ights, predomin, npm,False,0.0300
-684,6,1.0000,6,True,27, to, just, directly,False,-0.0175
-685,5,1.0000,5,True,26, newline, staring,declaring,False,0.0821
-686, since,0.2169,",",False,never, , , because,False,-9.7198
-687, ,0.4125, ,True,27, they, it, it,False,-0.6812
-688,1,0.9954,1,True,25, '|',。⏎⏎⏎⏎⏎⏎, subtract,False,1.1827
-689,0,1.0000,0,True,27, can, of, minus,False,0.0146
-690,0,1.0000,0,True,25, inconsist,0, enact,True,0.0136
-691,%,1.0000,%,True,26,-,-, minus,False,-2.7043
-692, -,0.8519, -,True,27, of, of, minus,False,0.8780
-693, ,0.9968, ,True,27, `${," ""|""",/+,False,-0.0417
-694,2,1.0000,2,True,26, uptime, just, directly,False,0.0159
-695,0,1.0000,0,True,26, coerce, RIP, cata,False,-0.0085
-696,%,1.0000,%,True,24,DOC, inconsist, OV,False,-0.0420
-697, =,0.9312, =,True,18,liable, off, =,False,2.7493
-698, ,0.9995, ,True,27, luxe,irlines, ,False,-0.0063
-699,8,1.0000,8,True,27, implode,irlines, parsers,False,-0.0209
-700,0,1.0000,0,True,25, inconsist,0,0,True,-0.0008
-701,%.,0.8687,%.,True,23, -, out,.,False,-2.0148
-702, Maybe,0.3442, So,False,never, out, then, so,False,7.4073
-703, that,0.9467, that,True,25, Alright, more, this,False,12.3987
-704,'s,0.4806,'s,True,27,麽, easier, easier,False,1.8753
-705, another,0.4054, another,True,27, done, way, easier,False,-2.1598
-706, way,0.9978, way,True,11, inconsist, way, way,True,0.5484
-707, to,0.9845, to,True,23, avenue, way, way,False,-1.7138
-708, do,0.1273, approach,False,never,/from, things, approach,False,4.4159
-709, it,0.9911, it,True,10, , it, it,True,0.0520
-710,.⏎⏎,0.5578,.⏎⏎,True,27, , just, better,False,16.5416
-711,So,0.4862,So,True,28, if, implode, ,False,-6.2437
-712,",",0.9981,",",True,25,-called,-called,",",False,-0.3945
-713, ,0.8821, ,True,26, if, if, if,False,-4.7362
-714,8,0.9832,8,True,25, uptime, adaptor, distract,False,-0.0950
-715,0,1.0000,0,True,26, inconsist,0,0,True,-0.0088
-716,%,1.0000,%,True,21,-, =,%,False,-0.0111
-717, of,0.5745, of,True,5, of, of, of,True,-0.1608
-718, ,0.3774, $,False,never, the, the, ,False,2.9560
-719,1,1.0000,1,True,25, inconsist, uptime, inconsist,False,0.0051
-720,6,1.0000,6,True,27, WebGL, predomin, recurse,False,-0.0031
-721,5,1.0000,5,True,26, '|',raise, total,False,0.0021
-722, is,0.5894, is,True,22, , =,.,False,1.4390
-723, ,0.7525, ,True,27, inconsist, inev, another,False,-0.3453
-724,0,0.9933,0,True,26, uptime,什么呢,什么呢,False,8.4066
-725,.,1.0000,.,True,27, implode, regenerate, abide,False,-0.0057
-726,8,1.0000,8,True,25,xffffffff,erb, runnable,False,-0.0374
-727,0,0.9968,0,True,27,eenth,out, ×,False,-0.9532
-728, *,0.9917, *,True,24, -, (, ×,False,0.0252
-729, ,1.0000, ,True,23, prepend, lighten, uptime,False,-0.0342
-730,1,1.0000,1,True,26, implode, implode, sidewalks,False,-0.0038
-731,6,1.0000,6,True,26, prepend, coer, parsers,False,-0.0081
-732,5,1.0000,5,True,26, coerce, newline,-gray,False,0.0004
-733,.,0.9661,.,True,19, , =,.,False,-7.0563
-734, Let,0.9394, Let,True,24, then, , Again,False,-1.6238
-735,'s,0.2227, me,False,never, now, us, again,False,-11.0237
-736, compute,0.5161, compute,True,28, validations, impe, calculation,False,17.1583
-737, that,0.9734, that,True,25, Calculates, it, this,False,0.3416
-738,.,0.9112,.,True,24,"!!,",/disable, instead,False,-1.2372
-739, ,0.9565, ,True,27, abolish, abolish, First,False,-0.3154
-740,0,0.8989,0,True,26, inconsist, IPs, reperc,False,-0.1100
-741,.,1.0000,.,True,27, uptime, dismantle, Alternatively,False,-0.0014
-742,8,0.9991,8,True,26, can,doing,isValid,False,-0.0316
-743,0,0.7959,0,True,28,times,times, times,False,-0.1534
-744, *,0.8140, *,True,27, can, =, means,False,0.1360
-745, ,1.0000, ,True,26, prepend, lighten, uptime,False,-0.0066
-746,1,1.0000,1,True,26, prepend, militar, Bosnia,False,-0.0091
-747,0,0.5926,0,True,27, prepend,irlines, coer,False,-0.5219
-748,0,1.0000,0,True,9, waive,0,0,True,0.4560
-749, is,0.9043, is,True,25, =, =, =,False,1.2104
-750, ,0.9992, ,True,16,什么意思, , ,True,-0.1590
-751,8,1.0000,8,True,24, uptime,ques, parsers,False,0.0453
-752,0,1.0000,0,True,14, inconsist,0,0,True,0.0008
-753,",",0.9900,",",True,22, -,;,;,False,-0.0277
-754, and,0.3205, ,False,never, then, but, and,False,0.0175
-755, ,0.9999, ,True,23,/or,/or, then,False,-0.6833
-756,0,1.0000,0,True,26,（笑," '""'",cake,False,0.7316
-757,.,1.0000,.,True,27,-legged, parsers, parsers,False,-0.0172
-758,8,1.0000,8,True,24, do,。⏎⏎⏎⏎⏎⏎, FI,False,0.1212
-759,0,1.0000,0,True,26,times, dives,times,False,-0.1441
-760, *,0.9989, *,True,24, -, (, ×,False,0.0166
-761, ,0.9997, ,True,26, prepend, runnable, remaining,False,-0.0209
-762,6,1.0000,6,True,26,)?., inconsist,—⏎⏎,False,-0.1293
-763,5,0.9579,5,True,24, coerce, =, portraying,False,2.8165
-764, is,0.9634, is,True,22, =, =, =,False,0.0439
-765,...,0.1991, ,False,never, inconsist,-Ta, ,False,7.7836
-766, ,0.3003, ,True,28,ospace,ospace, Let,False,-1.3154
-767,0,0.8398,0,True,26,什么呢,什么呢,什么呢,False,-26.6020
-768,.,1.0000,.,True,27,-legged,actly, parsers,False,-1.1668
-769,8,1.0000,8,True,26, can,unders,Feel,False,-0.8287
-770,0,0.9368,0,True,27,eenth,times,times,False,-1.8360
-771, *,0.8529, *,True,25, -, =, ×,False,0.5019
-772, ,0.9998, ,True,26, prepend, itself,bullet,False,-0.0382
-773,6,0.9999,6,True,26, prepend, dismantle,uter,False,-0.8202
-774,0,1.0000,0,True,26, coerce, =, =,False,-8.0379
-775, is,0.9856, is,True,24, prepend, =, =,False,-1.2683
-776, ,1.0000, ,True,21,什么意思,/from, ,False,-2.5223
-777,4,1.0000,4,True,26, inconsist, reperc, runnable,False,-0.4197
-778,8,1.0000,8,True,26, coerce,ier,0,False,0.0249
-779,",",0.9624,",",True,25, inconsist, implode, and,False,-0.4365
-780, and,0.9919, and,True,19, inconsist,-China, and,False,-0.3246
-781, ,1.0000, ,True,23,/or,/or, then,False,-4.8590
-782,0,1.0000,0,True,26, inconsist,（笑,cake,False,7.5253
-783,.,1.0000,.,True,26,-legged,-seat, same,False,-0.1766
-784,8,1.0000,8,True,26, is,"=?,",Feel,False,-0.2288
-785,0,1.0000,0,True,27,eenth, ,times,False,-0.1271
-786, *,0.9959, *,True,24, -, (, inconsist,False,0.0781
-787, ,0.9046, ,True,28, runnable, runnable, cleanly,False,-0.0525
-788,5,1.0000,5,True,26, implode, titular,"=?,",False,1.9984
-789, is,0.9999, is,True,23, inconsist, =, inconsist,False,-16.1067
-790, ,1.0000, ,True,23, countered, increments, parsers,False,-2.0325
-791,4,1.0000,4,True,25, implode,-chan, inconsist,False,-0.0777
-792,",",0.8102,",",True,27, prepend, negate, so,False,-3.2486
-793, so,0.9992, so,True,15,-legged, increment, so,False,-2.1828
-794, ,0.9461, ,True,25,-called,-called, altogether,False,-0.8972
-795,4,0.9999,4,True,25, inconsist, adaptor, runnable,False,17.9996
-796,8,0.9999,8,True,24, prepend, =, capitalize,False,-1.4850
-797, +,0.9992, +,True,19, implode, prepend, +,False,-1.5438
-798, ,0.9959, ,True,27, runnable,Going, unfavor,False,-0.0102
-799,4,1.0000,4,True,27, uptime, dismantle, same,False,-0.8807
-800, is,0.6215, is,True,28, coerce, =, =,False,0.5593
-801, ,0.9975, ,True,21, a, parsers, ,False,-0.2159
-802,5,1.0000,5,True,26, uptime, parsers, runnable,False,-0.0390
-803,2,1.0000,2,True,26, retal, retal, syncing,False,-0.0260
-804,.,0.9956,.,True,22, inconsist, unreachable, altogether,False,-4.1494
-805, So,0.2892, Then,False,never, inconsist, result, then,False,-2.9069
-806,",",0.9719,",",True,26,-called,-called,",",False,-0.3884
-807, ,0.6927, ,True,27, , the, total,False,-0.7488
-808,8,0.9690,8,True,24, uptime, parsers, runnable,False,0.3439
-809,0,0.9998,0,True,26, inconsist, parsers, legis,False,-0.0050
-810, +,0.9779, +,True,20, =, =, +,False,27.6753
-811, ,0.9994, ,True,20, , =, ,False,-0.0625
-812,5,1.0000,5,True,26, dismantle, parsers, parsers,False,-1.7345
-813,2,1.0000,2,True,26, =, =, =,False,-1.8614
-814, is,0.9746, is,True,24, prepend, neglig, =,False,0.1715
-815, ,0.9764, ,True,26, indeed, parsers, again,False,-0.7787
-816,1,1.0000,1,True,26, uptime, parsers, runnable,False,-0.0820
-817,3,1.0000,3,True,26, coerce, RIP,justify,False,0.0246
-818,2,1.0000,2,True,26, evade, retal, retal,False,0.0544
-819,.,0.9836,.,True,17, -, \,.,False,-6.2934
-820, So,0.1970, Yep,False,never, then, same, same,False,-11.9745
-821,",",0.8627,",",True,27,-called,-called, same,False,-0.6565
-822, yes,0.1470, that,False,never, , the, again,False,97.6102
-823,",",0.9999,",",True,23, unwrap, coer,",",False,0.0269
-824, that,0.7030, that,True,26, it, it, same,False,6.8587
-825, also,0.3056, also,True,27, gql,-http, same,False,-9.2822
-826, comes,0.1590, gives,False,never,😊, esl, result,False,-15.9949
-827, out,0.7020, out,True,23, into, out, out,True,0.9082
-828, to,0.9998, to,True,24, into, to, same,True,-0.3757
-829, $,0.9981, $,True,24,/from, be, ,False,-2.2519
-830,1,1.0000,1,True,24, runnable, coerce, runnable,False,-0.0499
-831,3,1.0000,3,True,25, empowerment, yab,compan,False,0.2534
-832,2,1.0000,2,True,26,(IT,(IT, dismantle,False,-0.0084
-833,.,0.9913,.,True,23, -, out, unreachable,False,-0.2366
-834,0,0.9767,0,True,27, you, so, so,False,-0.2372
-835,0,1.0000,0,True,26,-flat, unreachable,⏎   ⏎,False,-0.0073
-836,.⏎⏎,0.5595,.⏎⏎,True,23, sanitize, fauc,所以说,False,6.5412
-837,Just,0.1305,So,False,never, uninitialized, `${, so,False,7.2107
-838, to,0.9606, to,True,26,-too, fantast, another,False,-9.8681
-839, make,0.7296, make,True,26,/from,/from, further,False,-7.7804
-840, sure,0.9960, sure,True,19, withd, withd, sure,False,-0.2289
-841, I,0.7023, I,True,25, $?, issuer, everything,False,-2.6747
-842, didn,0.8223, didn,True,23, inconsist,'ve, correctly,False,-6.9964
-843,'t,0.9964,'t,True,21, Validates, inconsist,'t,False,-0.0228
-844, make,0.9370, make,True,25, accidentally,其它, anywhere,False,4.9497
-845, a,0.5985, a,True,28, offs, invalidate, any,False,4.0038
-846, mistake,0.9700, mistake,True,22,irlines,irlines, earlier,False,-0.1637
-847, earlier,0.4966, earlier,True,20, inflicted, inconsist, earlier,False,-11.0365
-848,:,0.1793,",",False,never, accus, $?, steps,False,3.8655
-849, $,0.0822, ,False,never,usterity, there, original,False,-19.9105
-850,1,0.9779,1,True,24, CDN, Claus, vigil,False,-0.1499
-851,2,0.9817,2,True,25, USD, of, original,False,12.2172
-852,0,1.0000,0,True,26, incent, conced, legis,False,-0.0582
-853, +,0.6014, +,True,27, You, =, plus,False,-23.2754
-854, $,0.9995, $,True,24, you, together, endure,False,0.1332
-855,2,1.0000,2,True,26, predomin, &:, ():,False,0.0889
-856,0,1.0000,0,True,24, coer, and, filmy,False,-0.0416
-857, is,0.5994, is,True,28,PWM, psz, equals,False,-12.4481
-858, $,0.7646, $,True,27,otope, indeed, indeed,False,0.6414
-859,1,1.0000,1,True,25, predomin, coerce, coerce,False,-0.0331
-860,4,1.0000,4,True,24, for, total, total,False,-0.2053
-861,0,1.0000,0,True,27,$max,$max,$max,False,-0.0067
-862,",",0.8710,",",True,26, -, unconstitutional, plus,False,-1.6159
-863, plus,0.8040, plus,True,20, then, and, plus,False,10.0504
-864, $,0.8715, $,True,25,1, another, another,False,-5.3443
-865,2,0.9975,2,True,26, CDN,要不要,ince,False,-0.5342
-866,5,1.0000,5,True,24, coer, Kafka, competit,False,-4.8805
-867, utens,0.2558, is,False,never, =, =, equals,False,50.3112
-868,ils,0.9997,ils,True,24,-reported, yyyy,als,False,0.0149
-869, is,0.8540, is,True,26, playa, coer, total,False,2.4354
-870, $,0.8477, $,True,27,olate,-kit, indeed,False,-0.2594
-871,1,1.0000,1,True,24, curses, total, total,False,-1.1674
-872,6,0.9993,6,True,24, implode, total, total,False,0.5883
-873,5,1.0000,5,True,26, coerce,-chan,⏎   ⏎,False,-0.4033
-874,.,0.8435,.,True,27, ,.,.,True,-4.6960
-875, ,0.7046, ,True,27, you,然后, then,False,18.6781
-876,2,0.9982,2,True,26, uptime,中关, waive,False,1.4133
-877,0,1.0000,0,True,26, inconsist, unconstitutional, inconsist,False,0.0078
-878,%,0.9999,%,True,21, Lisp, unconstitutional,%,False,-0.1715
-879, of,0.6308, of,True,28, of, of, of,True,-8.2149
-880, $,0.5433, $,True,27, the, the, this,False,-0.2988
-881,1,1.0000,1,True,24,ights,.Second, npm,False,-0.0248
-882,6,0.9999,6,True,27,'s, just, calculated,False,1.3685
-883,5,1.0000,5,True,26," '=',", total,+-+-,False,-0.0037
-884, is,0.9970, is,True,19, , =, is,False,0.5361
-885, $,0.8878, $,True,27, concede, playa, indeed,False,-0.4158
-886,3,1.0000,3,True,25, predomin, coerce, parsers,False,-1.9779
-887,3,1.0000,3,True,25, , the, dismantle,False,0.3446
-888,",",0.8851,",",True,27,-quarters, dismantle, so,False,8.3664
-889, subtract,0.2599, so,False,never, uphold,-kit, so,False,-19.1203
-890,ing,0.3986,ing,True,13,ing,ing,ing,True,3.4085
-891, that,0.8235, that,True,26, them, them, them,False,3.1296
-892, gives,0.8189, gives,True,20, incontro, lighten, gives,False,11.8722
-893, $,0.9763, $,True,27, withd, withd, us,False,0.3998
-894,1,1.0000,1,True,26, predomin, parsers, parsers,False,0.0902
-895,3,0.9998,3,True,25," ""#{",irlines, balance,False,0.3068
-896,2,1.0000,2,True,26, retal, retal, withhold,False,0.0683
-897,.,0.8954,.,True,18, , result,.,False,-4.7483
-898, That,0.1209, So,False,never, you, result, or,False,13.0358
-899, seems,0.7761, seems,True,20, gql,-http, seems,False,0.5101
-900, right,0.2354, consistent,False,never, abolish, happening, correct,False,4.4489
-901,.⏎⏎,0.9521,.⏎⏎,True,19,/left, incor,.⏎⏎,False,20.9849
-902,Wait,0.0769,Alternatively,False,never,-quarters, dismantle, Another,False,106.6891
-903, a,0.1895,",",False,never, conced, impe, another,False,19.1562
-904, second,0.8616, second,True,27, inconsist, risking, thing,False,11.5967
-905,",",0.9724,",",True,27, inconsist, privile,",",False,-6.1922
-906, hold,0.0725, let,False,never, loaders,irlines, maybe,False,42.4933
-907, on,0.9998, on,True,26, conced, conced, fantast,False,-0.7105
-908,.,0.7108,.,True,27, $?, incred,!,False,3.0399
-909, Is,0.2611, Is,True,26, you, we, maybe,False,30.0357
-910, the,0.8218, the,True,25,variably, *(*, there,False,2.0257
-911, discount,0.8774, discount,True,25, evade, Diễn, entire,False,24.2884
-912, applied,0.9146, applied,True,26,Seeing, legis, applied,False,-4.0760
-913, per,0.2491, to,False,never, inconsist, inconsist, individual,False,28.3612
-914, item,0.9981, item,True,23, &:, individual, individual,False,5.4146
-915, or,0.8988, or,True,17, , individually, or,False,0.9921
-916, on,0.7892, on,True,27, other, just, overall,False,3.5105
-917, the,0.9999, the,True,26, behalf, behalf, overall,False,0.9292
-918, total,0.9272, total,True,25, original, entire, entire,False,-3.8064
-919,?,0.9902,?,True,24, , sum, overall,False,3.0297
-920, The,0.6757, The,True,25, it, so, sometimes,False,-2.1429
-921, problem,0.7735, problem,True,24, only, only, wording,False,-40.1928
-922, says,0.9629, says,True,20,",",'s, says,False,-3.6737
-923," """,0.4750," """,True,26, angrily, sustaining," """,False,-13.6446
-924,everything,0.9975,everything,True,28, the, the, all,False,41.7340
-925, was,0.9888, was,True,23,"""..", Unsure, dismantle,False,-0.3806
-926, ,1.0000, ,True,25, indiscrim, coer, dismantle,False,-0.1779
-927,2,1.0000,2,True,26,所所, conced, reperc,False,-0.0012
-928,0,1.0000,0,True,26, conced, dismantle, individually,False,-0.0016
-929,%,0.9999,%,True,23, forging, inconsist, queued,False,-0.0256
-930, off,1.0000, off,True,23,late, regenerate, canv,False,-0.0304
-931,".""",0.3729,",""",False,never, knocks, dismantle, dismantle,False,12.1924
-932, So,0.7790, So,True,25, inconsist, meaning, meaning,False,-1.6887
-933,",",0.9084,",",True,27,-called,-called, it,False,-1.7763
-934, it,0.2289, that,False,never, it, if, it,False,5.7542
-935,'s,0.7586,'s,True,26,'ll, only, probably,False,1.3932
-936, a,0.5493, a,True,28, a, a, overall,True,4.0932
-937, store,0.4444, discount,False,never, inconsist, rather, overall,False,-0.6556
-938,wide,0.4999,wide,True,27, inconsist,-wide,-wide,False,-0.8973
-939, discount,0.9989, discount,True,22, $?, bbc, or,False,4.0834
-940,",",0.8923,",",True,27,真是太," '=',", applied,False,-1.9615
-941, so,0.3812, so,True,28, but, meaning, meaning,False,-12.8854
-942, it,0.8753, it,True,25,-called,-called, it,False,4.3040
-943,'s,0.4391,'s,True,28,'s, just, all,False,1.3072
-944, on,0.5371, on,True,28, a, a, overall,False,-17.7433
-945, the,0.9996, the,True,25, the, the, entire,True,-0.3608
-946, total,0.9737, total,True,24, same, entire, entire,False,-2.8396
-947, amount,0.3400,.,False,never, , of, entire,False,-16.8236
-948,.,0.8127,.,True,26, of, of, overall,False,-7.5373
-949, So,0.8624, So,True,25, inconsist, but, so,False,-1.2005
-950,",",0.9475,",",True,27,-called,-called, indeed,False,-0.4383
-951, it,0.1463, the,False,never, it, you, it,False,20.9784
-952,'s,0.7292,'s,True,26,'ll, just, just,False,0.8774
-953, ,0.8089, ,True,27, a, a, indeed,False,7.1588
-954,2,0.9999,2,True,26,—⏎⏎,。⏎⏎⏎⏎⏎⏎, dismantle,False,5.3060
-955,0,1.0000,0,True,26,-legged, conced, arrog,False,0.0904
-956,%,0.9999,%,True,23, clashes, inconsist,的整体,False,0.0596
-957, off,0.9953, off,True,24, depr, of, overall,False,6.0296
-958, the,0.9461, the,True,26, retal, dismantle, entire,False,0.4004
-959, total,0.2849, entire,False,never, entire, entire, entire,True,-5.3458
-960, of,0.1623,",",False,never, , incl, rather,False,4.9845
-961, all,0.4677, $,False,never, , all, all,False,1.9127
-962, items,0.7188, items,True,21,igators, sorts, items,False,-17.7978
-963,",",0.2356,.,False,never, , in, together,False,2.0900
-964, not,0.5299, not,True,27, which, which, rather,False,-5.5607
-965, each,0.5500, each,True,28, the, just, individual,False,3.3433
-966, item,0.6408, item,True,26, Leah, individual, individual,False,-1.3334
-967, individually,0.8729, individually,True,19, , individually, individually,True,7.2225
-968,.,0.9297,.,True,23, Individual, ones,.,False,-2.9914
-969, So,0.8819, So,True,25, then, dismantle, therefore,False,-4.2630
-970,",",0.9702,",",True,27,-called,-called, our,False,-0.8796
-971, my,0.3259, my,True,24, if, you, it,False,-19.1994
-972, calculation,0.5491, calculation,True,26, inconsist, dismantle, approach,False,8.8912
-973, is,0.6234, is,True,27,-desc, offs, above,False,9.1447
-974, correct,0.9917, correct,True,21,otope, dismantle, correct,False,5.0529
-975,.⏎⏎,0.3057,.⏎⏎,True,27, neglig, neglig, because,False,-3.2979
-976,Alternatively,0.3164,Alternatively,True,28,-quarters, `${, sometimes,False,13.6644
-977,",",1.0000,",",True,26,",", another, sometimes,False,0.0501
-978, if,0.5213, if,True,27, a, you, if,False,-10.3063
-979, it,0.3839, it,True,22, you, you, you,False,21.1996
-980, was,0.3660, were,False,28,'s, just, would,False,7.0163
-981, ,0.9551, ,True,27, dismantle, a, individual,False,2.5257
-982,2,0.9999,2,True,26,—⏎⏎, dismantle, individually,False,10.7983
-983,0,1.0000,0,True,26,-, parsers, individually,False,-0.1785
-984,%,1.0000,%,True,23,-, inconsist, individually,False,0.0464
-985, off,0.9987, off,True,24, off, on, each,False,0.6624
-986, each,0.8995, each,True,19, concentrates, dismantle, each,False,-0.6771
-987, item,0.8666, item,True,26, undefeated, retal, individually,False,-2.1052
-988,",",0.9911,",",True,25, , individually, individually,False,-0.7773
-989, we,0.3316, we,True,28, then, instead, would,False,-23.3179
-990, would,0.7771, would,True,19,’re, dismantle, would,False,-2.3804
-991, have,0.8957, have,True,24,从根本,-kit, individually,False,-5.6379
-992, to,0.4545, to,True,28, them,%).⏎⏎, individually,False,3.6044
-993, calculate,0.7775, calculate,True,24,A, consider, individually,False,-0.1906
-994, ,0.1482, the,False,never,scrição,meld, each,False,-4.2769
-995,2,0.9963,2,True,26, inconsist,什么呢, individually,False,1.6112
-996,0,1.0000,0,True,26,-legged, parsers, individually,False,0.0590
-997,%,1.0000,%,True,23, clashes, inconsist, individually,False,0.1130
-998, off,0.8284, off,True,25, out, of, each,False,18.4802
-999, each,0.9362, each,True,15, reclaim, dismantle, each,False,0.8568
-1000, separately,0.4367, separately,True,28, separately, individually, separately,False,-12.5541
-1001, and,0.5367, and,True,23,倒在地, individually, then,False,-6.8100
-1002, then,0.9747, then,True,18,/or,/or, then,False,-2.8290
-1003, add,0.7849, add,True,24,umber,报道称, sum,False,5.8081
-1004, them,0.9536, them,True,14, them, them, them,True,1.0440
-1005, up,0.7924, up,True,25, together, together, together,False,1.3313
-1006,",",0.7302,",",True,26, ,., but,False,-4.1062
-1007, but,0.9389, but,True,15, then, which, but,False,-14.3440
-1008, that,0.5603, that,True,25, it, it, this,False,5.5334
-1009,'s,0.8562,'s,True,27,麽, parsers, would,False,2.2472
-1010, not,0.9810, not,True,19, arrog, done, not,False,-11.4466
-1011, what,0.5605, what,True,23, necessarily, necessarily, happening,False,-6.7741
-1012, the,0.6170, the,True,28,或多, ******************************************************************************⏎, happening,False,3.1453
-1013, problem,0.9743, problem,True,25, syncing, ******************************************************************************⏎, wording,False,0.5612
-1014, says,0.6820, says,True,28,-solving,-solving, wording,False,1.9312
-1015,.,0.9143,.,True,26, sustaining, nor, nor,False,-5.6799
-1016, It,0.6729, It,True,24,nor, unless,而是,False,-0.0975
-1017, says,0.8116, says,True,23, just, just, just,False,-3.0981
-1018, everything,0.7206, everything,True,24, stag,什么呢, overall,False,-11.2094
-1019, was,0.8727, was,True,23, else, else,整体,False,-1.9278
-1020, ,1.0000, ,True,26, dismantle, indiscrim, individually,False,-0.8237
-1021,2,1.0000,2,True,26,-floor, matrimon, parsers,False,-0.0098
-1022,0,1.0000,0,True,25,-floor, matrimon, dismantle,False,-0.0006
-1023,%,0.9984,%,True,23,-, inconsist, queued,False,0.0241
-1024, off,1.0000, off,True,23,☉, regenerate, generics,False,-0.0272
-1025,",",0.9412,",",True,24, knocks, dismantle, overall,False,-3.7295
-1026, so,0.7465, so,True,23, but, which, meaning,False,-6.9129
-1027, that,0.1487, it,False,never,-called, inconsist, it,False,0.3373
-1028,'s,0.2705,'s,True,28,-bo,-http, means,False,-1.7386
-1029, a,0.3970, a,True,28, devast, ridic, Diễn,False,-18.0725
-1030, discount,0.8298, discount,True,27, inconsist, pretty, overall,False,23.2189
-1031, on,0.6992, on,True,27, floated, legis, overall,False,-4.3199
-1032, the,0.9990, the,True,26, the, the, entire,True,0.0027
-1033, total,0.5316, total,True,24, same, entire, entire,False,-1.0613
-1034,.⏎⏎,0.6229,.⏎⏎,True,27, , of, overall,False,-4.0233
-1035,Therefore,0.2290,So,False,never, if, `${,Therefore,False,-2.5764
-1036,",",1.0000,",",True,21, inconsist, invalidate,",",False,-0.0359
-1037, I,0.1592, the,False,never, you, you, the,False,22.0399
-1038, think,0.6555, think,True,25, inconsist, coer, should,False,14.5232
-1039, $,0.4837, $,True,28,(, it, it,False,-21.2529
-1040,1,1.0000,1,True,25, passphrase,irlines, parsers,False,-1.0011
-1041,3,0.9996,3,True,25,usterity,irlines, total,False,2.8351
-1042,2,1.0000,2,True,26, and, dismantle, dismantle,False,-0.0591
-1043,.,0.6785,.,True,27,",", -, is,False,-4.5964
-1044,0,0.9999,0,True,26, you, kvm, conclusion,False,-0.1359
-1045,0,1.0000,0,True,26,-flat, ((),$max,False,-0.0063
-1046, is,0.9934, is,True,19, '%', WebGL, is,False,-1.3918
-1047, the,0.9348, the,True,27, indeed, indeed, correct,False,0.5862
-1048, correct,0.8983, correct,True,11, coer, correct, correct,True,-5.1099
-1049, total,0.7192, total,True,27, answer, answer, answer,False,-47.0044
-1050, after,0.3804, after,True,27, , after, after,True,12.3539
-1051, the,0.7754, the,True,27, inconsist, slashes, deduct,False,0.8241
-1052, discount,0.9626, discount,True,23, initial, *(*, entire,False,1.6642
-1053,.⏎⏎,0.8165,.⏎⏎,True,22,Seeing, unus,__;,False,17.9265
-1054,Let,0.2018,But,False,never, inconsist, implode,不过,False,-40.3592
-1055, me,0.9999, me,True,22, now, phishing, another,False,50.4917
-1056, just,0.4549, just,True,25," ""@""", inflict, also,False,-7.6635
-1057, rec,0.0514, recap,False,never,oriously, escalate, another,False,-7.8242
-1058,ast,0.8017,ast,True,28, ascend,/update, recap,False,23.0529
-1059, the,0.7516, the,True,27, validations, disg, everything,False,8.1642
-1060, problem,0.7915, problem,True,25, original, entire, entire,False,9.6005
-1061, in,0.3711, in,True,27,",",-solving, another,False,-4.4124
-1062, another,0.9019, another,True,18, order, arrog, another,False,3.5404
-1063, way,0.9969, way,True,14, way, way, way,True,0.7469
-1064, to,0.7349, to,True,27, way, incent, to,False,1.3937
-1065, confirm,0.1566, verify,False,never,/from,/from, confirm,False,4.7818
-1066,.,0.7026,.,True,26,/disable, impe, Alright,False,17.4576
-1067, If,0.4090, If,True,26, you, escalate, If,False,-11.7178
-1068, she,0.0920, Charlotte,False,never, you, you, you,False,-20.8027
-1069, saved,0.2715, saved,True,28,俩,�, originally,False,-0.6352
-1070, ,0.9914, ,True,25, inconsist,划算,manda,False,19.0120
-1071,2,0.9999,2,True,26, coerce, inconsist, enact,False,1.3855
-1072,0,1.0000,0,True,26, coerce, inconsist, parsers,False,0.0825
-1073,"%,",0.9525,"%,",True,22, EGL, inconsist, inconsist,False,-6.2208
-1074, she,0.4595, she,True,26, then, then, meaning,False,-3.1444
-1075, paid,0.6342, paid,True,26, then, actually, actually,False,30.8425
-1076, ,0.9999, ,True,25," _______,",什么呢,什么呢,False,-1.4662
-1077,8,0.9941,8,True,26,idious,什么呢, enact,False,0.2030
-1078,0,1.0000,0,True,26, inconsist, inconsist,0,False,0.0036
-1079,%,0.8256,%,True,22, -, of, of,False,0.7402
-1080, of,0.9991, of,True,10, of, of, of,True,0.9295
-1081, the,0.9930, the,True,25, the, the, the,True,0.5651
-1082, original,0.9577, original,True,6, original, original, original,True,8.0522
-1083, total,0.4487, total,True,28, , value, total,False,-26.4378
-1084,.,0.9187,.,True,19, , ,.,False,-2.4403
-1085, So,0.7346, So,True,25, then, then, So,False,-2.1359
-1086,",",0.9889,",",True,20,-called,-called,",",False,0.0121
-1087, ,0.9199, ,True,26, it, if, if,False,-9.4938
-1088,0,0.2738,8,False,never,"=?,", uptime, dialogs,False,-13.0962
-1089,.,1.0000,.,True,27, uptime,⏎      ⏎,⏎  ⏎,False,-0.0153
-1090,8,1.0000,8,True,25,"=?,",isValid, neat,False,-0.0869
-1091,0,0.6009,0,True,28, uptime, dives, ×,False,-0.5767
-1092, *,0.8709, *,True,25, (, (, ×,False,-1.1763
-1093, ,0.8748, ,True,27, uptime, lighten, original,False,-2.8762
-1094,1,1.0000,1,True,26, uptime, dismantle, legis,False,0.8177
-1095,6,0.9990,6,True,27, prepend, JSX, uptime,False,-8.7610
-1096,5,0.9999,5,True,26, AJAX, total, total,False,0.0541
-1097, is,0.2207, =,False,never, , (, =,False,11.4538
-1098, ,0.6918, ,True,27,otope, indeed, indeed,False,-8.1950
-1099,1,0.9939,1,True,24, uptime, dialogs, parsers,False,-0.5000
-1100,3,0.9994,3,True,26, prepend, dialogs,0,False,-0.1459
-1101,2,0.9999,2,True,26, evade, distract,-gray,False,0.0972
-1102,.,0.7382,.,True,15, -, \,.,False,-1.9777
-1103, Yep,0.3844, Yep,True,28, then, result, same,False,-9.2074
-1104,",",0.9536,",",True,17, uptime, uptime,",",False,0.0093
-1105, that,0.7209, that,True,26, it, it, same,False,-1.0753
-1106,'s,0.6139,'s,True,28,-http,-http, again,False,-0.2875
-1107, consistent,0.5139, consistent,True,23, devast, impe, same,False,-4.5364
-1108,.⏎⏎,0.8310,.⏎⏎,True,21, inconsist, Alright,.⏎⏎,False,-1.7558
-1109,Alternatively,0.5033,Alternatively,True,28,-quarters, `${, Another,False,-3.1519
-1110,",",0.9997,",",True,20,",",",",",",True,0.0800
-1111, if,0.2897, if,True,28, a, you, if,False,-2.7797
-1112, I,0.7706, I,True,27, you, you, you,False,-8.3664
-1113, think,0.1816, think,True,28, validations, dismantle, dismantle,False,5.6196
-1114, about,0.6350, about,True,21,\n, about, about,True,-7.0979
-1115, it,0.1547, the,False,never, how, the, the,True,1.9632
-1116,",",0.2111, as,False,never,:,",", another,False,-25.5052
-1117, ,0.8579, ,True,26, you, you, if,False,-15.5853
-1118,1,0.8486,1,True,26, uptime, uptime, evade,False,-8.0023
-1119,0,0.9732,0,True,26, can, of, full,False,2.7661
-1120,%,0.9988,%,True,22, evade,0, inconsist,False,-14.7307
-1121, of,0.9953, of,True,11, dismantle, of, of,True,-6.7012
-1122, $,0.2678, ,False,never, the, the, everything,False,0.1153
-1123,1,1.0000,1,True,24, appropriation,.Second, dojo,False,0.5380
-1124,6,0.9998,6,True,27, to, just, quadr,False,-3.2649
-1125,5,1.0000,5,True,26, newline, total, Hindered,False,0.0705
-1126, is,0.9746, is,True,19, , , is,False,2.8506
-1127, $,0.9768, $,True,25, incor, playa, ,False,8.8439
-1128,1,1.0000,1,True,26, predomin, coer, parsers,False,0.0131
-1129,6,1.0000,6,True,26, coerce,0,0,False,0.0174
-1130,.,1.0000,.,True,26, coerce, implode,/extensions,False,-2.2327
-1131,5,1.0000,5,True,26,-legged,�, therefore,False,2.0765
-1132,0,0.9996,0,True,11, (,0,0,True,-0.0236
-1133,",",0.9515,",",True,26, upheld, coer, so,False,3.6683
-1134, so,0.9955, so,True,21, then, then, so,False,3.4014
-1135, ,0.9941, ,True,27,-called,-called, twice,False,3.0341
-1136,2,0.9975,2,True,26, uptime, adaptor, doubled,False,3.0164
-1137,0,1.0000,0,True,26,-legged, just, inconsist,False,0.0274
-1138,%,0.9999,%,True,26, inconsist, inconsist, would,False,0.0067
-1139, is,0.6191, is,True,28, of, of, would,False,5.4699
-1140, double,0.3451, $,False,never, part, just, twice,False,-37.0922
-1141, that,0.9992, that,True,25, athleticism, the, this,False,-0.2468
-1142,",",0.9931,",",True,22, (($, amount,akest,False,2.1898
-1143, which,0.7659, which,True,23, but, but,也就是,False,-5.5131
-1144, is,0.9947, is,True,22, Kotlin, amount, again,False,0.7606
-1145, $,0.9981, $,True,25, the,：<, indeed,False,0.2085
-1146,3,1.0000,3,True,26, predomin, coerce, withhold,False,0.1812
-1147,3,1.0000,3,True,26, , the, withhold,False,0.0003
-1148,.,0.9395,.,True,22, is,., again,True,-0.1013
-1149,0,0.6603,0,True,28, it, then, again,False,1.0168
-1150,0,1.0000,0,True,26, uptime, recurse, predomin,False,-0.0004
-1151,",",0.3688,.,False,never, '&', coerce, again,False,5.5139
-1152, subtract,0.0888, so,False,never, dismantle, then, again,False,-11.2772
-1153,ing,0.3330,ed,False,never,ing,ed,ing,True,0.7345
-1154, that,0.3627, from,False,never, Consum, the, them,False,0.0763
-1155, from,0.5816, from,True,27,-http,-http, again,False,3.1565
-1156, $,0.8982, $,True,25, the, the, original,False,-5.6106
-1157,1,1.0000,1,True,25,agna, base, vigil,False,-0.0427
-1158,6,1.0000,6,True,27, extrem,irlines,ABCDEFG,False,-0.1183
-1159,5,1.0000,5,True,26,ERP, total,gon,False,-0.0210
-1160, gives,0.6437, gives,True,21, , , gives,False,2.3038
-1161, $,0.9158, $,True,27, inconsist, us, again,False,1.9591
-1162,1,1.0000,1,True,26, uptime, parsers, parsers,False,-0.0212
-1163,3,1.0000,3,True,25, coerce,irlines, balance,False,0.2879
-1164,2,1.0000,2,True,26, retal, retal, dismantle,False,0.4090
-1165,.,0.9043,.,True,22, ,., again,True,1.4030
-1166,0,0.7138,0,True,28, you, , again,False,-5.0947
-1167,0,0.9999,0,True,26,-flat, revert,⏎   ⏎,False,-0.0060
-1168,.,0.5934,.,True,27, '#', incent, again,False,-3.2472
-1169, So,0.3441, So,True,27, then, then, again,False,-0.2343
-1170,",",0.8925,",",True,26,-called,-called, again,False,-0.1836
-1171, all,0.1469, that,False,never, it, the, again,False,0.6604
-1172, the,0.2178, methods,False,never, inconsist, sorts, these,False,14.3472
-1173, different,0.5623, different,True,28, evade, other, different,False,4.7391
-1174, methods,0.4573, ways,False,never,iable, ways, ways,True,-141.0932
-1175, point,0.1353, lead,False,never, you, you, result,False,-18.0211
-1176, to,0.9507, to,True,26, us, rencontres, same,False,0.1400
-1177, the,0.6778, the,True,26, Exped, either, same,False,6.8455
-1178, same,0.9967, same,True,18, same, correct, same,False,0.1936
-1179, answer,0.5912, answer,True,24, thing, thing, result,False,9.9073
-1180,.⏎⏎,0.7751,.⏎⏎,True,19,(AP,compan,.⏎⏎,False,26.8843
-1181,So,0.1625,I,False,never, can, `${,Therefore,False,-25.8648
-1182,",",0.9939,",",True,20,-called, $?,",",False,-0.1608
-1183, I,0.5850, I,True,26, if, if, conclusion,False,15.4013
-1184, think,0.4627, think,True,28, can,'ve, conclude,False,7.2642
-1185, I,0.5840, I,True,26,(, it, it,False,54.0439
-1186,'m,0.4242,'m,True,26, revoke,'ve, $?,False,3.4161
-1187, confident,0.9927, confident,True,21, devast, finally, confident,False,-18.2718
-1188, that,0.7938, that,True,27, enough, enough, enough,False,-0.9175
-1189, the,0.4801, the,True,28,-horizontal, (_),（笑,False,4.7185
-1190, total,0.9135, total,True,24, amount, correct, final,False,-50.3229
-1191, after,0.4020, after,True,28, amount, amount, amount,False,29.3724
-1192, the,0.7765, the,True,27, inconsist, slashes, deduct,False,0.4459
-1193, discount,0.5926, discount,True,22, initial, *(*, compel,False,1.0611
-1194, is,0.9987, is,True,20,Seeing, is, is,True,0.0559
-1195, $,0.9995, $,True,25, indeed, indeed, indeed,False,-12.7115
-1196,1,1.0000,1,True,25, predomin, passphrase, npm,False,-0.0317
-1197,3,1.0000,3,True,27, coerce,irlines,-MM,False,-0.0960
-1198,2,1.0000,2,True,26, after,(IT, coolest,False,-0.0024
-1199,.,0.9914,.,True,26,",",-Ta,.⏎⏎,False,-0.1574
-1200,0,0.9910,0,True,27, you, militar, just,False,-1.2806
-1201,0,1.0000,0,True,26,-flat, passphrase,$max,False,-0.0014
-1202,.⏎⏎,0.8513,.⏎⏎,True,18, '%', WebGL,.⏎⏎,False,20.5178
-1203,**,0.8706,**,True,22, uninitialized, inconsist, inconsist,False,-19.4427
-1204,Final,1.0000,Final,True,21, impe,?):,Final,False,-26.7370
-1205, Answer,1.0000, Answer,True,24, inconsist, nostalg, $?,False,-29.8617
-1206,**⏎,1.0000,**⏎,True,24,.(*, escalate,-desc,False,-48.2426
-1207,The,0.6867,The,True,20, tinder,（笑,The,False,-14.5815
-1208, total,1.0000, total,True,22,odore,odore,odore,False,-8.5542
-1209, cost,0.9972, cost,True,25, , amount, amount,False,-3.9117
-1210, of,0.9999, of,True,25, of, of, of,True,-2.4800
-1211, Charlotte,0.9999, Charlotte,True,28, each, the, the,False,1.9073
-1212,'s,0.9994,'s,True,7,'s,'s,'s,True,-0.1919
-1213, order,1.0000, order,True,23, own, coer, coer,False,0.4543
-1214, after,0.8141, after,True,28,captures,bidden, after,False,3.1470
-1215, the,0.9998, the,True,26, inconsist, neighb,usterity,False,-0.4976
-1216, discount,1.0000, discount,True,22,cams, *(*,usterity,False,-1.9717
-1217, is,0.8176, is,True,28, imposition, troch,总而言之,False,1.8833
-1218, \,1.0000, \,True,25,(es,(es,boxed,False,36.4778
-1219,boxed,1.0000,boxed,True,17, gql,boxed,boxed,True,2.3139
-1220,{,1.0000,{,True,25,-hook, 修改,/framework,False,-4.9280
-1221,1,1.0000,1,True,26,—⏎⏎,)?.,)?.,False,-0.1206
-1222,3,1.0000,3,True,26,usterity,nable,-fill,False,-0.0274
-1223,2,1.0000,2,True,27, retal, retal,)?.,False,-0.0099
-1224,},0.4398,},True,27, \, \, finalize,False,-7.3983
-1225, dollars,0.9999, dollars,True,25,-lined,这两天,.⏎⏎,False,8.2840
-1226,.⏎,0.9999,.⏎,True,22, and, \,.⏎⏎,False,-92.5015
-1227,</think>,1.0000,</think>,True,24,-lined,-END,####⏎,False,330.4683
-1228,⏎⏎,1.0000,⏎⏎,True,23,-columns, nonatomic, sucht,False,3043.7739
-1229,Charlotte,0.9963,Charlotte,True,28,-lined,###,The,False,4.3256
-1230, went,0.4696, went,True,28,'s,'s,'s,False,21.4404
-1231, to,0.8808, to,True,26, into, into, into,False,-178.7520
-1232, the,0.9998, the,True,23,ying,熟悉的, reperc,False,-1.0941
-1233, kitchen,1.0000, kitchen,True,24,uspended,.⏎⏎⏎⏎⏎⏎⏎⏎⏎⏎⏎⏎, reperc,False,-20.4155
-1234, supply,1.0000, supply,True,26,izzie, reperc,soever,False,0.1259
-1235, store,1.0000, store,True,24, centrally, CDN, realloc,False,-0.0347
-1236, and,0.9996, and,True,22, untranslated,oriously, $?,False,9.2116
-1237, bought,0.9913, bought,True,25,/or,/or,/or,False,-5.3214
-1238, three,0.6328, three,True,23,"=?,", two, several,False,-77.7679
-1239, items,0.9985, items,True,21, , different, items,False,-11.0428
-1240,:,0.9999,:,True,8, ,:,:,True,-11.1354
-1241, a,0.8453, a,True,23,一个是, namely,"},${",False,22.6069
-1242, set,1.0000, set,True,23, inconsist, coer, priced,False,-26.4007
-1243, of,1.0000, of,True,15, of, consisting, of,False,-0.0356
-1244, pot,0.3773, pots,False,never, , non, consisting,False,40.0131
-1245, and,1.0000, and,True,17, cant,/or, and,False,-2.4743
-1246, pans,1.0000, pans,True,26,/or,/or,/or,False,-2.7137
-1247, for,0.9953, for,True,24, added,/or, unnamed,False,-0.7802
-1248, $,1.0000, $,True,25,bidden,bidden,.§,False,-0.9574
-1249,1,1.0000,1,True,26,usterity, temporarily,"?,⏎",False,-1.3789
-1250,2,1.0000,2,True,26,usterity,irlines,iscal,False,-2.5567
-1251,0,1.0000,0,True,27,usterity, stag,"?,⏎",False,-0.3603
-1252,.,0.9999,.,True,27,nothing,xffffffff,$max,False,-3.4680
-1253,0,1.0000,0,True,26,<h, each,$ar,False,-0.3934
-1254,0,1.0000,0,True,26, Herc,aed,$ar,False,-0.0417
-1255,",",1.0000,",",True,22,, instantiate,说到这里,False,-0.5289
-1256, a,1.0000, a,True,23, implode,usterity, an,False,-2.5415
-1257, set,1.0000, set,True,23, inconsist, coer,"?,⏎",False,-0.7508
-1258, of,1.0000, of,True,5, of, of, of,True,-0.0184
-1259, mixing,1.0000, mixing,True,25, , consisting,irlines,False,-7.0874
-1260, bowls,1.0000, bowls,True,26,Two, }:,soever,False,-0.1624
-1261, for,1.0000, for,True,23,utes, and,的妻子,False,-0.2102
-1262, $,1.0000, $,True,25,bidden,bidden,.${,False,-0.0549
-1263,2,1.0000,2,True,26,oriously,-${,"?,⏎",False,-0.1310
-1264,0,1.0000,0,True,27,usterity,irlines,换句话,False,-0.1014
-1265,.,1.0000,.,True,27, clashes,赛后, ${({,False,-0.0317
-1266,0,1.0000,0,True,27,"=?,",-pages, Additionally,False,-0.0084
-1267,0,1.0000,0,True,26, Herc, passphrase, parsers,False,-0.0063
-1268,",",1.0000,",",True,25, sucht, coer,"=?,",False,-0.6472
-1269, and,1.0000, and,True,18, implode, and, and,True,-0.0367
-1270, ,0.9998, ,True,27,/or,/or,"=?,",False,-17.2002
-1271,5,1.0000,5,True,27, uptime,.${,"=?,",False,-1.7495
-1272, separate,0.9568, separate,True,23, uptime, chants, reperc,False,-3.6695
-1273, utens,1.0000, utens,True,25, '|', reperc, filmy,False,-1.2223
-1274,ils,1.0000,ils,True,25,constitution,ARTH,neath,False,-0.0174
-1275, at,0.9987, at,True,24,-switch, incre, each,False,-2.0719
-1276, $,1.0000, $,True,25, inconsist,"=?,",.${,False,-0.1780
-1277,5,1.0000,5,True,26,oriously,-rise, dojo,False,-0.2289
-1278,.,0.9999,.,True,27, ethers, coer,each,False,-0.0583
-1279,0,1.0000,0,True,27, implode,-MM,iscal,False,-0.0156
-1280,0,1.0000,0,True,27,"!',⏎",)?.,irlines,False,-0.0082
-1281, each,1.0000, each,True,18,ffee,oriously, each,False,-0.0918
-1282,.,0.9902,.,True,24, ethers, retal,"},${",False,-1.0899
-1283, ⏎⏎,0.8328, ⏎⏎,True,23,其中包括,usterity,usterity,False,-105.0640
-1284,First,0.9998,First,True,25, after, each,First,False,-50.6529
-1285,",",1.0000,",",True,26,-ever,born, *(*,False,-0.4599
-1286, we,0.9566, we,True,27,/--, we, we,True,0.2697
-1287, calculate,0.9993, calculate,True,18, retal, retal, calculate,False,21.5684
-1288, the,1.0000, the,True,21,scrição,scrição, the,False,-0.0210
-1289, total,0.7549, total,True,28, amount, amount, total,False,-0.9488
-1290, cost,1.0000, cost,True,22, , amount, amount,False,-0.9779
-1291, of,0.5920, of,True,28, of, of, of,True,2.8634
-1292, the,0.9987, the,True,24, each, each, the,False,-0.5688
-1293, utens,0.9993, utens,True,28, entire, entire, entire,False,5.7081
-1294,ils,1.0000,ils,True,24,spoken,constitution, alone,False,-0.1480
-1295,:⏎,0.9933,:⏎,True,19,enger, amount,:⏎,False,-8.6435
-1296,\[,0.9618,\[,True,24,usterity,:⏎⏎,usterity,False,10.4255
-1297, ,1.0000, ,True,27, uptime, uptime,nable,False,-4.5301
-1298,5,1.0000,5,True,26, '|',).',.${,False,-0.2381
-1299, \,1.0000, \,True,26, '&', ×, ×,False,-0.1793
-1300,text,0.8807,text,True,26, inconsist,/from,times,False,-17.0406
-1301,{,1.0000,{,True,25, neglig, conced, watcher,False,-0.0705
-1302, utens,1.0000, utens,True,27, inconsist, coer, reperc,False,-3.1534
-1303,ils,1.0000,ils,True,25, already, jane,ites,False,-0.0381
-1304,},1.0000,},True,26, sharply, each, ×,False,-0.1280
-1305, \,1.0000, \,True,27, '|', =, ×,False,-0.0856
-1306,times,1.0000,times,True,25, uptime, evade,每人,False,-0.0962
-1307, \$,0.9924, \$,True,24, implode, redirects,)⏎⏎⏎⏎⏎⏎⏎⏎,False,0.6481
-1308,5,1.0000,5,True,26, ele, tent,走向,False,-0.1643
-1309,.,1.0000,.,True,27, coerce, =, per,False,-3.1125
-1310,0,1.0000,0,True,26, implode, implode,换句话,False,-0.0054
-1311,0,1.0000,0,True,26, '%', aficion, syncing,False,-0.0016
-1312, \,0.9497, \,True,27, '%', each, per,False,-1.2505
-1313,text,1.0000,text,True,26, regenerate, regenerate,)⏎⏎⏎⏎⏎⏎⏎⏎,False,-0.2244
-1314,{,1.0000,{,True,27, forbid, neglig, stanza,False,-0.2219
-1315, each,0.5927, each,True,28, uptime, coer, per,False,14.4712
-1316,},1.0000,},True,26, dislikes, retal, =,False,0.0028
-1317, =,1.0000, =,True,20, '|',所以他, =,False,-0.0465
-1318, \$,0.9859, \$,True,24,-purple,.${,-Sah,False,-0.3182
-1319,2,1.0000,2,True,26, ,/String,:;⏎,False,-1.1503
-1320,5,1.0000,5,True,26," ""|""",usterity, aficion,False,-0.0734
-1321,.,1.0000,.,True,26," ""|""", alphanumeric,$max,False,-0.7208
-1322,0,1.0000,0,True,26, implode, incom,$ar,False,-0.0061
-1323,0,1.0000,0,True,26, '&', ((),$ar,False,-0.0188
-1324, \,1.0000, \,True,26, '&', coerce,-Sah,False,0.7099
-1325,]⏎⏎,1.0000,]⏎⏎,True,24,-lined,usterity,)(((,False,0.6895
-1326,Next,0.9858,Next,True,24, JSX,然后,Next,False,-0.7147
-1327,",",1.0000,",",True,26, caf,-sizing, metall,False,-0.0114
-1328, we,1.0000, we,True,21, a, we, we,True,-0.1828
-1329, add,0.9225, add,True,25, retal, retal, total,False,-2.6825
-1330, the,0.2227, up,False,never,/sub,/sub, together,False,-2.3700
-1331, costs,0.5307, costs,True,28, two, amount, other,False,3.8869
-1332, of,0.9999, of,True,25,:, of, of,True,-0.3023
-1333, all,1.0000, all,True,20, each, various, all,False,7.2073
-1334, items,0.9829, items,True,21,igators,igators, items,False,9.6040
-1335,:⏎,0.4659,:⏎,True,27, , including, including,False,20.2993
-1336,\[,0.9854,\[,True,25,:⏎⏎,呃,).',False,-0.4684
-1337, \$,0.9998, \$,True,25, '#',.${,.${,False,-5.4923
-1338,1,1.0000,1,True,25, ,igaret,=-=-,False,-0.1742
-1339,2,1.0000,2,True,26, coerce, incom," ""$(",False,-0.1524
-1340,0,1.0000,0,True,27,usterity, accus, redux,False,-0.0055
-1341,.,1.0000,.,True,27, You, +," ""$(",False,-0.7474
-1342,0,1.0000,0,True,27, first,-CS,-bars,False,-0.0029
-1343,0,1.0000,0,True,26, JSX, regenerate, parsers,False,-0.0012
-1344, +,0.8464, +,True,26, '&', '&', neglig,False,-10.1111
-1345, \$,1.0000, \$,True,25, uptime, dialogs,"},${",False,-0.2636
-1346,2,1.0000,2,True,26,(, &:,-Sah,False,-0.0528
-1347,0,1.0000,0,True,27, coerce, incom," $⏎",False,0.2328
-1348,.,1.0000,.,True,27, clashes," ""$(", ${({,False,-0.0050
-1349,0,1.0000,0,True,27,。www, passphrase,⏎      ⏎,False,-0.0005
-1350,0,1.0000,0,True,27, coerce, passphrase, parsers,False,-0.0001
-1351, +,1.0000, +,True,23, coerce, neglig,:Add,False,-0.0575
-1352, \$,1.0000, \$,True,25, intimidated,Already,"},${",False,-0.2389
-1353,2,1.0000,2,True,26, ,uter,-Sah,False,-0.0512
-1354,5,1.0000,5,True,26, coer, coer," $⏎",False,-0.0044
-1355,.,1.0000,.,True,26, implode,ain, withhold,False,-0.0067
-1356,0,1.0000,0,True,27, implode, parsers, total,False,-0.0002
-1357,0,1.0000,0,True,26, sucht,-With, parsers,False,-0.0002
-1358, =,1.0000, =,True,21, '%',oriously, =,False,-1.2971
-1359, \$,1.0000, \$,True,25,(AP,-Sah,.(*,False,-0.0492
-1360,1,1.0000,1,True,26, , dialogs, dialogs,False,-0.0280
-1361,6,1.0000,6,True,27, coerce, total, coerce,False,2.9986
-1362,5,1.0000,5,True,27, coerce,-chan,$max,False,-0.2458
-1363,.,1.0000,.,True,26, ,., total,True,-0.0208
-1364,0,1.0000,0,True,27, , out,-MM,False,-0.0013
-1365,0,1.0000,0,True,26, decorators,自然而,-HT,False,-0.0003
-1366, \,1.0000, \,True,26, '&', WebGL,-Sah,False,-0.0115
-1367,]⏎⏎,1.0000,]⏎⏎,True,24,-lined,usterity,)?.,False,-0.0440
-1368,The,0.6201,The,True,27,-quarters,然后,Next,False,1.9462
-1369, clerk,0.9820, clerk,True,28,odore, amount, amount,False,-12.5375
-1370, mentioned,0.0926, told,False,never,所以他,'s,'s,False,-23.7761
-1371, a,0.9240, a,True,27, earlier, that, that,False,35.1930
-1372, ,1.0000, ,True,26, , potentially,irlines,False,-0.4766
-1373,2,1.0000,2,True,26, implode, inconsist,scape,False,-0.0403
-1374,0,1.0000,0,True,26, inconsist,irlines, XF,False,-0.0134
-1375,%,1.0000,%,True,23, inconsist, inconsist, inconsist,False,-0.1532
-1376, discount,1.0000, discount,True,22, gauche,zzle," ""$(",False,-0.4231
-1377, on,0.9998, on,True,24,-pad, on, applied,True,-16.2252
-1378, the,0.9985, the,True,26, the, the, all,True,2.1467
-1379, total,0.9820, total,True,27, original, original, entire,False,-7.4038
-1380, amount,0.6154, amount,True,9, , amount, amount,True,-3.9788
-1381,.,0.9989,.,True,23, of, that,所以他,False,-5.4630
-1382, To,0.7542, To,True,23, it, after, To,False,-6.7888
-1383, find,0.9995, find,True,23, '=',variably, find,False,-1.3985
-1384, the,0.8807, the,True,24, WebGL, the, the,True,11.7612
-1385, discount,0.9754, discount,True,27, value, amount, amount,False,-6.0068
-1386,:⏎,0.5064,:⏎,True,28, intimidating, legis, amount,False,72.6225
-1387,\[,1.0000,\[,True,23,---⏎⏎,:⏎⏎,usterity,False,-0.0622
-1388, ,1.0000, ,True,26, '*',)..., neglig,False,-1.5244
-1389,2,0.9988,2,True,26, '|',nable, dialogs,False,-5.0766
-1390,0,1.0000,0,True,26, WebGL, parsers,⏎   ⏎,False,-0.0045
-1391,\,1.0000,\,True,27, inconsist, inconsist, neglig,False,-0.1067
-1392,%,1.0000,%,True,23,%X,这一年, unimagin,False,-0.0038
-1393, \,1.0000, \,True,27, off, (%), (%),False,-0.6012
-1394,text,0.9983,text,True,25, bytecode,/from, of,False,-0.3878
-1395,{,1.0000,{,True,27, neglig, conced, predomin,False,-0.0084
-1396, of,1.0000, of,True,18, runnable, runnable, of,False,2.5101
-1397, },0.9995, },True,24,nah, the,nable,False,-0.1955
-1398, \$,1.0000, \$,True,25,要不然,nable,nable,False,-0.0413
-1399,1,1.0000,1,True,26,(, OSS,=-=-,False,-0.0064
-1400,6,1.0000,6,True,27, prepend, to, calculated,False,-0.0120
-1401,5,1.0000,5,True,26, implode, AJAX,-Sah,False,-0.0011
-1402,.,1.0000,.,True,26, , ,-Sah,False,-0.2350
-1403,0,1.0000,0,True,26, ⏎⏎, to, either,False,-0.0005
-1404,0,1.0000,0,True,26, '&', parsers, parsers,False,-0.0004
-1405, =,1.0000, =,True,19, '&', '&', =,False,-0.8968
-1406, ,1.0000, ,True,26, implode,-Sah,-Sah,False,-1.5847
-1407,0,1.0000,0,True,26, implode,nable, distract,False,-0.0053
-1408,.,1.0000,.,True,27, implode, parsers,kits,False,-0.0003
-1409,2,1.0000,2,True,26,xffffffff,umberland, halt,False,-0.0059
-1410,0,1.0000,0,True,26,---⏎⏎,hood,/Foundation,False,-0.0276
-1411, \,1.0000, \,True,27, can,USB, ×,False,-0.0019
-1412,times,1.0000,times,True,22,所以他, getter,)⏎⏎⏎⏎⏎⏎⏎⏎,False,-0.0682
-1413, \$,0.8808, \$,True,25,AXB, ${({, syncing,False,-0.1783
-1414,1,1.0000,1,True,25, ,/String,=-=-,False,-0.0002
-1415,6,1.0000,6,True,27, implode,✕, Alternatively,False,-0.0012
-1416,5,1.0000,5,True,26, implode, newline,-Sah,False,-0.0003
-1417,.,1.0000,.,True,27, , , =,False,-0.3565
-1418,0,1.0000,0,True,27, , amount, amount,False,-0.0003
-1419,0,1.0000,0,True,26, implode,)?., panor,False,-0.0003
-1420, =,1.0000, =,True,21, '%', runnable, =,False,-0.5370
-1421, \$,1.0000, \$,True,24, retal,-Sah,-Sah,False,1.1946
-1422,3,1.0000,3,True,26, , , dialogs,False,-0.0363
-1423,3,1.0000,3,True,26,-quarters, the, withhold,False,0.0647
-1424,.,1.0000,.,True,26,-quarters,Clause,:this,False,-0.0207
-1425,0,1.0000,0,True,26, in,:this,:this,False,-0.0090
-1426,0,1.0000,0,True,26, can, SPD,重要原因,False,-0.0033
-1427, \,1.0000, \,True,27, '&', protobuf,)?.,False,-0.0009
-1428,]⏎⏎,1.0000,]⏎⏎,True,24,-lined, PowerShell,irlines,False,-0.0840
-1429,Sub,0.9638,Sub,True,27, retal, retal,于是,False,9.5915
-1430,tract,0.9999,tract,True,27,ing,ing,sequently,False,-0.0164
-1431,ing,0.9820,ing,True,1,ing,ing,ing,True,11.0741
-1432, the,0.9924, the,True,7, the, the, the,True,-0.5154
-1433, discount,1.0000, discount,True,24, entire, actual,usterity,False,-0.3203
-1434, from,1.0000, from,True,24, , amount, onto,False,-0.3086
-1435, the,1.0000, the,True,6, the, the, the,True,-0.0019
-1436, total,0.8176, total,True,26, original, original, original,False,-3.8673
-1437, amount,0.9441, amount,True,21, , original, amount,False,-8.2559
-1438,:⏎,0.8519,:⏎,True,17,(, in,:⏎,False,43.1028
-1439,\[,1.0000,\[,True,23,"=?,",▶," ""()",False,-0.0086
-1440, \$,1.0000, \$,True,24, passphrase, parsers,.${,False,-0.2588
-1441,1,1.0000,1,True,25, , USD, dialogs,False,-0.0004
-1442,6,1.0000,6,True,27, dismantle, parsers,justify,False,-0.0014
-1443,5,1.0000,5,True,26, coerce, AJAX,-China,False,-0.0008
-1444,.,1.0000,.,True,26, , , \,False,-0.0073
-1445,0,1.0000,0,True,27, ,-kit, final,False,-0.0001
-1446,0,1.0000,0,True,27, '&', parsers, alternatively,False,-0.0001
-1447, -,1.0000, -,True,25, '&', npm, slashes,False,-0.0402
-1448, \$,1.0000, \$,True,25, decorators, npm, dismantle,False,-0.0281
-1449,3,1.0000,3,True,26,(, USD, enact,False,-0.0035
-1450,3,1.0000,3,True,26, ,-quarters, incon,False,-0.0006
-1451,.,1.0000,.,True,27, ,-quarters, dismantle,False,-0.0006
-1452,0,1.0000,0,True,28,-quarters,bash, alternative,False,-0.0004
-1453,0,1.0000,0,True,27, can, XF, alternatively,False,-0.0001
-1454, =,1.0000, =,True,21, '%',/disable, =,False,-0.0035
-1455, \$,1.0000, \$,True,25, retal,-chan,)⏎⏎⏎⏎⏎⏎⏎⏎,False,-0.0885
-1456,1,1.0000,1,True,26, , , coerce,False,-0.0046
-1457,3,1.0000,3,True,26, coerce,-boy,justify,False,-0.0031
-1458,2,1.0000,2,True,26,-quarters,-chan,-kit,False,0.0118
-1459,.,1.0000,.,True,27, -, ',][],False,-0.0039
-1460,0,1.0000,0,True,26, can,-DD,▢,False,-0.0023
-1461,0,1.0000,0,True,27,ryo,-ST,⏎   ⏎,False,-0.0005
-1462, \,1.0000, \,True,27, '&', WebGL, Alternatively,False,-0.0034
-1463,]⏎⏎,1.0000,]⏎⏎,True,24, URLs,)?.,要不然,False,-0.0200
-1464,Thus,0.8972,Thus,True,27, JSX,由此可见, Therefore,False,19.7678
-1465,",",1.0000,",",True,25,forth,forth,/from,False,-0.0137
-1466, the,1.0000, the,True,8, a, the, the,True,8.5673
-1467, total,1.0000, total,True,22, original, final, final,False,-19.7994
-1468, cost,1.0000, cost,True,25, , amount, amount,False,-13.4646
-1469, of,0.9999, of,True,6, of, of, of,True,-5.3591
-1470, Charlotte,0.9992, Charlotte,True,28, the, the, the,False,-7.9839
-1471,'s,1.0000,'s,True,6,'s,'s,'s,True,-0.4845
-1472, order,1.0000, order,True,24, , chosen, altogether,False,-0.4331
-1473, after,1.0000, after,True,20,-desc, was, after,False,-1.7024
-1474, the,1.0000, the,True,23, inconsist, slashes, *(*,False,-0.6347
-1475, discount,1.0000, discount,True,23, original, *(*, *(*,False,-1.4437
-1476, is,1.0000, is,True,21, imposition, applied, is,False,-0.4025
-1477,:⏎,0.4996,:⏎,True,21, indeed,-chan,:⏎,False,-5.8249
-1478,\,0.8808,\,True,23," ""()",-END," ""()",False,-4.8695
-1479,[⏎,0.9994,[⏎,True,24,“(,-END,[⏎,False,-10.3154
-1480,\,1.0000,\,True,26, prepend, retal,boxed,False,-0.0355
-1481,boxed,1.0000,boxed,True,19,-route,"=?,",boxed,False,-0.0035
-1482,{,1.0000,{,True,25,}$/,/framework,irlines,False,-8.0143
-1483,1,1.0000,1,True,26,—⏎⏎,-office,irlines,False,-0.0949
-1484,3,1.0000,3,True,27, WebGL, implode, sidewalks,False,-0.0088
-1485,2,1.0000,2,True,26, retal, retal,-chan,False,-0.0021
-1486,}⏎,0.9999,}⏎,True,23, \, \,-Sah,False,-1.4907
-1487,\,1.0000,\,True,25," ""|""", WebGL,-posts,False,0.0014
-1488,],1.0000,],True,26,-HT,-posts,-posts,False,32.8604
+pos,token,teacher_prob,teacher_top1,token_is_top1,commit_layer,L7_top1,L14_top1,L21_top1,middle_L14_agrees_with_final,instructiveness,removal_broke,control_broke
+0,Okay,0.8219,Okay,True,24,主要原因, parseInt,To,False,81.8397,,
+1,",",1.0000,",",True,26, inconsist, inconsist, inconsist,False,-11.3152,,
+2, so,0.8503, so,True,26, devast, retal, *(*,False,204.3758,,
+3, Charlotte,0.9444, Charlotte,True,27,-purple,-called, $?,False,246.4863,,
+4, went,0.9319, went,True,23,'s,'s,'s,False,-30.3794,,
+5, to,0.7933, to,True,25, into, inconsist, into,False,-65.9773,,
+6, the,0.9748, the,True,27,gether,/from, reperc,False,17.8664,,
+7, kitchen,0.9948, kitchen,True,24,uspended, reperc, reperc,False,-16.6029,,
+8, supply,0.9995, supply,True,27,<O, $?, inconsist,False,6.8905,,
+9, store,1.0000, store,True,24, canv, reperc, realloc,False,-0.0928,,
+10, and,0.6244, and,True,27,-backed,oriously, $?,False,7.9482,,
+11, bought,0.2356, she,False,never,/or,/or, she,False,-3.4848,,
+12, some,0.4346, a,False,never,"=?,",Confirmation, several,False,-73.0812,,
+13, stuff,0.7169, stuff,True,27, intends,/all, things,False,-15.6785,,
+14,.,0.5893,.,True,28, enjo, incons, $?,False,-2.5724,,
+15, She,0.2794, Let,False,never, inconsist, inconsist, I,False,-10.9374,,
+16, needed,0.2380, wanted,False,never, coer, coer, specifically,False,-57.8366,,
+17, a,0.9523, a,True,23,"=?,", $?, some,False,18.3662,,
+18, set,0.8271, set,True,23, coer, coer, lot,False,-1.8038,,
+19, of,0.9999, of,True,17, of, consisting, of,False,-0.0265,,
+20, pots,0.8933, pots,True,28, , consisting, everything,False,-19.0507,,
+21, and,1.0000, and,True,12, dece, and, and,True,-1.1733,,
+22, pans,1.0000, pans,True,27,/or,/or,/or,False,-0.0618,,
+23, for,0.6843, for,True,25, redo, incons, incons,False,11.4372,,
+24, $,0.9980, $,True,25,bidden, $?,.§,False,-0.8130,,
+25,1,1.0000,1,True,26,usterity,iscal,etect,False,0.0205,,
+26,2,1.0000,2,True,26, implode, total, total,False,-0.0240,,
+27,0,1.0000,0,True,26,urrect, conced,$max,False,-0.0571,,
+28,.,0.9325,.,True,26, implode,oner,$max,False,-2.2751,,
+29,0,0.9999,0,True,26, implode,------------⏎,重要因素,False,-0.5377,,
+30,0,1.0000,0,True,26,-flat,-flat,$max,False,-0.0075,,
+31,",",0.9841,",",True,22,-cancel,USB, Icelandic,False,-2.2081,,
+32, a,0.9411, a,True,23, implode, and, another,False,-3.7207,,
+33, set,0.9818, set,True,23, coer, coer, bunch,False,-0.4688,,
+34, of,1.0000, of,True,15, of, consisting, of,False,-0.0424,,
+35, mixing,1.0000, mixing,True,24, , non,—you,False,-2.1929,,
+36, bowls,1.0000, bowls,True,26, defensively, defensively, hovered,False,-0.0744,,
+37, for,0.9992, for,True,23,utes,FDA, which,False,-0.0941,,
+38, $,1.0000, $,True,25,bidden, fandom, another,False,-0.0665,,
+39,2,1.0000,2,True,26,oriously, specials,:;⏎,False,-0.0172,,
+40,0,1.0000,0,True,26, coer, coer,-China,False,-0.0065,,
+41,.,1.0000,.,True,27, implode,赛后, ${({,False,-0.1119,,
+42,0,1.0000,0,True,27,"-⏎",-MM,stairs,False,-0.0061,,
+43,0,1.0000,0,True,27,-flat, parsers, parsers,False,-0.0023,,
+44,",",1.0000,",",True,25,ffee, coer, altogether,False,-2.6726,,
+45, and,1.0000, and,True,18, implode, fandom, and,False,0.1724,,
+46, ,0.6056, ,True,28,/or,/or, some,False,-1.7255,,
+47,5,1.0000,5,True,27, uptime,"=?,","=?,",False,-0.0456,,
+48, separate,0.9992, separate,True,23, uptime, uptime,neath,False,-2.6455,,
+49, utens,1.0000, utens,True,27, '|', reperc, reperc,False,-0.7748,,
+50,ils,1.0000,ils,True,25,-reported,constitution,neath,False,-0.0015,,
+51, at,0.4279, at,True,27,-switch,Inspect, each,False,0.9053,,
+52, $,1.0000, $,True,25, inconsist, fandom, each,False,-0.1685,,
+53,5,1.0000,5,True,26,oriously,ier, listens,False,0.0053,,
+54,.,0.9998,.,True,27, coer, coer, each,False,-0.5295,,
+55,0,1.0000,0,True,27, implode,-chan, altogether,False,-0.0055,,
+56,0,1.0000,0,True,27,-flat,)?., parsers,False,-0.0017,,
+57, each,1.0000, each,True,18,ffee, coer, each,False,-0.1425,,
+58,.,0.9999,.,True,19, retal, retal,.,False,-2.5203,,
+59, Then,0.6578, Then,True,28,-floor, fandom,然后,False,-52.8233,,
+60,",",0.8118,",",True,27, plaza, they, they,False,-25.8174,,
+61, at,0.7396, at,True,26,formats, they, they,False,1.6628,,
+62, checkout,0.9953, checkout,True,28,tempts,tempts, the,False,8.2052,,
+63,",",1.0000,",",True,25, herr,oriously, regenerate,False,-1.3522,,
+64, the,0.4036, everything,False,never,alted,"=?,", they,False,-8.2757,,
+65, clerk,0.9996, clerk,True,27,"=?,", preval, restrain,False,-35.8007,,
+66, told,0.6512, told,True,26,所以他, RIP, antic,False,-1.6045,,
+67, her,1.0000, her,True,26, us, us, me,False,0.2462,,
+68, everything,0.9903, everything,True,21, own, antic, everything,False,-29.6066,,
+69, was,1.0000, was,True,23, else,abcdefgh, kinds,False,-1.2471,,
+70, ,1.0000, ,True,26, consect, dismantle, dismantle,False,-0.4451,,
+71,2,1.0000,2,True,26,-floor, dismantle,hydr,False,-0.0200,,
+72,0,1.0000,0,True,26,-floor, parsers, parsers,False,-0.0092,,
+73,%,1.0000,%,True,23, decorators, inconsist,th,False,-0.3628,,
+74, off,1.0000, off,True,23,☉,thr, off,False,-0.0748,,
+75,.,0.9996,.,True,26, lul, dismantle, innovate,False,-11.0598,,
+76, Hmm,0.1239, I,False,never,-floor, evacuate, so,False,64.7485,,
+77,",",0.9967,",",True,23, inev, divul, inconsist,False,-0.6490,,
+78, okay,0.1079, I,False,never, dismantle, what, so,False,12.9247,,
+79,",",0.8753,",",True,26, inconsist, inconsist, inconsist,False,-25.0649,,
+80, so,0.7022, so,True,20, dismantle,⏎     ⏎, so,False,17.9606,,
+81, I,0.5072, I,True,27,-called,-called, we,False,28.9317,,
+82, need,0.9700, need,True,18, inconsist, inconsist, need,False,-4.4975,,
+83, to,0.9999, to,True,23, '|', $?, $?,False,-0.1479,,
+84, figure,0.9598, figure,True,26, know, calculate, calculate,False,-4.9701,,
+85, out,1.0000, out,True,21, namespaces, $?, out,False,-0.5356,,
+86, the,0.3191, how,False,never, how, how, how,True,17.3194,,
+87, total,1.0000, total,True,11, actual, total, total,True,0.2831,,
+88, cost,0.9777, cost,True,25, , amount, amount,False,2.1770,,
+89, of,0.9598, of,True,25, of, of, of,True,-15.8082,,
+90, her,0.9968, her,True,23, each, the, these,False,-28.4860,,
+91, order,0.9986, order,True,26,mit,ding, entire,False,-4.3043,,
+92, after,0.9952, after,True,21,atical,@brief, after,False,-41.0955,,
+93, the,0.8887, the,True,27, inconsist, slashes, slashes,False,-3.6769,,
+94, discount,0.9859, discount,True,22,-too, usual, entrusted,False,-22.9719,,
+95,.,0.4997,.,True,27, slid, applied,是多少,False,25.9343,,
+96, ⏎⏎,0.4418, Let,False,never," """";⏎⏎"," ""==", ⏎⏎,False,-54.6322,,
+97,Let,0.5608,Let,True,28, ,1,首先,False,-34.0402,False,False
+98, me,0.9980, me,True,22, '|', wur,先,False,26.3501,,
+99, break,0.7301, break,True,24," ""@"""," ""|""", first,False,-83.6753,,
+100, this,0.8984, this,True,21,ighted, out, this,False,18.0320,,
+101, down,0.9940, down,True,24, endure, into, down,False,0.4839,,
+102, step,0.7751, step,True,20,💪, implode, step,False,-30.1331,,
+103, by,0.9999, by,True,25,-by,-by, step,False,2.5631,,
+104, step,1.0000, step,True,24,:⏎⏎,------------⏎, parsers,False,-0.0190,,
+105,.,0.9433,.,True,26," ""|""", incent,.,False,99.0154,,
+106, First,0.9918, First,True,25, as, first,首先,False,13.6440,,
+107,",",0.9959,",",True,23, sucht,swith, esl,False,-0.4559,,
+108, I,0.8067, I,True,26, we, we, we,False,25.0062,,
+109, should,0.7358, should,True,26, inconsist,'ll, need,False,-11.5042,,
+110, calculate,0.4827, calculate,True,28, be, have, calculate,False,-5.4546,,
+111, the,0.9881, the,True,26,".""\",.(*, each,False,0.0176,,
+112, total,0.9364, total,True,12, amount, total, total,True,-0.7080,,
+113, cost,0.9912, cost,True,25, , amount, amount,False,1.1890,,
+114, before,0.8473, before,True,22, of, of, of,False,-15.5437,,
+115, the,0.5286, the,True,28, invoking, ;), the,False,0.3817,,
+116, discount,1.0000, discount,True,22, actual, actual, burge,False,-0.5442,,
+117,.,0.9705,.,True,26,-tip, anything,是多少,False,5.9352,,
+118, So,0.2085, That,False,never, which, as, then,False,7.5170,,
+119,",",0.8726,",",True,27,-called,-called, inconsist,False,-9.5995,,
+120, she,0.5768, she,True,26, if, parsers, first,False,24.9799,,
+121, bought,0.5875, bought,True,27,俩,igh,'s,False,-24.2234,,
+122, three,0.8420, three,True,19,"=?,", two, three,False,-13.0513,,
+123, things,0.5198, things,True,25, , different, things,False,7.1504,,
+124,:,0.9919,:,True,12, inconsist,:,:,True,-3.1758,,
+125, pots,0.9744, pots,True,26,(super, a,"},${",False,-0.4838,,
+126, and,0.9984, and,True,20, made, and, and,True,-1.0178,,
+127, pans,1.0000, pans,True,26,/or,/or,/or,False,-0.1851,,
+128,",",0.8963,",",True,27,实惠,/or,",",False,-9.8976,,
+129, mixing,1.0000, mixing,True,25,",…⏎⏎",<script, which,False,-6.1262,,
+130, bowls,1.0000, bowls,True,26,enate, defensively, predomin,False,-0.1045,,
+131,",",1.0000,",",True,22,utes, and, and,False,-0.1831,,
+132, and,1.0000, and,True,10, etc, and, and,True,0.1673,,
+133, utens,0.9740, utens,True,28,/or,/or, some,False,-5.4063,,
+134,ils,1.0000,ils,True,24,spoken,ARTH,es,False,-0.0028,,
+135,.,0.9466,.,True,24,布,",",.⏎⏎,False,-0.3913,,
+136, The,0.2108, Let,False,never, ⏎⏎, each, each,False,5.1327,,
+137, pots,0.9848, pots,True,28, amount, total, first,False,28.7857,,
+138, and,0.9994, and,True,11, and, and, and,True,-0.0756,,
+139, pans,1.0000, pans,True,26,/or,/or,/or,False,-0.0928,,
+140, are,0.7198, are,True,28, added, retiring, is,False,9.5214,,
+141, $,0.9797, $,True,25, themselves, now, already,False,-3.0774,,
+142,1,1.0000,1,True,26, upfront, contractual,:this,False,-0.1968,,
+143,2,1.0000,2,True,26, implode, each,$max,False,-0.0425,,
+144,0,1.0000,0,True,26,urrect, conced,$max,False,-0.0048,,
+145,.,0.9579,.,True,25,nothing,赛后,$max,False,0.0396,,
+146,0,0.9968,0,True,26,"=?,","=?,",原因之一,False,-0.0364,,
+147,0,1.0000,0,True,26,-flat,-flat, predomin,False,-0.0002,,
+148,",",0.7700,",",True,27, '&', npm, equivalents,False,-12.2146,,
+149, the,0.3605, mixing,False,never, inconsist, but, which,False,1.9250,,
+150, mixing,0.9947, mixing,True,25, coer,breaker, other,False,-8.4729,,
+151, bowls,1.0000, bowls,True,26, defensively, defensively, Alright,False,-0.1687,,
+152, are,0.9913, are,True,23, ,FDA, is,False,-0.0934,,
+153, $,0.9983, $,True,25, inconsist, Diễn, another,False,-0.0441,,
+154,2,1.0000,2,True,26, inconsist,一贯,:;⏎,False,-0.0172,,
+155,0,1.0000,0,True,26, coer, coer, parsers,False,-0.0019,,
+156,.,1.0000,.,True,27, clashes,uur,-China,False,-0.0245,,
+157,0,1.0000,0,True,27,"-⏎",-MM,-China,False,-0.0008,,
+158,0,1.0000,0,True,26,-flat, regenerate, parsers,False,-0.0004,,
+159,",",0.9572,",",True,25, runnable,oriously,"=?,",False,-0.5042,,
+160, and,0.9981, and,True,6, and, and, and,True,-0.0121,,
+161, each,0.6364, each,True,19,/or,/or, each,False,6.8638,,
+162, utens,0.9961, utens,True,27, retal, subsequent, individual,False,-8.6838,,
+163,il,0.9987,il,True,27, vars,�, Rencontre,False,0.0649,,
+164, is,0.9954, is,True,18,'s, is, is,True,14.9692,,
+165, $,1.0000, $,True,25, either, individually, individually,False,-0.6063,,
+166,5,1.0000,5,True,24, curses, prohib, listens,False,-0.0030,,
+167,.,1.0000,.,True,25, coerce, inconsist,-China,False,-0.0085,,
+168,0,0.9998,0,True,27, implode,"=?,", since,False,0.0049,,
+169,0,1.0000,0,True,26,-flat,kits,kits,False,-0.0008,,
+170,.,0.2618,",",False,never, '%', inconsist, individually,False,-5.3421,,
+171, She,0.6852, She,True,27, then,"=?,", since,False,33.3941,,
+172, bought,0.7695, bought,True,24, then, then, specifically,False,-1.4822,,
+173, ,0.9707, ,True,27,"=?,","=?,", three,False,-1.5522,,
+174,5,1.0000,5,True,27,"=?,","=?,",ffee,False,-0.4793,,
+175, utens,0.2209, of,False,never, inconsist, revoked, altogether,False,-1.3333,,
+176,ils,1.0000,ils,True,24,简直就是,Hardware,ites,False,0.0726,,
+177,",",0.7292,",",True,26,iten, each, altogether,False,7.5601,,
+178, so,0.8856, so,True,27, which, which, so,False,-0.1470,,
+179, I,0.6244, I,True,26,-called,-called, we,False,-9.2779,,
+180, need,0.8956, need,True,18, inconsist,'ll, need,False,5.6508,,
+181, to,0.9999, to,True,20, rune,lessly, to,False,-0.0194,,
+182, calculate,0.6842, calculate,True,20, accordingly, find, calculate,False,18.0447,,
+183, that,0.2480, the,False,never,".""\","=?,", those,False,3.2376,,
+184, part,0.0745, separately,False,never, inconsist, arrog,这部分,False,-23.2779,,
+185, first,0.5684, first,True,28, titular,-cancel, too,False,-13.9632,,
+186,.⏎⏎,0.8581,.⏎⏎,True,27, curses,"""..", before,False,-8.7074,,
+187,So,0.2072,Let,False,never,-quarters, before, To,False,10.8663,,
+188,",",0.9461,",",True,26,-called,-called,First,False,-3.4307,,
+189, the,0.3648, the,True,28, if, if, let,False,9.1852,,
+190, utens,0.5532, utens,True,28, first,breaker, total,False,39.3869,,
+191,ils,0.9947,ils,True,24,spoken, initially,es,False,1.2495,,
+192,:,0.3267, cost,False,never,.mov, amount, are,False,-18.0851,,
+193, ,0.9320, ,True,27, all, café, each,False,-3.6284,,
+194,5,1.0000,5,True,26, uptime,breaker,"=?,",False,-0.1746,,
+195, utens,0.3357, utens,True,28,-, inconsist,-China,False,-39.0330,,
+196,ils,1.0000,ils,True,26,/security,醍, each,False,0.0148,,
+197, at,0.6675, at,True,27, total, revoke, each,False,4.6919,,
+198, $,1.0000, $,True,24, inconsist, deceive, each,False,-0.1400,,
+199,5,1.0000,5,True,26,usterity, per, per,False,-0.0371,,
+200,.,0.8520,.,True,28, ethers, revoke, each,False,-0.1567,,
+201,0,1.0000,0,True,27, implode, implode, implode,False,-0.0019,,
+202,0,1.0000,0,True,27,-flat, aficion, per,False,-0.0017,,
+203, each,1.0000, each,True,20,ffee, each, each,True,1.9769,,
+204,.,0.9558,.,True,27, predomin, retal, means,False,10.5431,,
+205, That,0.6339, That,True,22, inconsist,ights, so,False,-11.4580,,
+206, should,0.5388, should,True,24,麽,-http, means,False,33.5720,,
+207, be,0.9998, be,True,1, be, be, be,True,3.0953,,
+208, ,0.9848, ,True,26, able, a, simply,False,2.7368,,
+209,5,1.0000,5,True,26, uptime,什么呢,"=?,",False,-0.3017,,
+210, multiplied,0.8337, multiplied,True,27,-,x, times,False,-11.0337,,
+211, by,1.0000, by,True,21,/div,)(((, by,False,-0.0160,,
+212, ,0.6225, ,True,27, the, the,的那一,False,9.9213,,
+213,5,0.9996,5,True,27, implode,kits, parsers,False,-0.0424,,
+214,.,0.4979,.,True,never, coerce,x, equals,False,8.1243,,
+215, Let,0.8367, Let,True,23, inconsist, evade, That,False,-11.5856,,
+216, me,0.9669, me,True,21, inconsist, us, me,False,23.4813,,
+217, write,0.8322, write,True,23," ""@""", mentally, calculate,False,30.0320,,
+218, that,0.9768, that,True,25,(PR,(light, this,False,-0.6923,,
+219, down,0.4840, down,True,23, XO,-http,科研院,False,-1.4569,,
+220,:,0.6540,:,True,25, ancest, ancest,:,False,-4.7231,,
+221, ,0.9947, ,True,24,.';⏎,(light,-grey,False,-6.1044,,
+222,5,1.0000,5,True,24,—⏎⏎,nable,nable,False,-0.0452,,
+223, *,0.7688, *,True,27,0,x, ×,False,-5.9670,,
+224, ,0.6224, ,True,28, prepend, UUID,有序推进,False,1.3879,,
+225,5,1.0000,5,True,27, implode, matrimon, panor,False,-0.0104,,
+226, =,0.7181, =,True,26, coerce, =, =,True,-0.7240,,
+227, $,0.1634, ,False,never, retal,-kit,$max,False,11.9577,,
+228,2,1.0000,2,True,26, obsolete, coerce, runnable,False,-0.3962,,
+229,5,1.0000,5,True,26, coerce,slash, finalize,False,-0.0204,,
+230,.,0.9999,.,True,22,0,0,$max,False,-0.7781,,
+231,0,0.9961,0,True,27, then, then, so,False,-3.3638,,
+232,0,1.0000,0,True,26,-flat,-lined,stairs,False,-0.0179,,
+233,.,0.9633,.,True,24, '&',)$_,$max,False,-8.0998,,
+234, Okay,0.6055, Okay,True,28, then,然后, so,False,38.1702,,
+235,",",0.9996,",",True,26, inconsist, inconsist, inconsist,False,-1.2375,,
+236, so,0.8831, so,True,19,:start, now, so,False,17.6342,,
+237, the,0.8784, the,True,27,-called,-called, altogether,False,2.9200,,
+238, utens,0.9344, utens,True,28,"=?,", total, total,False,-12.1158,,
+239,ils,0.9996,ils,True,24,spoken,constitution, alone,False,-0.2321,,
+240, cost,0.8177, cost,True,25, dismantle, portion, alone,False,-11.2058,,
+241, $,0.8633, $,True,25,basePath,spi, altogether,False,-2.2570,,
+242,2,1.0000,2,True,26,ights, superficial,:;⏎,False,-0.0468,,
+243,5,1.0000,5,True,26, coerce,主要原因, altogether,False,-0.0065,,
+244,.,0.9793,.,True,27,0, total, altogether,False,-0.1206,,
+245,0,0.9915,0,True,27, you,-HT, Now,False,-0.0212,,
+246,0,1.0000,0,True,27,-flat, parsers, parsers,False,-0.0018,,
+247,.⏎⏎,0.5597,.⏎⏎,True,27, '&', npm, altogether,False,6.1342,,
+248,Now,0.9367,Now,True,26,然后,角度来看,Now,False,-3.1352,,
+249,",",0.9935,",",True,23,adays,adays, total,False,-5.3135,,
+250, adding,0.5305, adding,True,28, if, the, total,False,-0.7164,,
+251, up,0.8066, up,True,25,/rem,/rem, together,False,-7.0251,,
+252, all,0.9515, all,True,18, , all, all,True,-4.4073,,
+253, her,0.6736, her,True,26,↩,"=?,", together,False,38.8034,,
+254, purchases,0.3770, items,False,never,/her, own, dismantle,False,9.7797,,
+255,:,0.6566,:,True,28, , before,:,False,-0.8931,,
+256, pots,0.8608, pots,True,27,℅, there,"=?,",False,-6.3595,,
+257, and,0.9974, and,True,22, and, and, &,True,-0.2908,,
+258, pans,1.0000, pans,True,27,/or,/or,/or,False,-0.0960,,
+259, ($,0.5788, ($,True,25,实惠, dismantle, plus,False,-16.4960,,
+260,1,1.0000,1,True,25,�, videog,neath,False,-0.0339,,
+261,2,1.0000,2,True,26, implode, *(*,-China,False,-0.0144,,
+262,0,1.0000,0,True,26, financier, accus, accus,False,-0.0028,,
+263,),0.6074,),True,26,nothing,reach, JVM,False,25.5980,,
+264, +,0.6224, +,True,28, , and, plus,False,-0.3115,,
+265, mixing,1.0000, mixing,True,24, implode, uptime, bytecode,False,-3.4443,,
+266, bowls,1.0000, bowls,True,26,-quarters, defensively, predomin,False,-0.0586,,
+267, ($,1.0000, ($,True,25,utes,FDA, (,False,-0.1469,,
+268,2,1.0000,2,True,26,�,Serialization,neath,False,-0.0070,,
+269,0,1.0000,0,True,26, coer, sidewalks, parsers,False,-0.0054,,
+270,),0.9999,),True,24, clashes,:;⏎,-China,False,3.5132,,
+271, +,0.9998, +,True,23, then, and, plus,False,-0.1426,,
+272, utens,1.0000, utens,True,27, uptime, other,irlines,False,-1.8078,,
+273,ils,1.0000,ils,True,24,简直就是,CSI,ites,False,-0.0176,,
+274, ($,1.0000, ($,True,24, offend,ahr, pik,False,0.1239,,
+275,2,1.0000,2,True,26, either,neath,neath,False,-0.2412,,
+276,5,1.0000,5,True,24, coer, coer, coer,False,-0.0104,,
+277,).,0.9919,).,True,25, implode," ""#{",.,False,7.7676,,
+278, Let,0.6746, Let,True,24,换句话,"=?,", so,False,7.3730,,
+279, me,0.8807, me,True,21," ""|""","=?,", me,False,12.7709,,
+280, add,0.7789, add,True,24," ""@""", dismantle, calculate,False,3.5512,,
+281, those,0.7029, those,True,25,/remove, them, these,False,-5.5701,,
+282, together,0.7763, together,True,20, invalidate, lighten, together,False,1.0882,,
+283,.,0.7048,.,True,27, reassure, retal,:,False,7.9726,,
+284, ,0.7061, ,True,27,reat, getNext, first,False,10.4001,,
+285,1,1.0000,1,True,25, uptime, npm,先是,False,-0.2349,,
+286,2,1.0000,2,True,26, uptime,st, big,False,-0.0755,,
+287,0,1.0000,0,True,26, uptime, incom, viper,False,-0.0137,,
+288, +,0.8519, +,True,27, -, and, +,False,1.6711,,
+289, ,1.0000, ,True,26, the, '|', ,False,-0.0327,,
+290,2,1.0000,2,True,27, uptime, parsers, parsers,False,0.0030,,
+291,0,1.0000,0,True,26,0,主要原因, abide,False,0.0091,,
+292, is,0.9826, is,True,25, finalize, neglig, gives,False,-61.3325,,
+293, ,0.9645, ,True,27,什么意思,olate, obviously,False,-5.5395,,
+294,1,1.0000,1,True,26, uptime,什么呢, parsers,False,-0.0358,,
+295,4,1.0000,4,True,26, sum, parsers,justify,False,-0.2133,,
+296,0,1.0000,0,True,26, uptime,$max,$max,False,-0.0098,,
+297,",",0.9691,",",True,24, -, unconstitutional,再加上,False,-5.8498,,
+298, and,0.9089, and,True,27, which, then, then,False,-2.1179,,
+299, then,0.6221, then,True,14,/or, then, then,True,-1.2461,,
+300, ,0.8216, ,True,27, we, another,再加上,False,-4.9954,,
+301,1,1.0000,1,True,25, uptime, panor,-pad,False,0.0186,,
+302,4,1.0000,4,True,27, can, total,neath,False,-0.0188,,
+303,0,1.0000,0,True,27, uptime,"=?,",⏎   ⏎,False,-0.0277,,
+304, +,0.9983, +,True,23, -, npm,再加上,False,0.0006,,
+305, ,0.9933, ,True,24, the, another, another,False,-1.3613,,
+306,2,1.0000,2,True,27, dismantle, parsers, emojis,False,-0.2067,,
+307,5,1.0000,5,True,24,0, rooft,__;,False,-0.0061,,
+308, is,0.9777, is,True,20, =, =, is,False,-0.5773,,
+309, ,0.9115, ,True,26, a,-kit, total,False,-1.8118,,
+310,1,1.0000,1,True,26, uptime, parsers,ABCDEFG,False,-0.0123,,
+311,6,1.0000,6,True,26, implode, total, total,False,-0.0196,,
+312,5,1.0000,5,True,26, uptime,$max,$max,False,-0.0048,,
+313,.,0.9997,.,True,17, (,",",.,False,-4.7101,,
+314, So,0.9865, So,True,25, then,"=?,", so,False,-8.6568,,
+315,",",0.9348,",",True,26,-called,-called, total,False,-7.3159,,
+316, before,0.1713, the,False,never, if, total, total,False,7.3245,,
+317, any,0.8247, any,True,19, inconsist, final, any,False,26.1341,,
+318, discounts,0.6792, discounts,True,28, inconsist, risking, deductions,False,3.9238,,
+319,",",0.9999,",",True,21,-responsive, JSX,",",False,0.2570,,
+320, her,0.9772, her,True,25, '=', total, total,False,3.9200,,
+321, total,0.9395, total,True,20, inconsist, coer, total,False,1.9678,,
+322, order,0.2291, is,False,never, , calculated,是多少,False,3.7535,,
+323, is,0.7886, is,True,28,%X,@brief, would,False,-1.7670,,
+324, $,0.9998, $,True,25, going,breaker, going,False,-0.4169,,
+325,1,1.0000,1,True,26, predomin,走向,:;⏎,False,-0.0087,,
+326,6,1.0000,6,True,27, coerce, yab, total,False,-0.0717,,
+327,5,1.0000,5,True,26, newline, ||=,$max,False,-0.0060,,
+328,.,0.9998,.,True,26, ,.,.⏎⏎,True,-0.7753,,
+329,0,1.0000,0,True,26, , now, now,False,-0.0632,,
+330,0,1.0000,0,True,26, uptime, uptime, uptime,False,-0.0035,,
+331,.⏎⏎,0.9044,.⏎⏎,True,19, coerce,pecting,.⏎⏎,False,2.0225,,
+332,But,0.7538,But,True,27, uninitialized,然后,Next,False,-10.4784,,
+333, wait,0.7213, wait,True,25, if, what, there,False,-17.2538,,
+334,",",0.9980,",",True,26, inconsist, conced,"!,",False,0.9222,,
+335, the,0.6929, the,True,27, if, we, there,False,-2.7954,,
+336, clerk,0.9454, clerk,True,28, only, actual, actual,False,-14.7179,,
+337, said,0.8221, said,True,22,'s,'s,'s,False,-8.1005,,
+338, everything,0.9994, everything,True,20, nothing, something, everything,False,-11.9521,,
+339, was,0.9841, was,True,23, else,/all, dismantle,False,-2.3123,,
+340, ,1.0000, ,True,25, parch,irlines, intents,False,0.1676,,
+341,2,1.0000,2,True,26,所所,划算, dismantle,False,-0.0087,,
+342,0,1.0000,0,True,26, enums, coer, parsers,False,-0.0061,,
+343,%,1.0000,%,True,23, unreachable, inconsist, inconsist,False,-0.0746,,
+344, off,1.0000, off,True,23,☉, off, off,True,-0.0476,,
+345,.,0.9921,.,True,22, retal, dismantle, innovate,False,3.0208,,
+346, So,0.5662, So,True,27, enums, inconsist, meaning,False,-12.0523,,
+347,",",0.9211,",",True,27,-called,-called, we,False,-1.3542,,
+348, that,0.3594, that,True,28, it, we, we,False,28.3196,,
+349, means,0.9829, means,True,20,麽, gql, means,False,-0.0696,,
+350, Charlotte,0.1467, she,False,never,什么呢,什么呢,⏎      ⏎,False,-50.2845,,
+351, has,0.3595, has,True,27,'s,'s,'s,False,3.2696,,
+352, to,0.9933, to,True,25, been, been, been,False,0.8839,,
+353, pay,0.9998, pay,True,24,A, be, subtract,False,-1.5291,,
+354, ,0.9968, ,True,27, out,实际行动, less,False,-0.1435,,
+355,2,0.9762,2,True,26,什么呢, plein, enact,False,24.6447,,
+356,0,1.0000,0,True,26,-legged, conced, XF,False,-0.0998,,
+357,%,1.0000,%,True,25, clashes, inconsist, less,False,-0.6678,,
+358, less,1.0000, less,True,21, gauche, of, less,False,2.2716,,
+359, than,0.9925, than,True,13,-than, than, than,True,-3.4380,,
+360, $,0.6220, $,True,25,!--, the, the,False,2.5661,,
+361,1,1.0000,1,True,25, incent, vigil, vigil,False,-0.0103,,
+362,6,1.0000,6,True,26, coerce, now, entire,False,-0.0405,,
+363,5,1.0000,5,True,26, newline, total, total,False,-0.0060,,
+364,.,0.9999,.,True,15, , ,.,False,-0.2694,,
+365,0,0.9710,0,True,27, , implode, To,False,-0.2135,,
+366,0,1.0000,0,True,26,-flat, parsers, parsers,False,-0.0017,,
+367,.,0.9973,.,True,24, '&', pressing,-meta,False,-4.8095,,
+368, To,0.1340, Hmm,False,never, inconsist, because, To,False,-10.9749,,
+369, find,0.7628, find,True,26, get, this, find,False,-3.1735,,
+370, out,0.5767, out,True,25, WebGL, out, out,True,-1.3373,,
+371, how,0.7727, how,True,25, how, how, how,True,-0.9786,,
+372, much,1.0000, much,True,22, quickly, amount, amount,False,-0.0697,,
+373, she,0.6596, she,True,22,/how, we, they,False,-0.3637,,
+374,'ll,0.2542,'ll,True,28,/her, actually, actually,False,-10.8811,,
+375, pay,0.6504, pay,True,27, incontro,u, actually,False,0.1273,,
+376, after,0.2444,",",False,never, homage,实际行动, instead,False,-3.4883,,
+377, the,0.9990, the,True,26, inconsist,ward, deduct,False,-0.3485,,
+378, discount,0.9988, discount,True,22, initial, actual, entrusted,False,-1.2870,,
+379,",",0.9996,",",True,22,Seeing,reveal,和个人,False,-0.0642,,
+380, I,0.9410, I,True,24,再加上, we, we,False,1.9271,,
+381, need,0.5793, need,True,17, inconsist,'ll, need,False,1.9568,,
+382, to,1.0000, to,True,15, runnable,lessly, to,False,-0.0174,,
+383, calculate,0.8995, calculate,True,22, consider, find, either,False,-2.3314,,
+384, ,0.9412, ,True,27,".""\",/vector, what,False,-1.7281,,
+385,2,0.9939,2,True,26, inconsist, uptime,nable,False,-0.3262,,
+386,0,1.0000,0,True,26,-legged, recurse, XF,False,-0.0646,,
+387,%,1.0000,%,True,23, inconsist, inconsist, inconsist,False,-0.1960,,
+388, of,0.9954, of,True,26, off, of, of,True,-0.4298,,
+389, $,0.9635, $,True,25, the, the, the,False,-0.5588,,
+390,1,1.0000,1,True,24, subtotal, OSS, npm,False,-0.0054,,
+391,6,1.0000,6,True,26, increment, WebGL, entire,False,-0.0178,,
+392,5,1.0000,5,True,26, newline,⏎  ⏎,ToDelete,False,-0.0025,,
+393,.,0.5617,.,True,28, , ,然后,False,-0.5252,,
+394,0,0.9999,0,True,26, , right,然后,False,-0.2181,,
+395,0,1.0000,0,True,26,-flat,自然而,stairs,False,-0.0012,,
+396, and,0.9957, and,True,22, '&',是多少,然后,False,2.6213,,
+397, then,0.9149, then,True,18,/or, then, then,True,2.6323,,
+398, subtract,1.0000, subtract,True,15,:on, tooltips, subtract,False,0.0940,,
+399, that,0.9994, that,True,25,/add,/add, it,False,2.4536,,
+400, from,0.9839, from,True,24, incontro, plein, ugl,False,-1.1194,,
+401, the,0.9626, the,True,25,.Guid, the, the,True,-3.4236,,
+402, original,0.7549, original,True,6, original, original, original,True,5.4987,,
+403, total,0.9951, total,True,21, , haute, total,False,-0.8057,,
+404,.⏎⏎,0.9208,.⏎⏎,True,19, , ,.⏎⏎,False,4.7535,,
+405,First,0.1864,Let,False,never, dismantle, because, To,False,-6.1938,,
+406,",",0.9967,",",True,27, validations,ly,ly,False,-0.1845,,
+407, let,0.8128, let,True,24,ottenham, a, let,False,-4.0804,,
+408, me,0.6791, me,True,20, implode,去找, me,False,7.9220,,
+409, figure,0.4856, figure,True,26,先把,先把, calculate,False,16.1332,,
+410, out,1.0000, out,True,21, &:, &:, out,False,-0.2831,,
+411, what,0.8507, what,True,23, how, how, how,False,7.5112,,
+412, ,0.9993, ,True,25, inconsist, coer,manda,False,-0.7281,,
+413,2,0.9997,2,True,26,所所, inconsist, uptime,False,-0.0514,,
+414,0,1.0000,0,True,26,-legged, Sty,-legged,False,-0.0097,,
+415,%,1.0000,%,True,23, inconsist, inconsist, inconsist,False,-0.0194,,
+416, of,0.9992, of,True,8, off, of, of,True,0.1611,,
+417, $,0.8808, $,True,25, the, the, the,False,-0.1370,,
+418,1,1.0000,1,True,24,ights, Claus, npm,False,-0.0030,,
+419,6,1.0000,6,True,26, dismantle,紧密结合, individually,False,-0.0158,,
+420,5,1.0000,5,True,26, newline, `${,*scale,False,-0.0023,,
+421, is,0.2227,.,False,never, , , is,False,45.0969,,
+422,.,0.9999,.,True,19, concede, hovered,.,False,-0.9427,,
+423, To,0.1713, ,False,never, it, , To,True,-15.6237,,
+424, calculate,0.3318, find,False,never,/from, this, do,False,10.4984,,
+425, a,0.8138, a,True,28,".""\",).', this,False,-9.5505,,
+426, percentage,1.0000, percentage,True,18, inconsist, percentage, percentage,True,-0.3671,,
+427, of,0.6223, of,True,23,-desc, (%), of,False,2.0913,,
+428, a,1.0000, a,True,25, the, the, a,False,-0.6731,,
+429, number,0.9999, number,True,26, inconsist, whole, devast,False,0.0066,,
+430,",",1.0000,",",True,22," ""*"","," ""."",", you,False,-0.0409,,
+431, I,0.7190, I,True,27, inconsist, you, you,False,12.7614,,
+432, can,0.8224, can,True,27, inconsist, discredit, just,False,-11.0248,,
+433, multiply,0.2222, convert,False,never,'t, use, use,False,0.3616,,
+434, the,0.9318, the,True,20,/div,/div, the,False,1.8311,,
+435, percentage,0.5909, percentage,True,22, entire, number, number,False,-11.2910,,
+436, (,0.9659, (,True,27,--;,-expand, (,False,-9.3455,,
+437,in,0.4844,as,False,28, or,or, expressed,False,7.2814,,
+438, decimal,0.9999, decimal,True,20, the, the, decimal,False,6.0679,,
+439, form,0.9996, form,True,19, or,",", form,False,-0.2102,,
+440,),1.0000,),True,19, ,",",),False,1.9123,,
+441, by,0.9999, by,True,24, , , onto,False,-0.2193,,
+442, the,0.7773, the,True,7, the, the, the,True,-0.1211,,
+443, number,0.9843, number,True,26, number, number, original,True,2.2979,,
+444,.,1.0000,.,True,19, , ,.,False,-3.1358,,
+445, So,0.8991, So,True,25,AXB, then, so,False,-1.0316,,
+446,",",0.9820,",",True,20,-called, $?,",",False,-0.8881,,
+447, ,0.9997, ,True,23, if, if, since,False,-0.9572,,
+448,2,1.0000,2,True,26, uptime, uptime, panor,False,-0.1434,,
+449,0,1.0000,0,True,25,-legged,em, parsers,False,-0.0052,,
+450,%,0.9997,%,True,21, inconsist, inconsist,%,False,-0.3618,,
+451, is,0.8790, is,True,26, of, of, is,False,1.4101,,
+452, ,0.2728, the,False,never, a, a, equivalent,False,6.9663,,
+453,0,1.0000,0,True,26, uptime,什么呢, neoliberal,False,2.4241,,
+454,.,1.0000,.,True,27,xffffffff, regenerate, playa,False,-0.0016,,
+455,2,1.0000,2,True,25,xffffffff,代表着, runnable,False,-0.0020,,
+456,0,0.9656,0,True,27,eing,hood, negotiated,False,-0.3300,,
+457, in,0.8188, in,True,22,USB,ournament, so,False,7.2404,,
+458, decimal,0.9992, decimal,True,21, the, the, decimal,False,0.3277,,
+459,.,0.9385,.,True,28, , ,.,False,-7.1154,,
+460, Therefore,0.5299, Therefore,True,28, then, , So,False,12.1095,,
+461,",",0.9990,",",True,22, inconsist, ingr, inconsist,False,-0.0395,,
+462, ,0.9689, ,True,25,"}}},⏎", dialogs, we,False,-0.9824,,
+463,0,0.9626,0,True,26, uptime, uptime,"=?,",False,7.4173,,
+464,.,1.0000,.,True,26, uptime, implode, sidewalks,False,-0.0022,,
+465,2,1.0000,2,True,26, can,代表着, devs,False,-0.0245,,
+466,0,1.0000,0,True,26,eing, portion, accus,False,-0.0550,,
+467, *,0.7714, *,True,25, can,USB, ×,False,11.2533,,
+468, ,0.9968, ,True,24, prepend, lighten, syncing,False,16.3155,,
+469,1,1.0000,1,True,26, dismantle, testimon, somewhere,False,-0.0122,,
+470,6,1.0000,6,True,26, prepend, RIP, accus,False,-0.0087,,
+471,5,1.0000,5,True,26, coerce, coerce,ournament,False,-0.0015,,
+472,.,0.4663,.,True,28, , =, =,False,-10.9509,,
+473, Let,0.9028, Let,True,22, if, amount, let,False,46.6702,,
+474, me,0.9149, me,True,21,ₓ, us, me,False,2.0105,,
+475, do,0.5829, do,True,26," ""@""", mentally, calculate,False,4.1014,,
+476, that,0.8666, that,True,26, an, this, this,False,-1.9605,,
+477, multiplication,0.9122, multiplication,True,26,anity,akest, calculation,False,-5.9906,,
+478,.,0.1615,:,False,never,/div,低迷, right,False,13.7054,,
+479, ,0.5434, ,True,27, then, getNext, ⏎⏎,False,0.6145,,
+480,0,0.8322,0,True,26, uptime, npm,akening,False,-0.1484,,
+481,.,1.0000,.,True,27, uptime,-seat, parsers,False,-0.0722,,
+482,2,1.0000,2,True,25, can,代表着,乘,False,-0.0370,,
+483,0,0.8185,0,True,28, isValid,(gcf, times,False,-0.3546,,
+484, *,0.6664, *,True,28, can,USB, multiplied,False,5.8378,,
+485, ,1.0000, ,True,26, prepend, lighten, dismantle,False,-0.0102,,
+486,1,1.0000,1,True,26, prepend, parsers, coer,False,-0.0064,,
+487,6,0.5621,6,True,28, prepend, parsers, Validates,False,-0.0044,,
+488,5,0.7549,5,True,27, coerce, newline,-chan,False,-0.0013,,
+489,.⏎⏎,0.1255,.,False,never, , , =,False,17.1757,,
+490,Hmm,0.5898,Hmm,True,28, inconsist, , To,False,61.2038,,
+491,",",0.9986,",",True,14, inconsist,",",",",True,1.7333,,
+492, ,0.7697, ,True,26, dismantle, , I,True,-5.5074,,
+493,0,0.8657,0,True,26, panor, panor, reperc,False,-20.1005,,
+494,.,1.0000,.,True,27,-legged,-seat, playa,False,-0.1483,,
+495,2,0.9954,2,True,26, can,doing,乘,False,-0.2072,,
+496,0,0.8293,0,True,28, isValid,(gcf, times,False,-0.3353,,
+497, *,0.3526, times,False,never, can, is, multiplied,False,25.6769,,
+498, ,1.0000, ,True,26, prepend, lighten, reperc,False,-0.0054,,
+499,1,1.0000,1,True,24, implode, titular, reperc,False,0.0070,,
+500,0,0.9046,0,True,27, can, parsers, coer,False,-18.1495,,
+501,0,1.0000,0,True,14, inconsist,0,0,True,-0.1671,,
+502, is,0.9836, is,True,22, =, =, =,False,-5.1341,,
+503, ,0.9973, ,True,26, a, a, ,False,-0.2909,,
+504,2,1.0000,2,True,26, uptime,kits, dismantle,False,-0.1085,,
+505,0,1.0000,0,True,26, coerce, coer,0,False,-0.0001,,
+506,",",0.9591,",",True,22, inconsist,th,ustral,False,2.1927,,
+507, and,0.5171, and,True,27, inconsist, but, so,False,-1.0230,,
+508, ,0.9996, ,True,23,/or,/or, then,False,1.8480,,
+509,0,0.9999,0,True,26, inconsist, panor,cake,False,0.1619,,
+510,.,1.0000,.,True,26,-legged,kits, parsers,False,-0.0626,,
+511,2,1.0000,2,True,26, do, to,׳,False,0.0120,,
+512,0,1.0000,0,True,26, isValid, extra,️,False,-1.0787,,
+513, *,0.9988, *,True,24, can, infra,omas,False,-0.0184,,
+514, ,0.9999, ,True,26, prepend, summon,"."");⏎⏎",False,-0.0631,,
+515,6,0.9995,6,True,27, prepend, dismantle,—⏎⏎,False,2.1828,,
+516,5,0.8519,5,True,24, coerce,x, thai,False,8.4737,,
+517, is,0.9947, is,True,23, =, =, =,False,0.1370,,
+518, ,0.9501, ,True,26, inconsist, inconsist, another,False,-1.9537,,
+519,1,1.0000,1,True,26, implode,-chan, parsers,False,-0.1440,,
+520,3,1.0000,3,True,27, coerce, empowerment, railing,False,-0.0606,,
+521,",",0.2211,.,False,never,urrect,ṁ, because,False,2.2584,,
+522, so,0.7585, so,True,27,-horizontal,-kit, so,False,0.8584,,
+523, ,0.5380, ,True,27,-called,-called, total,False,-2.2959,,
+524,2,0.9993,2,True,25,（笑, panor, endure,False,-0.6194,,
+525,0,1.0000,0,True,18,nd,nd,0,False,-0.0259,,
+526, +,0.9994, +,True,24, inconsist, undone, +,False,-19.6098,,
+527, ,0.9796, ,True,22,/rem, undone, whispers,False,-0.0786,,
+528,1,1.0000,1,True,27,-floor, coer, Alternatively,False,-0.3035,,
+529,3,1.0000,3,True,26, for, Brah, endorse,False,-0.0986,,
+530, is,0.8196, is,True,27, retal, offend, =,False,1.2113,,
+531, ,0.9625, ,True,21, a, parsers, ,False,-0.0693,,
+532,3,1.0000,3,True,26, uptime, parsers, total,False,-0.0757,,
+533,3,1.0000,3,True,27, ,rd,0,False,-0.1065,,
+534,.,0.9995,.,True,18, (,rd,.,False,-1.7944,,
+535, So,0.8593, So,True,24, then, result, so,False,1.0969,,
+536,",",0.9977,",",True,20,-called,-called,",",False,-0.2886,,
+537, ,0.9944, ,True,23, , the, the,False,-1.2901,,
+538,2,0.8164,2,True,26, uptime, parsers,kits,False,0.1227,,
+539,0,1.0000,0,True,26, inconsist, amount, parsers,False,-0.0245,,
+540,%,1.0000,%,True,23, inconsist, undone, undone,False,-0.0313,,
+541, of,0.9997, of,True,10, '%', of, of,True,-1.5179,,
+542, $,0.7773, $,True,25, the, the, the,False,-0.1241,,
+543,1,1.0000,1,True,24,ights, vigil,xes,False,-0.0067,,
+544,6,1.0000,6,True,27,-floor, now, parsers,False,-0.0155,,
+545,5,1.0000,5,True,26,urrect,Holder,*scale,False,-0.0030,,
+546,.,0.4378, is,False,never, , , is,False,-11.1581,,
+547,0,1.0000,0,True,26, you, right,oidal,False,-0.1164,,
+548,0,1.0000,0,True,26,-flat, panor, predomin,False,-0.0031,,
+549, is,1.0000, is,True,20, '%', inconsist, is,False,0.0608,,
+550, $,0.9998, $,True,25, implode, parsers, indeed,False,1.0738,,
+551,3,1.0000,3,True,25, predomin, coerce, parsers,False,-1.2898,,
+552,3,1.0000,3,True,26, ,0, dismantle,False,-0.0832,,
+553,.,1.0000,.,True,24, ,Clause,:this,False,-0.3690,,
+554,0,0.9977,0,True,27, it, then, Therefore,False,-0.7019,,
+555,0,1.0000,0,True,26,-flat, out, predomin,False,-0.0040,,
+556,.⏎⏎,0.3205,.,False,never, coerce, protobuf,__;,False,7.5552,,
+557,Therefore,0.2659,Now,False,never, inconsist,于是, now,False,44.9010,,
+558,",",1.0000,",",True,22, inconsist, invalidate, implode,False,-0.0084,,
+559, the,0.9588, the,True,25, a, the, the,True,-1.4652,,
+560, discount,0.9853, discount,True,27, original, amount, amount,False,13.5261,,
+561, is,0.6089, is,True,28, undefeated, contempl, amount,False,28.3010,,
+562, $,0.9996, $,True,25,otope, going, amount,False,-1.3849,,
+563,3,1.0000,3,True,25, predomin, upfront,neath,False,-1.6908,,
+564,3,1.0000,3,True,25, , to, acting,False,-0.0570,,
+565,.,0.9999,.,True,22,-quarters,Clause, accus,False,-0.2889,,
+566,0,0.9905,0,True,27, for, if, now,False,-0.0934,,
+567,0,1.0000,0,True,26, out, parsers, parsers,False,-0.0014,,
+568,.,0.9120,.,True,28, '&', protobuf, altogether,False,-4.8357,,
+569, So,0.6388, So,True,27, inconsist,于是, Therefore,False,-2.2216,,
+570,",",0.9800,",",True,27,-called,-called, now,False,-0.4318,,
+571, Charlotte,0.5594, Charlotte,True,28, if, the, subtract,False,13.6444,,
+572, will,0.4205, will,True,24,'s,'s,'s,False,-2.1443,,
+573, pay,0.8726, pay,True,24, inconsist, coer, be,False,-2.5719,,
+574, the,0.8118, the,True,27, out,⏎     ⏎,⏎     ⏎,False,-7.3776,,
+575, original,0.8776, original,True,19, entire, same, original,False,-6.0262,,
+576, total,0.9698, total,True,24, ,/original, minus,False,0.3299,,
+577, minus,0.9758, minus,True,17, , , minus,False,5.6575,,
+578, the,0.5188, the,True,28, playa, coer, this,False,0.9891,,
+579, discount,1.0000, discount,True,24, coer, amount, dismantle,False,-0.3483,,
+580,.,0.7704,.,True,27,-tip, legis,所以他,False,-4.2789,,
+581, That,0.6943, That,True,24," """";⏎⏎", now, So,False,4.1582,,
+582, would,0.3472, is,False,never, gql, validations,也就是,False,-2.8434,,
+583, be,1.0000, be,True,18,-kit,-kit, be,False,0.1180,,
+584, $,0.9524, $,True,25," ==""", the, subtract,False,-1.0805,,
+585,1,1.0000,1,True,24, coerce, principals,neath,False,-0.0386,,
+586,6,1.0000,6,True,27, coerce, USD, original,False,-0.0364,,
+587,5,1.0000,5,True,26,urrect,:;⏎,⏎   ⏎,False,-0.0076,,
+588,.,0.9891,.,True,27, , -, minus,False,-1.2260,,
+589,0,1.0000,0,True,26, if, now, right,False,-0.0100,,
+590,0,1.0000,0,True,26, uptime, ((),slash,False,-0.0007,,
+591, -,0.9947, -,True,26, '&', npm, minus,False,-5.3233,,
+592, $,1.0000, $,True,25, npm, npm,/+,False,-0.3028,,
+593,3,1.0000,3,True,24, coer,严厉打击, enact,False,-0.0200,,
+594,3,1.0000,3,True,26, , to, dismantle,False,-0.0039,,
+595,.,1.0000,.,True,24, , lighten, dismantle,False,-0.1122,,
+596,0,1.0000,0,True,27, it,irlines, parsers,False,-0.0256,,
+597,0,1.0000,0,True,26,-flat, layoffs, parsers,False,-0.0043,,
+598,.⏎⏎,0.1787,.,False,never, protobuf, ingr,是多少,False,26.3295,,
+599,Let,0.5304,Let,True,27, if, invalidate, let,False,-9.3235,,
+600, me,0.9707, me,True,22, now, now, now,False,6.6346,,
+601, subtract,0.7930, subtract,True,22," ""|"""," ""|""", calculate,False,-18.0527,,
+602, those,0.3896, that,False,never,ed, the, these,False,8.6685,,
+603,:,0.6228,:,True,28, invalidate, lighten, two,False,2.8899,,
+604, ,0.9859, ,True,25,什么呢,/from, subtract,False,11.5785,,
+605,1,1.0000,1,True,25,—⏎⏎,。⏎⏎⏎⏎⏎⏎, subtract,False,-0.0601,,
+606,6,1.0000,6,True,27, evade, parsers, subtract,False,-0.0377,,
+607,5,0.9999,5,True,26, '|', out, minus,False,-0.0049,,
+608, -,0.6754, -,True,28, , , minus,False,13.6390,,
+609, ,1.0000, ,True,26, prepend,/from,/+,False,-0.0319,,
+610,3,1.0000,3,True,27, uptime, coer, coer,False,-0.0530,,
+611,3,0.9975,3,True,25, (,0, withhold,False,-0.0060,,
+612,.,0.8429,.,True,27, prepend, lighten, =,False,1.5579,,
+613, ,0.3505, ,True,28, , now, result,False,41.5852,,
+614,1,0.9897,1,True,26,iline,什么呢, subtract,False,-0.0443,,
+615,6,0.9665,6,True,27, then, then, subtract,False,-1.4632,,
+616,5,0.8805,5,True,26, '|',",", minus,False,-0.1954,,
+617, minus,0.8160, minus,True,20, -, , minus,False,-3.2250,,
+618, ,1.0000, ,True,26, prepend,/from, dismantle,False,-0.1139,,
+619,3,0.9999,3,True,26, uptime, parsers, enact,False,-0.1048,,
+620,0,0.9998,0,True,26,-,-, whole,False,24.1751,,
+621, is,0.9841, is,True,25,0, unconstitutional, would,False,6.4194,,
+622, ,1.0000, ,True,21, luxe,/from, ,False,-0.6164,,
+623,1,1.0000,1,True,26, implode, coer, runnable,False,-0.3295,,
+624,3,1.0000,3,True,26, coerce, then, subtract,False,-0.1482,,
+625,5,1.0000,5,True,24, retal, retal, retal,False,-0.1708,,
+626,",",0.9998,",",True,17, -, -,",",False,-11.0139,,
+627, and,0.8037, and,True,27, then, then, then,False,-10.2322,,
+628, then,0.9534, then,True,14,/or, then, then,True,1.8185,,
+629, minus,0.9799, minus,True,24,"=""""><",再加上,再加上,False,37.6835,,
+630, ,0.9045, ,True,28, unus, coer, another,False,-3.1030,,
+631,3,1.0000,3,True,27, uptime, enforce, another,False,-2.4374,,
+632, more,0.9526, more,True,25,0,0, again,False,34.8845,,
+633, is,0.9972, is,True,22, ,A, gives,False,28.3955,,
+634, ,0.9740, ,True,21,turned, enjo, ,False,-1.6906,,
+635,1,1.0000,1,True,26, implode, parsers, runnable,False,0.0558,,
+636,3,1.0000,3,True,26, implode, parsers, WebGL,False,5.6604,,
+637,2,1.0000,2,True,26, retal, retal,Resultado,False,4.3795,,
+638,.,0.9983,.,True,18, -, \,.,False,-3.9355,,
+639, So,0.9960, So,True,25, then, result, so,False,-0.6900,,
+640,",",0.9990,",",True,17,-called,-called,",",False,-0.5471,,
+641, $,0.7013, $,True,27, , parsers, the,False,-8.9946,,
+642,1,1.0000,1,True,24, uptime, Claus, runnable,False,-0.4306,,
+643,3,0.8519,3,True,26, uptime, now, total,False,5.7161,,
+644,2,0.9993,2,True,26,-quarters, retal, dismantle,False,0.3785,,
+645,.,0.9995,.,True,25, -, -, accus,False,-1.4759,,
+646,0,0.9997,0,True,27, , now, Therefore,False,-0.1250,,
+647,0,1.0000,0,True,26,-flat,school,⏎   ⏎,False,-0.0042,,
+648,.⏎⏎,0.6956,.⏎⏎,True,27, coerce, parsers, altogether,False,23.2924,,
+649,Wait,0.7697,Wait,True,26,然后, bytecode, Alternatively,False,53.9096,,
+650,",",0.7769,",",True,28, inconsist, coer, recap,False,0.1085,,
+651, let,0.4292, let,True,22, dismantle, dismantle, another,False,-10.2782,,
+652, me,0.9992, me,True,22," ""|""", instincts, another,False,3.7742,,
+653, double,0.4619, double,True,27," ""|""", another, another,False,-17.1673,,
+654,-check,0.9996,-check,True,22,ruby,-,-,False,-2.4618,,
+655, that,0.4585, that,True,28, $?, escalate, this,False,-1.7911,,
+656,.,0.3246,.,True,28, withd, restrain, evade,False,13.4263,,
+657, $,0.0351, So,False,never,。www, dismantle, If,False,3.6831,,
+658,1,0.9832,1,True,23," ""|""", Claus, prohib,False,-0.0050,,
+659,6,0.7974,6,True,27, uptime, USD, original,False,-2.9383,,
+660,5,0.9997,5,True,26, '|', LLVM, minus,False,0.0212,,
+661, minus,0.5868, minus,True,20, , =, minus,False,-4.6724,,
+662, ,0.7632, ,True,26, prepend, orchestrated, dismantle,False,9.7096,,
+663,2,0.9455,2,True,27, uptime, dismantle, dismantle,False,10.6667,,
+664,0,0.9999,0,True,26, exon, extents, enact,False,0.2785,,
+665,%,0.8096,%,True,24, inconsist, inconsist, inconsist,False,8.0891,,
+666, is,0.3789, is,True,28, deselect,是多少, means,False,6.2027,,
+667, $,0.5682, $,True,27,什么意思, indeed, indeed,False,2.5205,,
+668,1,0.9954,1,True,24, predomin,iscal,什么呢,False,-0.1326,,
+669,3,0.9768,3,True,25, coerce, RIP, negotiated,False,8.7505,,
+670,2,0.9999,2,True,26, implode, retal, endorse,False,0.5098,,
+671,.,0.7007,.,True,14, ,.,.,True,-0.5128,,
+672, Alternatively,0.3098, Alternatively,True,27, , so, Alternatively,False,1.5692,,
+673,",",1.0000,",",True,14,thon,",",",",True,-0.0476,,
+674, I,0.3014, another,False,never, a, you, if,False,3.3009,,
+675, can,0.6269, can,True,28, validations, can, can,True,-4.5380,,
+676, calculate,0.3932, think,False,never,'t, use, directly,False,0.1350,,
+677, ,0.5343, ,True,27, ・,/vector, directly,False,3.7831,,
+678,8,0.7979,8,True,26, inconsist, adaptor,所所,False,-2.4653,,
+679,0,1.0000,0,True,26, inconsist,th,0,False,0.0120,,
+680,%,1.0000,%,True,22, -, =, (,False,-0.0277,,
+681, of,0.9993, of,True,7, of, of, of,True,1.6431,,
+682, $,0.7031, $,True,26, the, the, the,False,-0.5055,,
+683,1,1.0000,1,True,24,ights, predomin, npm,False,0.0300,,
+684,6,1.0000,6,True,27, to, just, directly,False,-0.0175,,
+685,5,1.0000,5,True,26, newline, staring,declaring,False,0.0821,,
+686, since,0.2169,",",False,never, , , because,False,-9.7198,,
+687, ,0.4125, ,True,27, they, it, it,False,-0.6812,,
+688,1,0.9954,1,True,25, '|',。⏎⏎⏎⏎⏎⏎, subtract,False,1.1827,,
+689,0,1.0000,0,True,27, can, of, minus,False,0.0146,,
+690,0,1.0000,0,True,25, inconsist,0, enact,True,0.0136,,
+691,%,1.0000,%,True,26,-,-, minus,False,-2.7043,,
+692, -,0.8519, -,True,27, of, of, minus,False,0.8780,,
+693, ,0.9968, ,True,27, `${," ""|""",/+,False,-0.0417,,
+694,2,1.0000,2,True,26, uptime, just, directly,False,0.0159,,
+695,0,1.0000,0,True,26, coerce, RIP, cata,False,-0.0085,,
+696,%,1.0000,%,True,24,DOC, inconsist, OV,False,-0.0420,,
+697, =,0.9312, =,True,18,liable, off, =,False,2.7493,,
+698, ,0.9995, ,True,27, luxe,irlines, ,False,-0.0063,,
+699,8,1.0000,8,True,27, implode,irlines, parsers,False,-0.0209,,
+700,0,1.0000,0,True,25, inconsist,0,0,True,-0.0008,,
+701,%.,0.8687,%.,True,23, -, out,.,False,-2.0148,,
+702, Maybe,0.3442, So,False,never, out, then, so,False,7.4073,,
+703, that,0.9467, that,True,25, Alright, more, this,False,12.3987,,
+704,'s,0.4806,'s,True,27,麽, easier, easier,False,1.8753,,
+705, another,0.4054, another,True,27, done, way, easier,False,-2.1598,,
+706, way,0.9978, way,True,11, inconsist, way, way,True,0.5484,,
+707, to,0.9845, to,True,23, avenue, way, way,False,-1.7138,,
+708, do,0.1273, approach,False,never,/from, things, approach,False,4.4159,,
+709, it,0.9911, it,True,10, , it, it,True,0.0520,,
+710,.⏎⏎,0.5578,.⏎⏎,True,27, , just, better,False,16.5416,,
+711,So,0.4862,So,True,28, if, implode, ,False,-6.2437,,
+712,",",0.9981,",",True,25,-called,-called,",",False,-0.3945,,
+713, ,0.8821, ,True,26, if, if, if,False,-4.7362,,
+714,8,0.9832,8,True,25, uptime, adaptor, distract,False,-0.0950,,
+715,0,1.0000,0,True,26, inconsist,0,0,True,-0.0088,,
+716,%,1.0000,%,True,21,-, =,%,False,-0.0111,,
+717, of,0.5745, of,True,5, of, of, of,True,-0.1608,,
+718, ,0.3774, $,False,never, the, the, ,False,2.9560,,
+719,1,1.0000,1,True,25, inconsist, uptime, inconsist,False,0.0051,,
+720,6,1.0000,6,True,27, WebGL, predomin, recurse,False,-0.0031,,
+721,5,1.0000,5,True,26, '|',raise, total,False,0.0021,,
+722, is,0.5894, is,True,22, , =,.,False,1.4390,,
+723, ,0.7525, ,True,27, inconsist, inev, another,False,-0.3453,,
+724,0,0.9933,0,True,26, uptime,什么呢,什么呢,False,8.4066,,
+725,.,1.0000,.,True,27, implode, regenerate, abide,False,-0.0057,,
+726,8,1.0000,8,True,25,xffffffff,erb, runnable,False,-0.0374,,
+727,0,0.9968,0,True,27,eenth,out, ×,False,-0.9532,,
+728, *,0.9917, *,True,24, -, (, ×,False,0.0252,,
+729, ,1.0000, ,True,23, prepend, lighten, uptime,False,-0.0342,,
+730,1,1.0000,1,True,26, implode, implode, sidewalks,False,-0.0038,,
+731,6,1.0000,6,True,26, prepend, coer, parsers,False,-0.0081,,
+732,5,1.0000,5,True,26, coerce, newline,-gray,False,0.0004,,
+733,.,0.9661,.,True,19, , =,.,False,-7.0563,,
+734, Let,0.9394, Let,True,24, then, , Again,False,-1.6238,,
+735,'s,0.2227, me,False,never, now, us, again,False,-11.0237,,
+736, compute,0.5161, compute,True,28, validations, impe, calculation,False,17.1583,,
+737, that,0.9734, that,True,25, Calculates, it, this,False,0.3416,,
+738,.,0.9112,.,True,24,"!!,",/disable, instead,False,-1.2372,,
+739, ,0.9565, ,True,27, abolish, abolish, First,False,-0.3154,,
+740,0,0.8989,0,True,26, inconsist, IPs, reperc,False,-0.1100,,
+741,.,1.0000,.,True,27, uptime, dismantle, Alternatively,False,-0.0014,,
+742,8,0.9991,8,True,26, can,doing,isValid,False,-0.0316,,
+743,0,0.7959,0,True,28,times,times, times,False,-0.1534,,
+744, *,0.8140, *,True,27, can, =, means,False,0.1360,,
+745, ,1.0000, ,True,26, prepend, lighten, uptime,False,-0.0066,,
+746,1,1.0000,1,True,26, prepend, militar, Bosnia,False,-0.0091,,
+747,0,0.5926,0,True,27, prepend,irlines, coer,False,-0.5219,,
+748,0,1.0000,0,True,9, waive,0,0,True,0.4560,,
+749, is,0.9043, is,True,25, =, =, =,False,1.2104,,
+750, ,0.9992, ,True,16,什么意思, , ,True,-0.1590,,
+751,8,1.0000,8,True,24, uptime,ques, parsers,False,0.0453,,
+752,0,1.0000,0,True,14, inconsist,0,0,True,0.0008,,
+753,",",0.9900,",",True,22, -,;,;,False,-0.0277,,
+754, and,0.3205, ,False,never, then, but, and,False,0.0175,,
+755, ,0.9999, ,True,23,/or,/or, then,False,-0.6833,,
+756,0,1.0000,0,True,26,（笑," '""'",cake,False,0.7316,,
+757,.,1.0000,.,True,27,-legged, parsers, parsers,False,-0.0172,,
+758,8,1.0000,8,True,24, do,。⏎⏎⏎⏎⏎⏎, FI,False,0.1212,,
+759,0,1.0000,0,True,26,times, dives,times,False,-0.1441,,
+760, *,0.9989, *,True,24, -, (, ×,False,0.0166,,
+761, ,0.9997, ,True,26, prepend, runnable, remaining,False,-0.0209,,
+762,6,1.0000,6,True,26,)?., inconsist,—⏎⏎,False,-0.1293,,
+763,5,0.9579,5,True,24, coerce, =, portraying,False,2.8165,,
+764, is,0.9634, is,True,22, =, =, =,False,0.0439,,
+765,...,0.1991, ,False,never, inconsist,-Ta, ,False,7.7836,,
+766, ,0.3003, ,True,28,ospace,ospace, Let,False,-1.3154,,
+767,0,0.8398,0,True,26,什么呢,什么呢,什么呢,False,-26.6020,,
+768,.,1.0000,.,True,27,-legged,actly, parsers,False,-1.1668,,
+769,8,1.0000,8,True,26, can,unders,Feel,False,-0.8287,,
+770,0,0.9368,0,True,27,eenth,times,times,False,-1.8360,,
+771, *,0.8529, *,True,25, -, =, ×,False,0.5019,,
+772, ,0.9998, ,True,26, prepend, itself,bullet,False,-0.0382,,
+773,6,0.9999,6,True,26, prepend, dismantle,uter,False,-0.8202,,
+774,0,1.0000,0,True,26, coerce, =, =,False,-8.0379,,
+775, is,0.9856, is,True,24, prepend, =, =,False,-1.2683,,
+776, ,1.0000, ,True,21,什么意思,/from, ,False,-2.5223,,
+777,4,1.0000,4,True,26, inconsist, reperc, runnable,False,-0.4197,,
+778,8,1.0000,8,True,26, coerce,ier,0,False,0.0249,,
+779,",",0.9624,",",True,25, inconsist, implode, and,False,-0.4365,,
+780, and,0.9919, and,True,19, inconsist,-China, and,False,-0.3246,,
+781, ,1.0000, ,True,23,/or,/or, then,False,-4.8590,,
+782,0,1.0000,0,True,26, inconsist,（笑,cake,False,7.5253,,
+783,.,1.0000,.,True,26,-legged,-seat, same,False,-0.1766,,
+784,8,1.0000,8,True,26, is,"=?,",Feel,False,-0.2288,,
+785,0,1.0000,0,True,27,eenth, ,times,False,-0.1271,,
+786, *,0.9959, *,True,24, -, (, inconsist,False,0.0781,,
+787, ,0.9046, ,True,28, runnable, runnable, cleanly,False,-0.0525,,
+788,5,1.0000,5,True,26, implode, titular,"=?,",False,1.9984,,
+789, is,0.9999, is,True,23, inconsist, =, inconsist,False,-16.1067,,
+790, ,1.0000, ,True,23, countered, increments, parsers,False,-2.0325,,
+791,4,1.0000,4,True,25, implode,-chan, inconsist,False,-0.0777,,
+792,",",0.8102,",",True,27, prepend, negate, so,False,-3.2486,,
+793, so,0.9992, so,True,15,-legged, increment, so,False,-2.1828,,
+794, ,0.9461, ,True,25,-called,-called, altogether,False,-0.8972,,
+795,4,0.9999,4,True,25, inconsist, adaptor, runnable,False,17.9996,,
+796,8,0.9999,8,True,24, prepend, =, capitalize,False,-1.4850,,
+797, +,0.9992, +,True,19, implode, prepend, +,False,-1.5438,,
+798, ,0.9959, ,True,27, runnable,Going, unfavor,False,-0.0102,,
+799,4,1.0000,4,True,27, uptime, dismantle, same,False,-0.8807,,
+800, is,0.6215, is,True,28, coerce, =, =,False,0.5593,,
+801, ,0.9975, ,True,21, a, parsers, ,False,-0.2159,,
+802,5,1.0000,5,True,26, uptime, parsers, runnable,False,-0.0390,,
+803,2,1.0000,2,True,26, retal, retal, syncing,False,-0.0260,,
+804,.,0.9956,.,True,22, inconsist, unreachable, altogether,False,-4.1494,,
+805, So,0.2892, Then,False,never, inconsist, result, then,False,-2.9069,,
+806,",",0.9719,",",True,26,-called,-called,",",False,-0.3884,,
+807, ,0.6927, ,True,27, , the, total,False,-0.7488,,
+808,8,0.9690,8,True,24, uptime, parsers, runnable,False,0.3439,,
+809,0,0.9998,0,True,26, inconsist, parsers, legis,False,-0.0050,,
+810, +,0.9779, +,True,20, =, =, +,False,27.6753,,
+811, ,0.9994, ,True,20, , =, ,False,-0.0625,,
+812,5,1.0000,5,True,26, dismantle, parsers, parsers,False,-1.7345,,
+813,2,1.0000,2,True,26, =, =, =,False,-1.8614,,
+814, is,0.9746, is,True,24, prepend, neglig, =,False,0.1715,,
+815, ,0.9764, ,True,26, indeed, parsers, again,False,-0.7787,,
+816,1,1.0000,1,True,26, uptime, parsers, runnable,False,-0.0820,,
+817,3,1.0000,3,True,26, coerce, RIP,justify,False,0.0246,,
+818,2,1.0000,2,True,26, evade, retal, retal,False,0.0544,,
+819,.,0.9836,.,True,17, -, \,.,False,-6.2934,,
+820, So,0.1970, Yep,False,never, then, same, same,False,-11.9745,,
+821,",",0.8627,",",True,27,-called,-called, same,False,-0.6565,,
+822, yes,0.1470, that,False,never, , the, again,False,97.6102,,
+823,",",0.9999,",",True,23, unwrap, coer,",",False,0.0269,,
+824, that,0.7030, that,True,26, it, it, same,False,6.8587,,
+825, also,0.3056, also,True,27, gql,-http, same,False,-9.2822,,
+826, comes,0.1590, gives,False,never,😊, esl, result,False,-15.9949,,
+827, out,0.7020, out,True,23, into, out, out,True,0.9082,,
+828, to,0.9998, to,True,24, into, to, same,True,-0.3757,,
+829, $,0.9981, $,True,24,/from, be, ,False,-2.2519,,
+830,1,1.0000,1,True,24, runnable, coerce, runnable,False,-0.0499,,
+831,3,1.0000,3,True,25, empowerment, yab,compan,False,0.2534,,
+832,2,1.0000,2,True,26,(IT,(IT, dismantle,False,-0.0084,,
+833,.,0.9913,.,True,23, -, out, unreachable,False,-0.2366,,
+834,0,0.9767,0,True,27, you, so, so,False,-0.2372,,
+835,0,1.0000,0,True,26,-flat, unreachable,⏎   ⏎,False,-0.0073,,
+836,.⏎⏎,0.5595,.⏎⏎,True,23, sanitize, fauc,所以说,False,6.5412,,
+837,Just,0.1305,So,False,never, uninitialized, `${, so,False,7.2107,,
+838, to,0.9606, to,True,26,-too, fantast, another,False,-9.8681,,
+839, make,0.7296, make,True,26,/from,/from, further,False,-7.7804,,
+840, sure,0.9960, sure,True,19, withd, withd, sure,False,-0.2289,,
+841, I,0.7023, I,True,25, $?, issuer, everything,False,-2.6747,,
+842, didn,0.8223, didn,True,23, inconsist,'ve, correctly,False,-6.9964,,
+843,'t,0.9964,'t,True,21, Validates, inconsist,'t,False,-0.0228,,
+844, make,0.9370, make,True,25, accidentally,其它, anywhere,False,4.9497,,
+845, a,0.5985, a,True,28, offs, invalidate, any,False,4.0038,,
+846, mistake,0.9700, mistake,True,22,irlines,irlines, earlier,False,-0.1637,,
+847, earlier,0.4966, earlier,True,20, inflicted, inconsist, earlier,False,-11.0365,,
+848,:,0.1793,",",False,never, accus, $?, steps,False,3.8655,,
+849, $,0.0822, ,False,never,usterity, there, original,False,-19.9105,,
+850,1,0.9779,1,True,24, CDN, Claus, vigil,False,-0.1499,,
+851,2,0.9817,2,True,25, USD, of, original,False,12.2172,,
+852,0,1.0000,0,True,26, incent, conced, legis,False,-0.0582,,
+853, +,0.6014, +,True,27, You, =, plus,False,-23.2754,,
+854, $,0.9995, $,True,24, you, together, endure,False,0.1332,,
+855,2,1.0000,2,True,26, predomin, &:, ():,False,0.0889,,
+856,0,1.0000,0,True,24, coer, and, filmy,False,-0.0416,,
+857, is,0.5994, is,True,28,PWM, psz, equals,False,-12.4481,,
+858, $,0.7646, $,True,27,otope, indeed, indeed,False,0.6414,,
+859,1,1.0000,1,True,25, predomin, coerce, coerce,False,-0.0331,,
+860,4,1.0000,4,True,24, for, total, total,False,-0.2053,,
+861,0,1.0000,0,True,27,$max,$max,$max,False,-0.0067,,
+862,",",0.8710,",",True,26, -, unconstitutional, plus,False,-1.6159,,
+863, plus,0.8040, plus,True,20, then, and, plus,False,10.0504,,
+864, $,0.8715, $,True,25,1, another, another,False,-5.3443,,
+865,2,0.9975,2,True,26, CDN,要不要,ince,False,-0.5342,,
+866,5,1.0000,5,True,24, coer, Kafka, competit,False,-4.8805,,
+867, utens,0.2558, is,False,never, =, =, equals,False,50.3112,,
+868,ils,0.9997,ils,True,24,-reported, yyyy,als,False,0.0149,,
+869, is,0.8540, is,True,26, playa, coer, total,False,2.4354,,
+870, $,0.8477, $,True,27,olate,-kit, indeed,False,-0.2594,,
+871,1,1.0000,1,True,24, curses, total, total,False,-1.1674,,
+872,6,0.9993,6,True,24, implode, total, total,False,0.5883,,
+873,5,1.0000,5,True,26, coerce,-chan,⏎   ⏎,False,-0.4033,,
+874,.,0.8435,.,True,27, ,.,.,True,-4.6960,,
+875, ,0.7046, ,True,27, you,然后, then,False,18.6781,,
+876,2,0.9982,2,True,26, uptime,中关, waive,False,1.4133,,
+877,0,1.0000,0,True,26, inconsist, unconstitutional, inconsist,False,0.0078,,
+878,%,0.9999,%,True,21, Lisp, unconstitutional,%,False,-0.1715,,
+879, of,0.6308, of,True,28, of, of, of,True,-8.2149,,
+880, $,0.5433, $,True,27, the, the, this,False,-0.2988,,
+881,1,1.0000,1,True,24,ights,.Second, npm,False,-0.0248,,
+882,6,0.9999,6,True,27,'s, just, calculated,False,1.3685,,
+883,5,1.0000,5,True,26," '=',", total,+-+-,False,-0.0037,,
+884, is,0.9970, is,True,19, , =, is,False,0.5361,,
+885, $,0.8878, $,True,27, concede, playa, indeed,False,-0.4158,,
+886,3,1.0000,3,True,25, predomin, coerce, parsers,False,-1.9779,,
+887,3,1.0000,3,True,25, , the, dismantle,False,0.3446,,
+888,",",0.8851,",",True,27,-quarters, dismantle, so,False,8.3664,,
+889, subtract,0.2599, so,False,never, uphold,-kit, so,False,-19.1203,,
+890,ing,0.3986,ing,True,13,ing,ing,ing,True,3.4085,,
+891, that,0.8235, that,True,26, them, them, them,False,3.1296,,
+892, gives,0.8189, gives,True,20, incontro, lighten, gives,False,11.8722,,
+893, $,0.9763, $,True,27, withd, withd, us,False,0.3998,,
+894,1,1.0000,1,True,26, predomin, parsers, parsers,False,0.0902,,
+895,3,0.9998,3,True,25," ""#{",irlines, balance,False,0.3068,,
+896,2,1.0000,2,True,26, retal, retal, withhold,False,0.0683,,
+897,.,0.8954,.,True,18, , result,.,False,-4.7483,,
+898, That,0.1209, So,False,never, you, result, or,False,13.0358,,
+899, seems,0.7761, seems,True,20, gql,-http, seems,False,0.5101,,
+900, right,0.2354, consistent,False,never, abolish, happening, correct,False,4.4489,,
+901,.⏎⏎,0.9521,.⏎⏎,True,19,/left, incor,.⏎⏎,False,20.9849,,
+902,Wait,0.0769,Alternatively,False,never,-quarters, dismantle, Another,False,106.6891,,
+903, a,0.1895,",",False,never, conced, impe, another,False,19.1562,,
+904, second,0.8616, second,True,27, inconsist, risking, thing,False,11.5967,,
+905,",",0.9724,",",True,27, inconsist, privile,",",False,-6.1922,,
+906, hold,0.0725, let,False,never, loaders,irlines, maybe,False,42.4933,,
+907, on,0.9998, on,True,26, conced, conced, fantast,False,-0.7105,,
+908,.,0.7108,.,True,27, $?, incred,!,False,3.0399,,
+909, Is,0.2611, Is,True,26, you, we, maybe,False,30.0357,,
+910, the,0.8218, the,True,25,variably, *(*, there,False,2.0257,,
+911, discount,0.8774, discount,True,25, evade, Diễn, entire,False,24.2884,,
+912, applied,0.9146, applied,True,26,Seeing, legis, applied,False,-4.0760,,
+913, per,0.2491, to,False,never, inconsist, inconsist, individual,False,28.3612,,
+914, item,0.9981, item,True,23, &:, individual, individual,False,5.4146,,
+915, or,0.8988, or,True,17, , individually, or,False,0.9921,,
+916, on,0.7892, on,True,27, other, just, overall,False,3.5105,,
+917, the,0.9999, the,True,26, behalf, behalf, overall,False,0.9292,,
+918, total,0.9272, total,True,25, original, entire, entire,False,-3.8064,,
+919,?,0.9902,?,True,24, , sum, overall,False,3.0297,,
+920, The,0.6757, The,True,25, it, so, sometimes,False,-2.1429,,
+921, problem,0.7735, problem,True,24, only, only, wording,False,-40.1928,,
+922, says,0.9629, says,True,20,",",'s, says,False,-3.6737,,
+923," """,0.4750," """,True,26, angrily, sustaining," """,False,-13.6446,,
+924,everything,0.9975,everything,True,28, the, the, all,False,41.7340,,
+925, was,0.9888, was,True,23,"""..", Unsure, dismantle,False,-0.3806,,
+926, ,1.0000, ,True,25, indiscrim, coer, dismantle,False,-0.1779,,
+927,2,1.0000,2,True,26,所所, conced, reperc,False,-0.0012,,
+928,0,1.0000,0,True,26, conced, dismantle, individually,False,-0.0016,,
+929,%,0.9999,%,True,23, forging, inconsist, queued,False,-0.0256,,
+930, off,1.0000, off,True,23,late, regenerate, canv,False,-0.0304,,
+931,".""",0.3729,",""",False,never, knocks, dismantle, dismantle,False,12.1924,,
+932, So,0.7790, So,True,25, inconsist, meaning, meaning,False,-1.6887,,
+933,",",0.9084,",",True,27,-called,-called, it,False,-1.7763,,
+934, it,0.2289, that,False,never, it, if, it,False,5.7542,,
+935,'s,0.7586,'s,True,26,'ll, only, probably,False,1.3932,,
+936, a,0.5493, a,True,28, a, a, overall,True,4.0932,,
+937, store,0.4444, discount,False,never, inconsist, rather, overall,False,-0.6556,,
+938,wide,0.4999,wide,True,27, inconsist,-wide,-wide,False,-0.8973,,
+939, discount,0.9989, discount,True,22, $?, bbc, or,False,4.0834,,
+940,",",0.8923,",",True,27,真是太," '=',", applied,False,-1.9615,,
+941, so,0.3812, so,True,28, but, meaning, meaning,False,-12.8854,,
+942, it,0.8753, it,True,25,-called,-called, it,False,4.3040,,
+943,'s,0.4391,'s,True,28,'s, just, all,False,1.3072,,
+944, on,0.5371, on,True,28, a, a, overall,False,-17.7433,,
+945, the,0.9996, the,True,25, the, the, entire,True,-0.3608,,
+946, total,0.9737, total,True,24, same, entire, entire,False,-2.8396,,
+947, amount,0.3400,.,False,never, , of, entire,False,-16.8236,,
+948,.,0.8127,.,True,26, of, of, overall,False,-7.5373,,
+949, So,0.8624, So,True,25, inconsist, but, so,False,-1.2005,,
+950,",",0.9475,",",True,27,-called,-called, indeed,False,-0.4383,,
+951, it,0.1463, the,False,never, it, you, it,False,20.9784,,
+952,'s,0.7292,'s,True,26,'ll, just, just,False,0.8774,,
+953, ,0.8089, ,True,27, a, a, indeed,False,7.1588,,
+954,2,0.9999,2,True,26,—⏎⏎,。⏎⏎⏎⏎⏎⏎, dismantle,False,5.3060,,
+955,0,1.0000,0,True,26,-legged, conced, arrog,False,0.0904,,
+956,%,0.9999,%,True,23, clashes, inconsist,的整体,False,0.0596,,
+957, off,0.9953, off,True,24, depr, of, overall,False,6.0296,,
+958, the,0.9461, the,True,26, retal, dismantle, entire,False,0.4004,,
+959, total,0.2849, entire,False,never, entire, entire, entire,True,-5.3458,,
+960, of,0.1623,",",False,never, , incl, rather,False,4.9845,,
+961, all,0.4677, $,False,never, , all, all,False,1.9127,,
+962, items,0.7188, items,True,21,igators, sorts, items,False,-17.7978,,
+963,",",0.2356,.,False,never, , in, together,False,2.0900,,
+964, not,0.5299, not,True,27, which, which, rather,False,-5.5607,,
+965, each,0.5500, each,True,28, the, just, individual,False,3.3433,,
+966, item,0.6408, item,True,26, Leah, individual, individual,False,-1.3334,,
+967, individually,0.8729, individually,True,19, , individually, individually,True,7.2225,,
+968,.,0.9297,.,True,23, Individual, ones,.,False,-2.9914,,
+969, So,0.8819, So,True,25, then, dismantle, therefore,False,-4.2630,,
+970,",",0.9702,",",True,27,-called,-called, our,False,-0.8796,,
+971, my,0.3259, my,True,24, if, you, it,False,-19.1994,,
+972, calculation,0.5491, calculation,True,26, inconsist, dismantle, approach,False,8.8912,,
+973, is,0.6234, is,True,27,-desc, offs, above,False,9.1447,,
+974, correct,0.9917, correct,True,21,otope, dismantle, correct,False,5.0529,,
+975,.⏎⏎,0.3057,.⏎⏎,True,27, neglig, neglig, because,False,-3.2979,,
+976,Alternatively,0.3164,Alternatively,True,28,-quarters, `${, sometimes,False,13.6644,,
+977,",",1.0000,",",True,26,",", another, sometimes,False,0.0501,,
+978, if,0.5213, if,True,27, a, you, if,False,-10.3063,,
+979, it,0.3839, it,True,22, you, you, you,False,21.1996,,
+980, was,0.3660, were,False,28,'s, just, would,False,7.0163,,
+981, ,0.9551, ,True,27, dismantle, a, individual,False,2.5257,,
+982,2,0.9999,2,True,26,—⏎⏎, dismantle, individually,False,10.7983,,
+983,0,1.0000,0,True,26,-, parsers, individually,False,-0.1785,,
+984,%,1.0000,%,True,23,-, inconsist, individually,False,0.0464,,
+985, off,0.9987, off,True,24, off, on, each,False,0.6624,,
+986, each,0.8995, each,True,19, concentrates, dismantle, each,False,-0.6771,,
+987, item,0.8666, item,True,26, undefeated, retal, individually,False,-2.1052,,
+988,",",0.9911,",",True,25, , individually, individually,False,-0.7773,,
+989, we,0.3316, we,True,28, then, instead, would,False,-23.3179,,
+990, would,0.7771, would,True,19,’re, dismantle, would,False,-2.3804,,
+991, have,0.8957, have,True,24,从根本,-kit, individually,False,-5.6379,,
+992, to,0.4545, to,True,28, them,%).⏎⏎, individually,False,3.6044,,
+993, calculate,0.7775, calculate,True,24,A, consider, individually,False,-0.1906,,
+994, ,0.1482, the,False,never,scrição,meld, each,False,-4.2769,,
+995,2,0.9963,2,True,26, inconsist,什么呢, individually,False,1.6112,,
+996,0,1.0000,0,True,26,-legged, parsers, individually,False,0.0590,,
+997,%,1.0000,%,True,23, clashes, inconsist, individually,False,0.1130,,
+998, off,0.8284, off,True,25, out, of, each,False,18.4802,,
+999, each,0.9362, each,True,15, reclaim, dismantle, each,False,0.8568,,
+1000, separately,0.4367, separately,True,28, separately, individually, separately,False,-12.5541,,
+1001, and,0.5367, and,True,23,倒在地, individually, then,False,-6.8100,,
+1002, then,0.9747, then,True,18,/or,/or, then,False,-2.8290,,
+1003, add,0.7849, add,True,24,umber,报道称, sum,False,5.8081,,
+1004, them,0.9536, them,True,14, them, them, them,True,1.0440,,
+1005, up,0.7924, up,True,25, together, together, together,False,1.3313,,
+1006,",",0.7302,",",True,26, ,., but,False,-4.1062,,
+1007, but,0.9389, but,True,15, then, which, but,False,-14.3440,,
+1008, that,0.5603, that,True,25, it, it, this,False,5.5334,,
+1009,'s,0.8562,'s,True,27,麽, parsers, would,False,2.2472,,
+1010, not,0.9810, not,True,19, arrog, done, not,False,-11.4466,,
+1011, what,0.5605, what,True,23, necessarily, necessarily, happening,False,-6.7741,,
+1012, the,0.6170, the,True,28,或多, ******************************************************************************⏎, happening,False,3.1453,,
+1013, problem,0.9743, problem,True,25, syncing, ******************************************************************************⏎, wording,False,0.5612,,
+1014, says,0.6820, says,True,28,-solving,-solving, wording,False,1.9312,,
+1015,.,0.9143,.,True,26, sustaining, nor, nor,False,-5.6799,,
+1016, It,0.6729, It,True,24,nor, unless,而是,False,-0.0975,,
+1017, says,0.8116, says,True,23, just, just, just,False,-3.0981,,
+1018, everything,0.7206, everything,True,24, stag,什么呢, overall,False,-11.2094,,
+1019, was,0.8727, was,True,23, else, else,整体,False,-1.9278,,
+1020, ,1.0000, ,True,26, dismantle, indiscrim, individually,False,-0.8237,,
+1021,2,1.0000,2,True,26,-floor, matrimon, parsers,False,-0.0098,,
+1022,0,1.0000,0,True,25,-floor, matrimon, dismantle,False,-0.0006,,
+1023,%,0.9984,%,True,23,-, inconsist, queued,False,0.0241,,
+1024, off,1.0000, off,True,23,☉, regenerate, generics,False,-0.0272,,
+1025,",",0.9412,",",True,24, knocks, dismantle, overall,False,-3.7295,,
+1026, so,0.7465, so,True,23, but, which, meaning,False,-6.9129,,
+1027, that,0.1487, it,False,never,-called, inconsist, it,False,0.3373,,
+1028,'s,0.2705,'s,True,28,-bo,-http, means,False,-1.7386,,
+1029, a,0.3970, a,True,28, devast, ridic, Diễn,False,-18.0725,,
+1030, discount,0.8298, discount,True,27, inconsist, pretty, overall,False,23.2189,,
+1031, on,0.6992, on,True,27, floated, legis, overall,False,-4.3199,,
+1032, the,0.9990, the,True,26, the, the, entire,True,0.0027,,
+1033, total,0.5316, total,True,24, same, entire, entire,False,-1.0613,,
+1034,.⏎⏎,0.6229,.⏎⏎,True,27, , of, overall,False,-4.0233,,
+1035,Therefore,0.2290,So,False,never, if, `${,Therefore,False,-2.5764,,
+1036,",",1.0000,",",True,21, inconsist, invalidate,",",False,-0.0359,,
+1037, I,0.1592, the,False,never, you, you, the,False,22.0399,,
+1038, think,0.6555, think,True,25, inconsist, coer, should,False,14.5232,,
+1039, $,0.4837, $,True,28,(, it, it,False,-21.2529,,
+1040,1,1.0000,1,True,25, passphrase,irlines, parsers,False,-1.0011,,
+1041,3,0.9996,3,True,25,usterity,irlines, total,False,2.8351,,
+1042,2,1.0000,2,True,26, and, dismantle, dismantle,False,-0.0591,,
+1043,.,0.6785,.,True,27,",", -, is,False,-4.5964,,
+1044,0,0.9999,0,True,26, you, kvm, conclusion,False,-0.1359,,
+1045,0,1.0000,0,True,26,-flat, ((),$max,False,-0.0063,,
+1046, is,0.9934, is,True,19, '%', WebGL, is,False,-1.3918,,
+1047, the,0.9348, the,True,27, indeed, indeed, correct,False,0.5862,,
+1048, correct,0.8983, correct,True,11, coer, correct, correct,True,-5.1099,,
+1049, total,0.7192, total,True,27, answer, answer, answer,False,-47.0044,,
+1050, after,0.3804, after,True,27, , after, after,True,12.3539,,
+1051, the,0.7754, the,True,27, inconsist, slashes, deduct,False,0.8241,,
+1052, discount,0.9626, discount,True,23, initial, *(*, entire,False,1.6642,,
+1053,.⏎⏎,0.8165,.⏎⏎,True,22,Seeing, unus,__;,False,17.9265,,
+1054,Let,0.2018,But,False,never, inconsist, implode,不过,False,-40.3592,,
+1055, me,0.9999, me,True,22, now, phishing, another,False,50.4917,,
+1056, just,0.4549, just,True,25," ""@""", inflict, also,False,-7.6635,,
+1057, rec,0.0514, recap,False,never,oriously, escalate, another,False,-7.8242,,
+1058,ast,0.8017,ast,True,28, ascend,/update, recap,False,23.0529,,
+1059, the,0.7516, the,True,27, validations, disg, everything,False,8.1642,,
+1060, problem,0.7915, problem,True,25, original, entire, entire,False,9.6005,,
+1061, in,0.3711, in,True,27,",",-solving, another,False,-4.4124,,
+1062, another,0.9019, another,True,18, order, arrog, another,False,3.5404,,
+1063, way,0.9969, way,True,14, way, way, way,True,0.7469,,
+1064, to,0.7349, to,True,27, way, incent, to,False,1.3937,,
+1065, confirm,0.1566, verify,False,never,/from,/from, confirm,False,4.7818,,
+1066,.,0.7026,.,True,26,/disable, impe, Alright,False,17.4576,,
+1067, If,0.4090, If,True,26, you, escalate, If,False,-11.7178,,
+1068, she,0.0920, Charlotte,False,never, you, you, you,False,-20.8027,,
+1069, saved,0.2715, saved,True,28,俩,�, originally,False,-0.6352,,
+1070, ,0.9914, ,True,25, inconsist,划算,manda,False,19.0120,,
+1071,2,0.9999,2,True,26, coerce, inconsist, enact,False,1.3855,,
+1072,0,1.0000,0,True,26, coerce, inconsist, parsers,False,0.0825,,
+1073,"%,",0.9525,"%,",True,22, EGL, inconsist, inconsist,False,-6.2208,,
+1074, she,0.4595, she,True,26, then, then, meaning,False,-3.1444,,
+1075, paid,0.6342, paid,True,26, then, actually, actually,False,30.8425,,
+1076, ,0.9999, ,True,25," _______,",什么呢,什么呢,False,-1.4662,,
+1077,8,0.9941,8,True,26,idious,什么呢, enact,False,0.2030,,
+1078,0,1.0000,0,True,26, inconsist, inconsist,0,False,0.0036,,
+1079,%,0.8256,%,True,22, -, of, of,False,0.7402,,
+1080, of,0.9991, of,True,10, of, of, of,True,0.9295,,
+1081, the,0.9930, the,True,25, the, the, the,True,0.5651,,
+1082, original,0.9577, original,True,6, original, original, original,True,8.0522,,
+1083, total,0.4487, total,True,28, , value, total,False,-26.4378,,
+1084,.,0.9187,.,True,19, , ,.,False,-2.4403,,
+1085, So,0.7346, So,True,25, then, then, So,False,-2.1359,,
+1086,",",0.9889,",",True,20,-called,-called,",",False,0.0121,,
+1087, ,0.9199, ,True,26, it, if, if,False,-9.4938,,
+1088,0,0.2738,8,False,never,"=?,", uptime, dialogs,False,-13.0962,,
+1089,.,1.0000,.,True,27, uptime,⏎      ⏎,⏎  ⏎,False,-0.0153,,
+1090,8,1.0000,8,True,25,"=?,",isValid, neat,False,-0.0869,,
+1091,0,0.6009,0,True,28, uptime, dives, ×,False,-0.5767,,
+1092, *,0.8709, *,True,25, (, (, ×,False,-1.1763,,
+1093, ,0.8748, ,True,27, uptime, lighten, original,False,-2.8762,,
+1094,1,1.0000,1,True,26, uptime, dismantle, legis,False,0.8177,,
+1095,6,0.9990,6,True,27, prepend, JSX, uptime,False,-8.7610,,
+1096,5,0.9999,5,True,26, AJAX, total, total,False,0.0541,,
+1097, is,0.2207, =,False,never, , (, =,False,11.4538,,
+1098, ,0.6918, ,True,27,otope, indeed, indeed,False,-8.1950,,
+1099,1,0.9939,1,True,24, uptime, dialogs, parsers,False,-0.5000,,
+1100,3,0.9994,3,True,26, prepend, dialogs,0,False,-0.1459,,
+1101,2,0.9999,2,True,26, evade, distract,-gray,False,0.0972,,
+1102,.,0.7382,.,True,15, -, \,.,False,-1.9777,,
+1103, Yep,0.3844, Yep,True,28, then, result, same,False,-9.2074,,
+1104,",",0.9536,",",True,17, uptime, uptime,",",False,0.0093,,
+1105, that,0.7209, that,True,26, it, it, same,False,-1.0753,,
+1106,'s,0.6139,'s,True,28,-http,-http, again,False,-0.2875,,
+1107, consistent,0.5139, consistent,True,23, devast, impe, same,False,-4.5364,,
+1108,.⏎⏎,0.8310,.⏎⏎,True,21, inconsist, Alright,.⏎⏎,False,-1.7558,,
+1109,Alternatively,0.5033,Alternatively,True,28,-quarters, `${, Another,False,-3.1519,,
+1110,",",0.9997,",",True,20,",",",",",",True,0.0800,,
+1111, if,0.2897, if,True,28, a, you, if,False,-2.7797,,
+1112, I,0.7706, I,True,27, you, you, you,False,-8.3664,,
+1113, think,0.1816, think,True,28, validations, dismantle, dismantle,False,5.6196,,
+1114, about,0.6350, about,True,21,\n, about, about,True,-7.0979,,
+1115, it,0.1547, the,False,never, how, the, the,True,1.9632,,
+1116,",",0.2111, as,False,never,:,",", another,False,-25.5052,,
+1117, ,0.8579, ,True,26, you, you, if,False,-15.5853,,
+1118,1,0.8486,1,True,26, uptime, uptime, evade,False,-8.0023,,
+1119,0,0.9732,0,True,26, can, of, full,False,2.7661,,
+1120,%,0.9988,%,True,22, evade,0, inconsist,False,-14.7307,,
+1121, of,0.9953, of,True,11, dismantle, of, of,True,-6.7012,False,False
+1122, $,0.2678, ,False,never, the, the, everything,False,0.1153,,
+1123,1,1.0000,1,True,24, appropriation,.Second, dojo,False,0.5380,,
+1124,6,0.9998,6,True,27, to, just, quadr,False,-3.2649,,
+1125,5,1.0000,5,True,26, newline, total, Hindered,False,0.0705,,
+1126, is,0.9746, is,True,19, , , is,False,2.8506,,
+1127, $,0.9768, $,True,25, incor, playa, ,False,8.8439,,
+1128,1,1.0000,1,True,26, predomin, coer, parsers,False,0.0131,,
+1129,6,1.0000,6,True,26, coerce,0,0,False,0.0174,,
+1130,.,1.0000,.,True,26, coerce, implode,/extensions,False,-2.2327,,
+1131,5,1.0000,5,True,26,-legged,�, therefore,False,2.0765,,
+1132,0,0.9996,0,True,11, (,0,0,True,-0.0236,,
+1133,",",0.9515,",",True,26, upheld, coer, so,False,3.6683,,
+1134, so,0.9955, so,True,21, then, then, so,False,3.4014,,
+1135, ,0.9941, ,True,27,-called,-called, twice,False,3.0341,,
+1136,2,0.9975,2,True,26, uptime, adaptor, doubled,False,3.0164,,
+1137,0,1.0000,0,True,26,-legged, just, inconsist,False,0.0274,,
+1138,%,0.9999,%,True,26, inconsist, inconsist, would,False,0.0067,,
+1139, is,0.6191, is,True,28, of, of, would,False,5.4699,,
+1140, double,0.3451, $,False,never, part, just, twice,False,-37.0922,,
+1141, that,0.9992, that,True,25, athleticism, the, this,False,-0.2468,,
+1142,",",0.9931,",",True,22, (($, amount,akest,False,2.1898,,
+1143, which,0.7659, which,True,23, but, but,也就是,False,-5.5131,,
+1144, is,0.9947, is,True,22, Kotlin, amount, again,False,0.7606,,
+1145, $,0.9981, $,True,25, the,：<, indeed,False,0.2085,,
+1146,3,1.0000,3,True,26, predomin, coerce, withhold,False,0.1812,,
+1147,3,1.0000,3,True,26, , the, withhold,False,0.0003,,
+1148,.,0.9395,.,True,22, is,., again,True,-0.1013,,
+1149,0,0.6603,0,True,28, it, then, again,False,1.0168,,
+1150,0,1.0000,0,True,26, uptime, recurse, predomin,False,-0.0004,,
+1151,",",0.3688,.,False,never, '&', coerce, again,False,5.5139,,
+1152, subtract,0.0888, so,False,never, dismantle, then, again,False,-11.2772,,
+1153,ing,0.3330,ed,False,never,ing,ed,ing,True,0.7345,,
+1154, that,0.3627, from,False,never, Consum, the, them,False,0.0763,,
+1155, from,0.5816, from,True,27,-http,-http, again,False,3.1565,,
+1156, $,0.8982, $,True,25, the, the, original,False,-5.6106,,
+1157,1,1.0000,1,True,25,agna, base, vigil,False,-0.0427,,
+1158,6,1.0000,6,True,27, extrem,irlines,ABCDEFG,False,-0.1183,,
+1159,5,1.0000,5,True,26,ERP, total,gon,False,-0.0210,,
+1160, gives,0.6437, gives,True,21, , , gives,False,2.3038,,
+1161, $,0.9158, $,True,27, inconsist, us, again,False,1.9591,,
+1162,1,1.0000,1,True,26, uptime, parsers, parsers,False,-0.0212,,
+1163,3,1.0000,3,True,25, coerce,irlines, balance,False,0.2879,,
+1164,2,1.0000,2,True,26, retal, retal, dismantle,False,0.4090,,
+1165,.,0.9043,.,True,22, ,., again,True,1.4030,,
+1166,0,0.7138,0,True,28, you, , again,False,-5.0947,,
+1167,0,0.9999,0,True,26,-flat, revert,⏎   ⏎,False,-0.0060,,
+1168,.,0.5934,.,True,27, '#', incent, again,False,-3.2472,,
+1169, So,0.3441, So,True,27, then, then, again,False,-0.2343,,
+1170,",",0.8925,",",True,26,-called,-called, again,False,-0.1836,,
+1171, all,0.1469, that,False,never, it, the, again,False,0.6604,,
+1172, the,0.2178, methods,False,never, inconsist, sorts, these,False,14.3472,,
+1173, different,0.5623, different,True,28, evade, other, different,False,4.7391,,
+1174, methods,0.4573, ways,False,never,iable, ways, ways,True,-141.0932,,
+1175, point,0.1353, lead,False,never, you, you, result,False,-18.0211,,
+1176, to,0.9507, to,True,26, us, rencontres, same,False,0.1400,,
+1177, the,0.6778, the,True,26, Exped, either, same,False,6.8455,,
+1178, same,0.9967, same,True,18, same, correct, same,False,0.1936,,
+1179, answer,0.5912, answer,True,24, thing, thing, result,False,9.9073,,
+1180,.⏎⏎,0.7751,.⏎⏎,True,19,(AP,compan,.⏎⏎,False,26.8843,,
+1181,So,0.1625,I,False,never, can, `${,Therefore,False,-25.8648,,
+1182,",",0.9939,",",True,20,-called, $?,",",False,-0.1608,,
+1183, I,0.5850, I,True,26, if, if, conclusion,False,15.4013,,
+1184, think,0.4627, think,True,28, can,'ve, conclude,False,7.2642,,
+1185, I,0.5840, I,True,26,(, it, it,False,54.0439,,
+1186,'m,0.4242,'m,True,26, revoke,'ve, $?,False,3.4161,,
+1187, confident,0.9927, confident,True,21, devast, finally, confident,False,-18.2718,,
+1188, that,0.7938, that,True,27, enough, enough, enough,False,-0.9175,,
+1189, the,0.4801, the,True,28,-horizontal, (_),（笑,False,4.7185,,
+1190, total,0.9135, total,True,24, amount, correct, final,False,-50.3229,,
+1191, after,0.4020, after,True,28, amount, amount, amount,False,29.3724,,
+1192, the,0.7765, the,True,27, inconsist, slashes, deduct,False,0.4459,,
+1193, discount,0.5926, discount,True,22, initial, *(*, compel,False,1.0611,,
+1194, is,0.9987, is,True,20,Seeing, is, is,True,0.0559,,
+1195, $,0.9995, $,True,25, indeed, indeed, indeed,False,-12.7115,,
+1196,1,1.0000,1,True,25, predomin, passphrase, npm,False,-0.0317,,
+1197,3,1.0000,3,True,27, coerce,irlines,-MM,False,-0.0960,,
+1198,2,1.0000,2,True,26, after,(IT, coolest,False,-0.0024,,
+1199,.,0.9914,.,True,26,",",-Ta,.⏎⏎,False,-0.1574,,
+1200,0,0.9910,0,True,27, you, militar, just,False,-1.2806,,
+1201,0,1.0000,0,True,26,-flat, passphrase,$max,False,-0.0014,,
+1202,.⏎⏎,0.8513,.⏎⏎,True,18, '%', WebGL,.⏎⏎,False,20.5178,,
+1203,**,0.8706,**,True,22, uninitialized, inconsist, inconsist,False,-19.4427,,
+1204,Final,1.0000,Final,True,21, impe,?):,Final,False,-26.7370,,
+1205, Answer,1.0000, Answer,True,24, inconsist, nostalg, $?,False,-29.8617,,
+1206,**⏎,1.0000,**⏎,True,24,.(*, escalate,-desc,False,-48.2426,,
+1207,The,0.6867,The,True,20, tinder,（笑,The,False,-14.5815,,
+1208, total,1.0000, total,True,22,odore,odore,odore,False,-8.5542,,
+1209, cost,0.9972, cost,True,25, , amount, amount,False,-3.9117,,
+1210, of,0.9999, of,True,25, of, of, of,True,-2.4800,,
+1211, Charlotte,0.9999, Charlotte,True,28, each, the, the,False,1.9073,,
+1212,'s,0.9994,'s,True,7,'s,'s,'s,True,-0.1919,,
+1213, order,1.0000, order,True,23, own, coer, coer,False,0.4543,,
+1214, after,0.8141, after,True,28,captures,bidden, after,False,3.1470,,
+1215, the,0.9998, the,True,26, inconsist, neighb,usterity,False,-0.4976,,
+1216, discount,1.0000, discount,True,22,cams, *(*,usterity,False,-1.9717,,
+1217, is,0.8176, is,True,28, imposition, troch,总而言之,False,1.8833,,
+1218, \,1.0000, \,True,25,(es,(es,boxed,False,36.4778,,
+1219,boxed,1.0000,boxed,True,17, gql,boxed,boxed,True,2.3139,,
+1220,{,1.0000,{,True,25,-hook, 修改,/framework,False,-4.9280,,
+1221,1,1.0000,1,True,26,—⏎⏎,)?.,)?.,False,-0.1206,,
+1222,3,1.0000,3,True,26,usterity,nable,-fill,False,-0.0274,,
+1223,2,1.0000,2,True,27, retal, retal,)?.,False,-0.0099,,
+1224,},0.4398,},True,27, \, \, finalize,False,-7.3983,,
+1225, dollars,0.9999, dollars,True,25,-lined,这两天,.⏎⏎,False,8.2840,,
+1226,.⏎,0.9999,.⏎,True,22, and, \,.⏎⏎,False,-92.5015,,
+1227,</think>,1.0000,</think>,True,24,-lined,-END,####⏎,False,330.4683,,
+1228,⏎⏎,1.0000,⏎⏎,True,23,-columns, nonatomic, sucht,False,3043.7739,,
+1229,Charlotte,0.9963,Charlotte,True,28,-lined,###,The,False,4.3256,,
+1230, went,0.4696, went,True,28,'s,'s,'s,False,21.4404,,
+1231, to,0.8808, to,True,26, into, into, into,False,-178.7520,,
+1232, the,0.9998, the,True,23,ying,熟悉的, reperc,False,-1.0941,,
+1233, kitchen,1.0000, kitchen,True,24,uspended,.⏎⏎⏎⏎⏎⏎⏎⏎⏎⏎⏎⏎, reperc,False,-20.4155,,
+1234, supply,1.0000, supply,True,26,izzie, reperc,soever,False,0.1259,,
+1235, store,1.0000, store,True,24, centrally, CDN, realloc,False,-0.0347,,
+1236, and,0.9996, and,True,22, untranslated,oriously, $?,False,9.2116,,
+1237, bought,0.9913, bought,True,25,/or,/or,/or,False,-5.3214,,
+1238, three,0.6328, three,True,23,"=?,", two, several,False,-77.7679,,
+1239, items,0.9985, items,True,21, , different, items,False,-11.0428,,
+1240,:,0.9999,:,True,8, ,:,:,True,-11.1354,,
+1241, a,0.8453, a,True,23,一个是, namely,"},${",False,22.6069,,
+1242, set,1.0000, set,True,23, inconsist, coer, priced,False,-26.4007,,
+1243, of,1.0000, of,True,15, of, consisting, of,False,-0.0356,,
+1244, pot,0.3773, pots,False,never, , non, consisting,False,40.0131,,
+1245, and,1.0000, and,True,17, cant,/or, and,False,-2.4743,,
+1246, pans,1.0000, pans,True,26,/or,/or,/or,False,-2.7137,,
+1247, for,0.9953, for,True,24, added,/or, unnamed,False,-0.7802,,
+1248, $,1.0000, $,True,25,bidden,bidden,.§,False,-0.9574,,
+1249,1,1.0000,1,True,26,usterity, temporarily,"?,⏎",False,-1.3789,,
+1250,2,1.0000,2,True,26,usterity,irlines,iscal,False,-2.5567,,
+1251,0,1.0000,0,True,27,usterity, stag,"?,⏎",False,-0.3603,,
+1252,.,0.9999,.,True,27,nothing,xffffffff,$max,False,-3.4680,,
+1253,0,1.0000,0,True,26,<h, each,$ar,False,-0.3934,,
+1254,0,1.0000,0,True,26, Herc,aed,$ar,False,-0.0417,,
+1255,",",1.0000,",",True,22,, instantiate,说到这里,False,-0.5289,,
+1256, a,1.0000, a,True,23, implode,usterity, an,False,-2.5415,,
+1257, set,1.0000, set,True,23, inconsist, coer,"?,⏎",False,-0.7508,,
+1258, of,1.0000, of,True,5, of, of, of,True,-0.0184,,
+1259, mixing,1.0000, mixing,True,25, , consisting,irlines,False,-7.0874,,
+1260, bowls,1.0000, bowls,True,26,Two, }:,soever,False,-0.1624,,
+1261, for,1.0000, for,True,23,utes, and,的妻子,False,-0.2102,,
+1262, $,1.0000, $,True,25,bidden,bidden,.${,False,-0.0549,,
+1263,2,1.0000,2,True,26,oriously,-${,"?,⏎",False,-0.1310,,
+1264,0,1.0000,0,True,27,usterity,irlines,换句话,False,-0.1014,,
+1265,.,1.0000,.,True,27, clashes,赛后, ${({,False,-0.0317,,
+1266,0,1.0000,0,True,27,"=?,",-pages, Additionally,False,-0.0084,,
+1267,0,1.0000,0,True,26, Herc, passphrase, parsers,False,-0.0063,,
+1268,",",1.0000,",",True,25, sucht, coer,"=?,",False,-0.6472,,
+1269, and,1.0000, and,True,18, implode, and, and,True,-0.0367,,
+1270, ,0.9998, ,True,27,/or,/or,"=?,",False,-17.2002,,
+1271,5,1.0000,5,True,27, uptime,.${,"=?,",False,-1.7495,,
+1272, separate,0.9568, separate,True,23, uptime, chants, reperc,False,-3.6695,,
+1273, utens,1.0000, utens,True,25, '|', reperc, filmy,False,-1.2223,,
+1274,ils,1.0000,ils,True,25,constitution,ARTH,neath,False,-0.0174,,
+1275, at,0.9987, at,True,24,-switch, incre, each,False,-2.0719,,
+1276, $,1.0000, $,True,25, inconsist,"=?,",.${,False,-0.1780,,
+1277,5,1.0000,5,True,26,oriously,-rise, dojo,False,-0.2289,,
+1278,.,0.9999,.,True,27, ethers, coer,each,False,-0.0583,,
+1279,0,1.0000,0,True,27, implode,-MM,iscal,False,-0.0156,,
+1280,0,1.0000,0,True,27,"!',⏎",)?.,irlines,False,-0.0082,,
+1281, each,1.0000, each,True,18,ffee,oriously, each,False,-0.0918,,
+1282,.,0.9902,.,True,24, ethers, retal,"},${",False,-1.0899,,
+1283, ⏎⏎,0.8328, ⏎⏎,True,23,其中包括,usterity,usterity,False,-105.0640,,
+1284,First,0.9998,First,True,25, after, each,First,False,-50.6529,,
+1285,",",1.0000,",",True,26,-ever,born, *(*,False,-0.4599,,
+1286, we,0.9566, we,True,27,/--, we, we,True,0.2697,,
+1287, calculate,0.9993, calculate,True,18, retal, retal, calculate,False,21.5684,,
+1288, the,1.0000, the,True,21,scrição,scrição, the,False,-0.0210,,
+1289, total,0.7549, total,True,28, amount, amount, total,False,-0.9488,,
+1290, cost,1.0000, cost,True,22, , amount, amount,False,-0.9779,,
+1291, of,0.5920, of,True,28, of, of, of,True,2.8634,,
+1292, the,0.9987, the,True,24, each, each, the,False,-0.5688,,
+1293, utens,0.9993, utens,True,28, entire, entire, entire,False,5.7081,,
+1294,ils,1.0000,ils,True,24,spoken,constitution, alone,False,-0.1480,,
+1295,:⏎,0.9933,:⏎,True,19,enger, amount,:⏎,False,-8.6435,,
+1296,\[,0.9618,\[,True,24,usterity,:⏎⏎,usterity,False,10.4255,,
+1297, ,1.0000, ,True,27, uptime, uptime,nable,False,-4.5301,,
+1298,5,1.0000,5,True,26, '|',).',.${,False,-0.2381,,
+1299, \,1.0000, \,True,26, '&', ×, ×,False,-0.1793,,
+1300,text,0.8807,text,True,26, inconsist,/from,times,False,-17.0406,,
+1301,{,1.0000,{,True,25, neglig, conced, watcher,False,-0.0705,,
+1302, utens,1.0000, utens,True,27, inconsist, coer, reperc,False,-3.1534,,
+1303,ils,1.0000,ils,True,25, already, jane,ites,False,-0.0381,,
+1304,},1.0000,},True,26, sharply, each, ×,False,-0.1280,,
+1305, \,1.0000, \,True,27, '|', =, ×,False,-0.0856,,
+1306,times,1.0000,times,True,25, uptime, evade,每人,False,-0.0962,,
+1307, \$,0.9924, \$,True,24, implode, redirects,)⏎⏎⏎⏎⏎⏎⏎⏎,False,0.6481,,
+1308,5,1.0000,5,True,26, ele, tent,走向,False,-0.1643,,
+1309,.,1.0000,.,True,27, coerce, =, per,False,-3.1125,,
+1310,0,1.0000,0,True,26, implode, implode,换句话,False,-0.0054,,
+1311,0,1.0000,0,True,26, '%', aficion, syncing,False,-0.0016,,
+1312, \,0.9497, \,True,27, '%', each, per,False,-1.2505,,
+1313,text,1.0000,text,True,26, regenerate, regenerate,)⏎⏎⏎⏎⏎⏎⏎⏎,False,-0.2244,,
+1314,{,1.0000,{,True,27, forbid, neglig, stanza,False,-0.2219,,
+1315, each,0.5927, each,True,28, uptime, coer, per,False,14.4712,,
+1316,},1.0000,},True,26, dislikes, retal, =,False,0.0028,,
+1317, =,1.0000, =,True,20, '|',所以他, =,False,-0.0465,,
+1318, \$,0.9859, \$,True,24,-purple,.${,-Sah,False,-0.3182,,
+1319,2,1.0000,2,True,26, ,/String,:;⏎,False,-1.1503,,
+1320,5,1.0000,5,True,26," ""|""",usterity, aficion,False,-0.0734,,
+1321,.,1.0000,.,True,26," ""|""", alphanumeric,$max,False,-0.7208,,
+1322,0,1.0000,0,True,26, implode, incom,$ar,False,-0.0061,,
+1323,0,1.0000,0,True,26, '&', ((),$ar,False,-0.0188,,
+1324, \,1.0000, \,True,26, '&', coerce,-Sah,False,0.7099,,
+1325,]⏎⏎,1.0000,]⏎⏎,True,24,-lined,usterity,)(((,False,0.6895,,
+1326,Next,0.9858,Next,True,24, JSX,然后,Next,False,-0.7147,,
+1327,",",1.0000,",",True,26, caf,-sizing, metall,False,-0.0114,,
+1328, we,1.0000, we,True,21, a, we, we,True,-0.1828,,
+1329, add,0.9225, add,True,25, retal, retal, total,False,-2.6825,,
+1330, the,0.2227, up,False,never,/sub,/sub, together,False,-2.3700,,
+1331, costs,0.5307, costs,True,28, two, amount, other,False,3.8869,,
+1332, of,0.9999, of,True,25,:, of, of,True,-0.3023,,
+1333, all,1.0000, all,True,20, each, various, all,False,7.2073,,
+1334, items,0.9829, items,True,21,igators,igators, items,False,9.6040,,
+1335,:⏎,0.4659,:⏎,True,27, , including, including,False,20.2993,,
+1336,\[,0.9854,\[,True,25,:⏎⏎,呃,).',False,-0.4684,,
+1337, \$,0.9998, \$,True,25, '#',.${,.${,False,-5.4923,,
+1338,1,1.0000,1,True,25, ,igaret,=-=-,False,-0.1742,,
+1339,2,1.0000,2,True,26, coerce, incom," ""$(",False,-0.1524,,
+1340,0,1.0000,0,True,27,usterity, accus, redux,False,-0.0055,,
+1341,.,1.0000,.,True,27, You, +," ""$(",False,-0.7474,,
+1342,0,1.0000,0,True,27, first,-CS,-bars,False,-0.0029,,
+1343,0,1.0000,0,True,26, JSX, regenerate, parsers,False,-0.0012,,
+1344, +,0.8464, +,True,26, '&', '&', neglig,False,-10.1111,,
+1345, \$,1.0000, \$,True,25, uptime, dialogs,"},${",False,-0.2636,,
+1346,2,1.0000,2,True,26,(, &:,-Sah,False,-0.0528,,
+1347,0,1.0000,0,True,27, coerce, incom," $⏎",False,0.2328,,
+1348,.,1.0000,.,True,27, clashes," ""$(", ${({,False,-0.0050,,
+1349,0,1.0000,0,True,27,。www, passphrase,⏎      ⏎,False,-0.0005,,
+1350,0,1.0000,0,True,27, coerce, passphrase, parsers,False,-0.0001,,
+1351, +,1.0000, +,True,23, coerce, neglig,:Add,False,-0.0575,,
+1352, \$,1.0000, \$,True,25, intimidated,Already,"},${",False,-0.2389,,
+1353,2,1.0000,2,True,26, ,uter,-Sah,False,-0.0512,,
+1354,5,1.0000,5,True,26, coer, coer," $⏎",False,-0.0044,,
+1355,.,1.0000,.,True,26, implode,ain, withhold,False,-0.0067,,
+1356,0,1.0000,0,True,27, implode, parsers, total,False,-0.0002,,
+1357,0,1.0000,0,True,26, sucht,-With, parsers,False,-0.0002,,
+1358, =,1.0000, =,True,21, '%',oriously, =,False,-1.2971,,
+1359, \$,1.0000, \$,True,25,(AP,-Sah,.(*,False,-0.0492,,
+1360,1,1.0000,1,True,26, , dialogs, dialogs,False,-0.0280,,
+1361,6,1.0000,6,True,27, coerce, total, coerce,False,2.9986,,
+1362,5,1.0000,5,True,27, coerce,-chan,$max,False,-0.2458,,
+1363,.,1.0000,.,True,26, ,., total,True,-0.0208,,
+1364,0,1.0000,0,True,27, , out,-MM,False,-0.0013,,
+1365,0,1.0000,0,True,26, decorators,自然而,-HT,False,-0.0003,,
+1366, \,1.0000, \,True,26, '&', WebGL,-Sah,False,-0.0115,,
+1367,]⏎⏎,1.0000,]⏎⏎,True,24,-lined,usterity,)?.,False,-0.0440,,
+1368,The,0.6201,The,True,27,-quarters,然后,Next,False,1.9462,,
+1369, clerk,0.9820, clerk,True,28,odore, amount, amount,False,-12.5375,,
+1370, mentioned,0.0926, told,False,never,所以他,'s,'s,False,-23.7761,,
+1371, a,0.9240, a,True,27, earlier, that, that,False,35.1930,,
+1372, ,1.0000, ,True,26, , potentially,irlines,False,-0.4766,,
+1373,2,1.0000,2,True,26, implode, inconsist,scape,False,-0.0403,,
+1374,0,1.0000,0,True,26, inconsist,irlines, XF,False,-0.0134,,
+1375,%,1.0000,%,True,23, inconsist, inconsist, inconsist,False,-0.1532,,
+1376, discount,1.0000, discount,True,22, gauche,zzle," ""$(",False,-0.4231,,
+1377, on,0.9998, on,True,24,-pad, on, applied,True,-16.2252,,
+1378, the,0.9985, the,True,26, the, the, all,True,2.1467,,
+1379, total,0.9820, total,True,27, original, original, entire,False,-7.4038,,
+1380, amount,0.6154, amount,True,9, , amount, amount,True,-3.9788,,
+1381,.,0.9989,.,True,23, of, that,所以他,False,-5.4630,,
+1382, To,0.7542, To,True,23, it, after, To,False,-6.7888,,
+1383, find,0.9995, find,True,23, '=',variably, find,False,-1.3985,,
+1384, the,0.8807, the,True,24, WebGL, the, the,True,11.7612,,
+1385, discount,0.9754, discount,True,27, value, amount, amount,False,-6.0068,,
+1386,:⏎,0.5064,:⏎,True,28, intimidating, legis, amount,False,72.6225,,
+1387,\[,1.0000,\[,True,23,---⏎⏎,:⏎⏎,usterity,False,-0.0622,,
+1388, ,1.0000, ,True,26, '*',)..., neglig,False,-1.5244,,
+1389,2,0.9988,2,True,26, '|',nable, dialogs,False,-5.0766,,
+1390,0,1.0000,0,True,26, WebGL, parsers,⏎   ⏎,False,-0.0045,,
+1391,\,1.0000,\,True,27, inconsist, inconsist, neglig,False,-0.1067,,
+1392,%,1.0000,%,True,23,%X,这一年, unimagin,False,-0.0038,,
+1393, \,1.0000, \,True,27, off, (%), (%),False,-0.6012,,
+1394,text,0.9983,text,True,25, bytecode,/from, of,False,-0.3878,,
+1395,{,1.0000,{,True,27, neglig, conced, predomin,False,-0.0084,,
+1396, of,1.0000, of,True,18, runnable, runnable, of,False,2.5101,,
+1397, },0.9995, },True,24,nah, the,nable,False,-0.1955,,
+1398, \$,1.0000, \$,True,25,要不然,nable,nable,False,-0.0413,,
+1399,1,1.0000,1,True,26,(, OSS,=-=-,False,-0.0064,,
+1400,6,1.0000,6,True,27, prepend, to, calculated,False,-0.0120,,
+1401,5,1.0000,5,True,26, implode, AJAX,-Sah,False,-0.0011,,
+1402,.,1.0000,.,True,26, , ,-Sah,False,-0.2350,,
+1403,0,1.0000,0,True,26, ⏎⏎, to, either,False,-0.0005,,
+1404,0,1.0000,0,True,26, '&', parsers, parsers,False,-0.0004,,
+1405, =,1.0000, =,True,19, '&', '&', =,False,-0.8968,,
+1406, ,1.0000, ,True,26, implode,-Sah,-Sah,False,-1.5847,,
+1407,0,1.0000,0,True,26, implode,nable, distract,False,-0.0053,,
+1408,.,1.0000,.,True,27, implode, parsers,kits,False,-0.0003,,
+1409,2,1.0000,2,True,26,xffffffff,umberland, halt,False,-0.0059,,
+1410,0,1.0000,0,True,26,---⏎⏎,hood,/Foundation,False,-0.0276,,
+1411, \,1.0000, \,True,27, can,USB, ×,False,-0.0019,,
+1412,times,1.0000,times,True,22,所以他, getter,)⏎⏎⏎⏎⏎⏎⏎⏎,False,-0.0682,,
+1413, \$,0.8808, \$,True,25,AXB, ${({, syncing,False,-0.1783,,
+1414,1,1.0000,1,True,25, ,/String,=-=-,False,-0.0002,,
+1415,6,1.0000,6,True,27, implode,✕, Alternatively,False,-0.0012,,
+1416,5,1.0000,5,True,26, implode, newline,-Sah,False,-0.0003,,
+1417,.,1.0000,.,True,27, , , =,False,-0.3565,,
+1418,0,1.0000,0,True,27, , amount, amount,False,-0.0003,,
+1419,0,1.0000,0,True,26, implode,)?., panor,False,-0.0003,,
+1420, =,1.0000, =,True,21, '%', runnable, =,False,-0.5370,,
+1421, \$,1.0000, \$,True,24, retal,-Sah,-Sah,False,1.1946,,
+1422,3,1.0000,3,True,26, , , dialogs,False,-0.0363,,
+1423,3,1.0000,3,True,26,-quarters, the, withhold,False,0.0647,,
+1424,.,1.0000,.,True,26,-quarters,Clause,:this,False,-0.0207,,
+1425,0,1.0000,0,True,26, in,:this,:this,False,-0.0090,,
+1426,0,1.0000,0,True,26, can, SPD,重要原因,False,-0.0033,,
+1427, \,1.0000, \,True,27, '&', protobuf,)?.,False,-0.0009,,
+1428,]⏎⏎,1.0000,]⏎⏎,True,24,-lined, PowerShell,irlines,False,-0.0840,,
+1429,Sub,0.9638,Sub,True,27, retal, retal,于是,False,9.5915,,
+1430,tract,0.9999,tract,True,27,ing,ing,sequently,False,-0.0164,,
+1431,ing,0.9820,ing,True,1,ing,ing,ing,True,11.0741,,
+1432, the,0.9924, the,True,7, the, the, the,True,-0.5154,,
+1433, discount,1.0000, discount,True,24, entire, actual,usterity,False,-0.3203,,
+1434, from,1.0000, from,True,24, , amount, onto,False,-0.3086,,
+1435, the,1.0000, the,True,6, the, the, the,True,-0.0019,,
+1436, total,0.8176, total,True,26, original, original, original,False,-3.8673,,
+1437, amount,0.9441, amount,True,21, , original, amount,False,-8.2559,,
+1438,:⏎,0.8519,:⏎,True,17,(, in,:⏎,False,43.1028,,
+1439,\[,1.0000,\[,True,23,"=?,",▶," ""()",False,-0.0086,,
+1440, \$,1.0000, \$,True,24, passphrase, parsers,.${,False,-0.2588,,
+1441,1,1.0000,1,True,25, , USD, dialogs,False,-0.0004,,
+1442,6,1.0000,6,True,27, dismantle, parsers,justify,False,-0.0014,,
+1443,5,1.0000,5,True,26, coerce, AJAX,-China,False,-0.0008,,
+1444,.,1.0000,.,True,26, , , \,False,-0.0073,,
+1445,0,1.0000,0,True,27, ,-kit, final,False,-0.0001,,
+1446,0,1.0000,0,True,27, '&', parsers, alternatively,False,-0.0001,,
+1447, -,1.0000, -,True,25, '&', npm, slashes,False,-0.0402,,
+1448, \$,1.0000, \$,True,25, decorators, npm, dismantle,False,-0.0281,,
+1449,3,1.0000,3,True,26,(, USD, enact,False,-0.0035,,
+1450,3,1.0000,3,True,26, ,-quarters, incon,False,-0.0006,,
+1451,.,1.0000,.,True,27, ,-quarters, dismantle,False,-0.0006,,
+1452,0,1.0000,0,True,28,-quarters,bash, alternative,False,-0.0004,,
+1453,0,1.0000,0,True,27, can, XF, alternatively,False,-0.0001,,
+1454, =,1.0000, =,True,21, '%',/disable, =,False,-0.0035,,
+1455, \$,1.0000, \$,True,25, retal,-chan,)⏎⏎⏎⏎⏎⏎⏎⏎,False,-0.0885,,
+1456,1,1.0000,1,True,26, , , coerce,False,-0.0046,,
+1457,3,1.0000,3,True,26, coerce,-boy,justify,False,-0.0031,,
+1458,2,1.0000,2,True,26,-quarters,-chan,-kit,False,0.0118,,
+1459,.,1.0000,.,True,27, -, ',][],False,-0.0039,,
+1460,0,1.0000,0,True,26, can,-DD,▢,False,-0.0023,,
+1461,0,1.0000,0,True,27,ryo,-ST,⏎   ⏎,False,-0.0005,,
+1462, \,1.0000, \,True,27, '&', WebGL, Alternatively,False,-0.0034,,
+1463,]⏎⏎,1.0000,]⏎⏎,True,24, URLs,)?.,要不然,False,-0.0200,,
+1464,Thus,0.8972,Thus,True,27, JSX,由此可见, Therefore,False,19.7678,,
+1465,",",1.0000,",",True,25,forth,forth,/from,False,-0.0137,,
+1466, the,1.0000, the,True,8, a, the, the,True,8.5673,,
+1467, total,1.0000, total,True,22, original, final, final,False,-19.7994,,
+1468, cost,1.0000, cost,True,25, , amount, amount,False,-13.4646,,
+1469, of,0.9999, of,True,6, of, of, of,True,-5.3591,,
+1470, Charlotte,0.9992, Charlotte,True,28, the, the, the,False,-7.9839,,
+1471,'s,1.0000,'s,True,6,'s,'s,'s,True,-0.4845,,
+1472, order,1.0000, order,True,24, , chosen, altogether,False,-0.4331,,
+1473, after,1.0000, after,True,20,-desc, was, after,False,-1.7024,,
+1474, the,1.0000, the,True,23, inconsist, slashes, *(*,False,-0.6347,,
+1475, discount,1.0000, discount,True,23, original, *(*, *(*,False,-1.4437,,
+1476, is,1.0000, is,True,21, imposition, applied, is,False,-0.4025,,
+1477,:⏎,0.4996,:⏎,True,21, indeed,-chan,:⏎,False,-5.8249,,
+1478,\,0.8808,\,True,23," ""()",-END," ""()",False,-4.8695,,
+1479,[⏎,0.9994,[⏎,True,24,“(,-END,[⏎,False,-10.3154,,
+1480,\,1.0000,\,True,26, prepend, retal,boxed,False,-0.0355,,
+1481,boxed,1.0000,boxed,True,19,-route,"=?,",boxed,False,-0.0035,,
+1482,{,1.0000,{,True,25,}$/,/framework,irlines,False,-8.0143,,
+1483,1,1.0000,1,True,26,—⏎⏎,-office,irlines,False,-0.0949,,
+1484,3,1.0000,3,True,27, WebGL, implode, sidewalks,False,-0.0088,,
+1485,2,1.0000,2,True,26, retal, retal,-chan,False,-0.0021,,
+1486,}⏎,0.9999,}⏎,True,23, \, \,-Sah,False,-1.4907,,
+1487,\,1.0000,\,True,25," ""|""", WebGL,-posts,False,0.0014,,
+1488,],1.0000,],True,26,-HT,-posts,-posts,False,32.8604,,

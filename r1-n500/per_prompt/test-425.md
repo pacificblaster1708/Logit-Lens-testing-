@@ -210,3 +210,9 @@ rd atoi per parseInt then-called each retal the own enums now now什么呢什么
 | 64 | `… that her own feeders attract more birds` | `.` | ` than` | 27 | 0.55 |
 | 65 | `…that her own feeders attract more birds.` | ` Specifically` | `sexual` | 25 | 0.96 |
 | 66 | `…feeders attract more birds. Specifically` | `,` | ` $?` | 19 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1867 | ` However` → ` L` | 0.71 | `150` | no | no |

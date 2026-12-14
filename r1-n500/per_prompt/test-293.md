@@ -269,3 +269,12 @@ __;'s no.${ conced unreachable regenerate matrimon inconsist/from matrimon lég�
 | 61 | `…d Tony has twice as many points as Mike.` | ` Then` | ` then` | 25 | 0.98 |
 | 62 | `…y has twice as many points as Mike. Then` | `,` | `⏎  ⏎` | 27 | 0.99 |
 | 63 | `… has twice as many points as Mike. Then,` | ` in` | `⏎  ⏎` | 23 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 454 | `,` → ` Tony` | 0.79 | `83` | no | no |
+| 662 | `⏎⏎` → `.⏎⏎` | 0.79 | `83` | no | no |
+| 983 | ` of` → ` after` | 0.04 | `83` | no | no |
+| 1356 | `␣` → `3` | 0.93 | `83` | no | no |

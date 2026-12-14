@@ -268,3 +268,10 @@ ERP's a preval0 neglig coer incent craftsmanship's a dismantle dismantle dismant
 | 64 | `…mething, say J, then Andrea would have J` | ` plus` | ` dismantle` | 19 | 0.56 |
 | 65 | `…ng, say J, then Andrea would have J plus` | `␣` | ` another` | 26 | 1.00 |
 | 66 | `…g, say J, then Andrea would have J plus ` | `8` | ` dismantle` | 27 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 935 | ` of` → `_of` | 0.11 | `168` | no | no |
+| 1056 | ` of` → `_of` | 0.04 | `168` | no | no |

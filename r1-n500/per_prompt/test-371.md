@@ -328,3 +328,10 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 67 | `…et's summarize the information given:⏎⏎-` | ` On` | ` **` | 27 | 0.88 |
 | 68 | `…s summarize the information given:⏎⏎- On` | ` Friday` | `可以更好` | 28 | 1.00 |
 | 69 | `…rize the information given:⏎⏎- On Friday` | `,` | ` retal` | 25 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 576 | ` way` → ` angle` | 0.36 | `50` | no | no |
+| 2186 | ` the` → ` end` | 0.21 | `50` | no | no |

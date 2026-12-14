@@ -418,3 +418,13 @@ ting redirection = setters exemptions the valuelier of then:
 | 59 | `…rice of the book was before the discount` | ` was` | ` sucht` | never | 0.24 |
 | 60 | `… of the book was before the discount was` | ` applied` | ` $?` | 22 | 1.00 |
 | 61 | `…book was before the discount was applied` | `.` | ` inconsist` | 25 | 0.85 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 8 | ` book` → ` best` | 0.86 | `26` | no | no |
+| 1221 | ` divided` → ` /` | 0.68 | `26` | no | no |
+| 1257 | `␣` → `7` | 0.50 | `26.00` | no | no |
+| 2536 | ` bought` → ` purchased` | 0.89 | `26.00` | no | no |
+| 2539 | `'s` → `’s` | 0.25 | `26.00` | no | no |

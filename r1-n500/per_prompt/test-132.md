@@ -253,3 +253,9 @@ nable = = -kitst retalbredModskits retal-bars parsers coerce JVM therefore retal
 | 65 | `… took and then multiply by 6 tickets per` | ` ride` | ` annum` | 24 | 1.00 |
 | 66 | `… and then multiply by 6 tickets per ride` | `.⏎⏎` | `-Men` | 26 | 0.50 |
 | 67 | `…d then multiply by 6 tickets per ride.⏎⏎` | `First` | ` inconsist` | 25 | 0.49 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 403 | ` each` → `␣` | 0.54 | `60` | no | no |

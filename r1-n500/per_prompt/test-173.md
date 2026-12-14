@@ -200,3 +200,10 @@ stringstream dismantle-Sahkits setters total-Sah.${ imploderd shaders;=?,-kit-ch
 | 66 | `… than the minimum on each of these debts` | `.` | ` amount` | 27 | 0.90 |
 | 67 | `…than the minimum on each of these debts.` | ` The` | ` inconsist` | 26 | 0.76 |
 | 68 | `… the minimum on each of these debts. The` | ` question` | ` total` | 22 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1070 | ` debts` → ` three` | 0.96 | `18000` | no | no |
+| 1119 | `:` → ` monthly` | 0.57 | `18000` | no | no |

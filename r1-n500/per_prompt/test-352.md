@@ -152,3 +152,10 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 61 | `…ved.⏎⏎Hmm, okay. Let me break this down.` | ` First` | ` First` | never | 0.20 |
 | 62 | `…Hmm, okay. Let me break this down. First` | `,` | `swith` | 27 | 0.98 |
 | 63 | `…mm, okay. Let me break this down. First,` | ` she` | ` you` | 23 | 0.49 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 428 | ` equation` → ` above` | 0.32 | `21` | no | no |
+| 456 | ` =` → ` -` | 0.39 | `21` | no | no |

@@ -174,3 +174,10 @@ x WebGL entire retal/from什么呢 total retal, then-called each retal's own reg
 | 65 | `…w many pairs of shoes John is buying. He` | ` has` | `/her` | 21 | 0.95 |
 | 66 | `…ny pairs of shoes John is buying. He has` | `␣` | ` actually` | 27 | 1.00 |
 | 67 | `…y pairs of shoes John is buying. He has ` | `3` | ` reperc` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 251 | ` be` → ` just` | 0.04 | `360` | no | no |
+| 771 | `:⏎⏎` → `.⏎⏎` | 0.25 | `360` | no | no |

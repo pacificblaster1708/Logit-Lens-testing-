@@ -187,3 +187,11 @@ irlines  each recre-kit the=?, reperc inev-chan légère -kit retalcatch אש א
 | 63 | `…lk. So, I need to figure out how much of` | ` each` | ` the` | 20 | 1.00 |
 | 64 | `…o, I need to figure out how much of each` | ` ingredient` | ` kind` | 28 | 0.60 |
 | 65 | `…o figure out how much of each ingredient` | ` he` | ` needed` | 25 | 0.53 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 5 | `.` → ` here` | 0.96 | `4` | no | no |
+| 60 | ` how` → ` what` | 0.04 | `4` | no | no |
+| 843 | ` of` → `of` | 0.46 | `4` | no | no |

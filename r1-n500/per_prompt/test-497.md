@@ -248,3 +248,12 @@ gable upfront dismantle retalkits retal retal be't by a ast implode1 implodea  e
 | 61 | `…the afternoon. He does this for 14 days.` | ` Each` | `alted` | never | 0.20 |
 | 62 | `…fternoon. He does this for 14 days. Each` | ` morning` | ` retal` | 24 | 1.00 |
 | 63 | `. He does this for 14 days. Each morning` | ` ride` | ` Gets` | 27 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 211 | `6` → ` (` | 0.89 | `112` | no | no |
+| 255 | ` the` → ` his` | 0.93 | `112` | no | no |
+| 570 | `.⏎⏎` → `.` | 0.79 | `112` | no | no |
+| 786 | `.` → `.⏎⏎` | 0.79 | `112` | no | no |

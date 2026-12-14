@@ -419,3 +419,11 @@ nable =ness = and and together/or are are playanableComputed always coer and IPs
 | 59 | ` Then, 20% are unripe, 2` | ` are` | ` coer` | 23 | 1.00 |
 | 60 | `, 20% are unripe, 2 are` | ` sour` | ` Diễn` | 25 | 1.00 |
 | 61 | ` 20% are unripe, 2 are sour` | `,` | ` and` | 22 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1117 | `5` → `0` | 0.93 | `17` | no | no |
+| 2768 | `␣` → `:⏎⏎` | 0.96 | `17` | no | no |
+| 3008 | ` then` → ` and` | 0.18 | `17` | no | no |

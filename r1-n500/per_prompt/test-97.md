@@ -222,3 +222,13 @@ nable-CSnable-AA neglignable = = =nablekits WebGL "$( coer coer retal CDN apost 
 | 58 | `…ter cooking, it becomes 8 ounces? Let me` | ` verify` | ` see` | never | 0.09 |
 | 59 | `…king, it becomes 8 ounces? Let me verify` | ` that` | ` this` | 25 | 0.92 |
 | 60 | `… it becomes 8 ounces? Let me verify that` | `.⏎⏎` | ` 页面` | never | 0.17 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 108 | ` and` → ` which` | 0.96 | `12` | no | no |
+| 642 | ` tomatoes` → ` of` | 1.00 | `12` | no | no |
+| 1173 | ` of` → ` would` | 0.18 | `12` | no | no |
+| 1310 | `,` → ` yeah` | 0.71 | `12` | no | no |
+| 1635 | ` of` → `_of` | 0.18 | `12` | no | no |

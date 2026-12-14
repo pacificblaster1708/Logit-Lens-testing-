@@ -189,3 +189,10 @@ gnore:
 | 58 | ` he loses 8 water type cards and buys 14` | ` grass` | `.(*` | 28 | 0.86 |
 | 59 | `…ses 8 water type cards and buys 14 grass` | ` type` | ` predomin` | 26 | 1.00 |
 | 60 | `… water type cards and buys 14 grass type` | ` cards` | `lings` | 26 | 0.95 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 291 | `␣` → `1` | 0.54 | `33` | no | no |
+| 1141 | `:⏎⏎` → `:⏎` | 0.50 | `33` | no | no |

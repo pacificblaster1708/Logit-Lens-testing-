@@ -203,3 +203,12 @@ nable is.${)?. withhold runnable/OR \所以他 then intouting into into into/rem
 | 59 | `. And we know that Seattle has 20 sheep.` | ` Hmm` | ` zipcode` | 28 | 0.93 |
 | 60 | `…d we know that Seattle has 20 sheep. Hmm` | `,` | ` impe` | 21 | 1.00 |
 | 61 | ` we know that Seattle has 20 sheep. Hmm,` | ` okay` | ` this` | 28 | 0.83 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 126 | ` Seattle` → ` the` | 1.00 | `260` | no | no |
+| 169 | ` the` → ` Seattle` | 0.21 | `260` | no | no |
+| 700 | `.` → `.⏎⏎` | 0.54 | `260` | no | no |
+| 943 | ` \` → ` \\` | 0.96 | `260` | no | no |

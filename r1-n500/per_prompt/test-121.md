@@ -139,3 +139,10 @@ x inconsist/or dismantle dismantle, but dismantle being just-ar we firmly what i
 | 60 | `…ght 5 apples and 8 oranges. Kael brought` | ` twice` | ` two` | 22 | 1.00 |
 | 61 | `…apples and 8 oranges. Kael brought twice` | ` the` | `-thirds` | 20 | 1.00 |
 | 64 | `…ranges. Kael brought twice the amount of` | ` apples` | `...` | 24 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 63 | ` of` → `of` | 0.46 | `27` | no | no |
+| 445 | ` sure` → ` absolutely` | 0.21 | `27` | no | no |

@@ -204,3 +204,10 @@ nothing implode-stars number =/is playax per retal retal retal adaptornablest
 | 64 | ` Dr. Wertz's school. If there are 6` | `0` | ` neglig` | 26 | 1.00 |
 | 65 | `. Wertz's school. If there are 60` | ` girls` | ` CCTV` | 23 | 1.00 |
 | 66 | ` Wertz's school. If there are 60 girls` | ` and` | ` retal` | 22 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 171 | `5` → `1` | 0.93 | `36` | no | no |
+| 788 | ` of` → `_of` | 0.18 | `36` | no | no |

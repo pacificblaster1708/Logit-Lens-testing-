@@ -168,3 +168,11 @@ irlines incons each each just(Have-http reim filmynablex total️ dismantle=?, p
 | 61 | `…, let's break down the customers she had` | `.` | ` $?` | 27 | 0.58 |
 | 62 | `… let's break down the customers she had.` | ` On` | ` each` | 26 | 0.72 |
 | 63 | `…t's break down the customers she had. On` | ` the` | `anmar` | 25 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 44 | ` how` → ` her` | 0.11 | `5` | no | no |
+| 224 | `.` → ` to` | 0.75 | `5` | no | no |
+| 479 | ` then` → ` adding` | 0.79 | `5` | no | no |

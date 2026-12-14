@@ -239,3 +239,10 @@ gnore follows:
 | 64 | `…y, let me try to figure this out step by` | ` step` | ` total` | 25 | 1.00 |
 | 65 | `…t me try to figure this out step by step` | `.⏎⏎` | ` steps` | 16 | 0.96 |
 | 67 | `… to figure this out step by step.⏎⏎First` | `,` | `swith` | 28 | 0.73 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 18 | ` be` → ` distribute` | 0.75 | `120` | no | no |
+| 1076 | `␣` → ` simplified` | 0.46 | `120` | no | no |

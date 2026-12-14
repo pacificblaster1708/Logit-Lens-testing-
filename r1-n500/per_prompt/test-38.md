@@ -313,3 +313,13 @@ nableusterity retal)
 | 62 | `…e runs for 3 hours, and on the other two` | ` days` | `-thirds` | 22 | 1.00 |
 | 63 | `…s for 3 hours, and on the other two days` | `,` | ` implode` | 24 | 1.00 |
 | 64 | ` for 3 hours, and on the other two days,` | ` he` | ` they` | 21 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 364 | ` average` → ` overall` | 0.54 | `10` | no | no |
+| 763 | ` distance` → ` miles` | 0.86 | `10` | no | no |
+| 885 | ` =` → `=` | 0.25 | `10` | no | no |
+| 1466 | ` at` → ` each` | 0.54 | `10` | no | no |
+| 1477 | ` per` → `_per` | 0.39 | `10` | no | no |

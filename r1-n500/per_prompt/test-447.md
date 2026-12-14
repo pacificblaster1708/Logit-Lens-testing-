@@ -239,3 +239,9 @@ nable WebGL clear + UUID stag evade equal =-chan-CS retalbred retal (${ the's in
 | 59 | `. He scores 26 points. Then Marcy,` | ` who` | `<script` | 21 | 1.00 |
 | 60 | ` He scores 26 points. Then Marcy, who` | ` has` | ` coer` | 23 | 1.00 |
 | 61 | ` scores 26 points. Then Marcy, who has` | `␣` | ` already` | 23 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 705 | `3` → `2` | 0.86 | `5` | no | no |

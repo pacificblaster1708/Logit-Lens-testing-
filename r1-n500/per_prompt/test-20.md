@@ -258,3 +258,9 @@ nable（笑 retal coerce parsers parsers AJAX-Sah parsers WebGL retalirlines con
 | 63 | `…, I spill one liter of the orange drink.` | ` The` | `=?,` | 28 | 0.44 |
 | 64 | `…spill one liter of the orange drink. The` | ` question` | ` following` | 22 | 1.00 |
 | 65 | `… liter of the orange drink. The question` | ` is` | `naires` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 864 | `␣` → `6` | 0.11 | `15` | no | no |

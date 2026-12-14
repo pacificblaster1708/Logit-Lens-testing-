@@ -163,3 +163,10 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 71 | `…of the Scottish unicorns are female. How` | ` many` | `"math` | 23 | 1.00 |
 | 72 | `…e Scottish unicorns are female. How many` | ` female` | `的妻子` | 23 | 1.00 |
 | 73 | `…ish unicorns are female. How many female` | ` Scottish` | ` conced` | 25 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 143 | ` of` → ` multiplied` | 0.14 | `6` | no | no |
+| 877 | `␣` → ` \` | 0.93 | `6` | no | no |

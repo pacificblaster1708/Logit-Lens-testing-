@@ -187,3 +187,10 @@ nablenable × restrainusterity implode incom unreachable-Sah implode dialogs coe
 | 60 | `…k step by step.⏎⏎First, let's understand` | ` the` | ` panor` | 28 | 0.62 |
 | 61 | `…ep by step.⏎⏎First, let's understand the` | ` problem` | ` situation` | 22 | 0.63 |
 | 62 | `…ep.⏎⏎First, let's understand the problem` | `.` | `:` | 20 | 0.99 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 342 | ` get` → ` find` | 0.71 | `56` | no | no |
+| 872 | `6` → `5` | 0.93 | `56` | no | no |

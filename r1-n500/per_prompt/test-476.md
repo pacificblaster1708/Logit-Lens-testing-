@@ -135,3 +135,10 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 63 | `…he total amount she spent divided by the` | ` price` | ` number` | never | 0.29 |
 | 64 | `…al amount she spent divided by the price` | ` per` | `AXB` | 17 | 0.99 |
 | 65 | `…mount she spent divided by the price per` | ` book` | `AXB` | 24 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 46 | ` then` → ` and` | 0.18 | `5` | no | no |
+| 509 | ` number` → `number` | 0.39 | `5` | no | no |

@@ -309,3 +309,12 @@ st '>' is then then another another rest-last,=?, increment againplace of whichI
 | 63 | `…e next day, which is the second day, she` | ` counts` | ` increment` | 24 | 1.00 |
 | 64 | `…day, which is the second day, she counts` | `␣` | ` again` | 26 | 1.00 |
 | 65 | `…ay, which is the second day, she counts ` | `5` | `-chan` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 107 | ` that` → ` this` | 0.89 | `250` | no | no |
+| 192 | ` of` → ` by` | 0.04 | `250` | no | no |
+| 986 | ` day` → ` the` | 0.86 | `250` | no | no |
+| 1507 | `␣` → `1` | 0.57 | `250` | no | no |

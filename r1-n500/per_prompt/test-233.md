@@ -199,3 +199,9 @@ zones dismantle parsers retal retal coer this $?什么呢 dismantle parsersiles 
 | 62 | `…heir dinner. How many penguins are still` | ` left` | ` predomin` | 23 | 1.00 |
 | 63 | `…dinner. How many penguins are still left` | ` sun` | `meal` | 25 | 1.00 |
 | 64 | `…er. How many penguins are still left sun` | `b` | ` recurse` | 23 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 34 | ` of` → ` jump` | 0.11 | `12` | no | no |

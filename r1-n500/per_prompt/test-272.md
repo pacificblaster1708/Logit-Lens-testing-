@@ -368,3 +368,10 @@ breaker
 | 60 | `0, laundry at $9.45, and a` | ` package` | ` coer` | 24 | 1.00 |
 | 61 | `, laundry at $9.45, and a package` | ` of` | ` reperc` | 18 | 1.00 |
 | 62 | ` laundry at $9.45, and a package of` | ` pasta` | ` reperc` | 24 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1056 | `ing` → ` each` | 0.07 | `5` | no | no |
+| 1789 | ` than` → `.⏎⏎` | 0.04 | `5` | no | no |

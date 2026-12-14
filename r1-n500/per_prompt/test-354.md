@@ -182,3 +182,10 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 60 | `… far and how much more she needs.⏎⏎First` | `,` | `swith` | 27 | 0.94 |
 | 61 | `…far and how much more she needs.⏎⏎First,` | ` she` | ` you` | 28 | 0.37 |
 | 62 | `…and how much more she needs.⏎⏎First, she` | ` has` | ` can` | 25 | 0.69 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 259 | ` earns` → ` works` | 0.79 | `45` | no | no |
+| 448 | `'ll` → ` has` | 0.96 | `45` | no | no |

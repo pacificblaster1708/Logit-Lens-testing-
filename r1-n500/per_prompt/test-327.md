@@ -285,3 +285,9 @@ nable neglig/rem-CS incom neglig-chan-bars légère ' implode devs)?.-kit "() af
 | 64 | `… out.⏎⏎First, the problem says Oscar has` | `␣` | ` a` | 26 | 1.00 |
 | 65 | `…out.⏎⏎First, the problem says Oscar has ` | `2` | `--,` | 27 | 1.00 |
 | 66 | `…ut.⏎⏎First, the problem says Oscar has 2` | `4` | ` inconsist` | 25 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 846 | `boxed` → `(\` | 0.61 | `31` | no | no |

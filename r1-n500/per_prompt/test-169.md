@@ -308,3 +308,10 @@ breaker WebGL neglig +� coer shaders per dismantle-quarterkitsbies rooft evade
 | 60 | `, so does that mean he walks 20 miles on` | ` weekdays` | ` the` | 23 | 1.00 |
 | 61 | `… that mean he walks 20 miles on weekdays` | ` and` | `-exclusive` | 20 | 1.00 |
 | 62 | `…t mean he walks 20 miles on weekdays and` | `␣` | `/or` | 27 | 0.98 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1013 | ` this` → ` the` | 0.57 | `120` | no | no |
+| 1858 | ` same` → ` conclusion` | 0.18 | `120` | no | no |

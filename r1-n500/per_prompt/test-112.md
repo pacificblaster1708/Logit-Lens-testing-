@@ -215,3 +215,14 @@ To inconsist dismantle-called inconsist $? problem, sonst how coer inconsiststan
 | 62 | `…day, given that it's cleaned three times` | ` per` | ` each` | 21 | 1.00 |
 | 63 | `… given that it's cleaned three times per` | ` lesson` | ` luxe` | 24 | 1.00 |
 | 64 | `…that it's cleaned three times per lesson` | `.⏎⏎` | `stile` | 24 | 0.62 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 677 | ` the` → ` white` | 0.29 | `24` | no | no |
+| 701 | ` per` → ` =` | 0.50 | `24` | no | no |
+| 709 | ` Then` → ` So` | 0.89 | `24` | no | no |
+| 1045 | ` think` → ` consider` | 0.79 | `24` | no | no |
+| 1313 | ` by` → ` to` | 0.79 | `24` | no | no |
+| 1531 | ` number` → ` cleaning` | 0.18 | `24` | no | no |

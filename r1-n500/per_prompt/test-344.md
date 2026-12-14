@@ -214,3 +214,10 @@ igator <$ redux inconsist coer YA solic-China luxe $? morale is coer发展历程
 | 60 | ` A is $4.⏎- Juice Box B is $5` | ` more` | ` retal` | 22 | 1.00 |
 | 62 | ` $4.⏎- Juice Box B is $5 more than` | ` Juice` | ` its` | 28 | 0.97 |
 | 63 | `4.⏎- Juice Box B is $5 more than Juice` | ` Box` | ` $?` | 27 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 295 | ` =` → ` (` | 0.36 | `2` | no | no |
+| 719 | ` and` → `'s` | 0.39 | `2` | no | no |

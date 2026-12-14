@@ -383,3 +383,16 @@ nable *(* brut dismantle filmy coerce retal terminator accus-CS dequeue CDN byte
 | 63 | `…pany pays each employee $600 a month. So` | `,` | `-called` | 27 | 0.72 |
 | 64 | ` pays each employee $600 a month. So,` | ` that` | ` parsers` | never | 0.17 |
 | 65 | ` each employee $600 a month. So, that` | `'s` | ` parsers` | 25 | 0.88 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 107 | ` who` → ` employees` | 0.57 | `9360` | no | no |
+| 117 | ` does` → ` it` | 0.86 | `9360` | no | no |
+| 244 | ` the` → `the` | 0.21 | `9360` | no | no |
+| 591 | ` +` → ` (` | 0.50 | `9360` | no | no |
+| 937 | ` month` → `month` | 0.79 | `9360` | no | no |
+| 987 | ` is` → ` was` | 0.71 | `9360` | no | no |
+| 1689 | ` =` → ` =$` | 0.57 | `9360` | no | no |
+| 2814 | `'s` → ` is` | 0.93 | `9360` | no | no |

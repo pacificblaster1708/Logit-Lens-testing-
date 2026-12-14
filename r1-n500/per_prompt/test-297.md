@@ -239,3 +239,11 @@ reach erase implodeusterity ||=)
 | 61 | `…s actually open for selling. The problem` | ` says` | `'s` | 23 | 0.99 |
 | 62 | `…ually open for selling. The problem says` | ` he` | ` "` | 22 | 1.00 |
 | 63 | `…ly open for selling. The problem says he` | ` was` | ` dismantle` | 24 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 143 | ` the` → ` weekend` | 0.29 | `55` | no | no |
+| 181 | `5` → `2` | 0.93 | `55` | no | no |
+| 1097 | `␣` → `:⏎⏎` | 0.54 | `55` | no | no |

@@ -207,3 +207,11 @@ nable-ENDnablenable concednable middleware of =nablekits coer regenerate coer '(
 | 65 | `…is step by step.⏎⏎First, I know that the` | ` area` | `odore` | 20 | 0.62 |
 | 68 | `… step.⏎⏎First, I know that the area of a` | ` rectangle` | ` generally` | 20 | 1.00 |
 | 69 | `…rst, I know that the area of a rectangle` | ` is` | `录像` | 22 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 112 | `'s` → `’s` | 0.04 | `98` | no | no |
+| 342 | `␣` → ` three` | 0.82 | `98` | no | no |
+| 562 | ` =` → ` equals` | 0.50 | `98` | no | no |

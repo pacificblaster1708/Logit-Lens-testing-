@@ -180,3 +180,10 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 61 | `0  ⏎Pupils who like blue = 40` | ` /` | ` dismantle` | 25 | 0.96 |
 | 62 | `  ⏎Pupils who like blue = 40 /` | `␣` | `nable` | 26 | 1.00 |
 | 63 | `Pupils who like blue = 40 / ` | `2` | `-CS` | 27 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 203 | ` them` → ` those` | 0.29 | `15` | no | no |
+| 491 | ` the` → ` there` | 0.36 | `15` | no | no |

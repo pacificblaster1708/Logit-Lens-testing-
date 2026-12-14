@@ -197,3 +197,11 @@ hoodighted persuade impe  panorirlines0  parsers parsersicol Rule a什么呢 coe
 | 62 | `…10 gallons. So, without any discounts or` | ` cash` | ` other` | 26 | 0.99 |
 | 63 | `…llons. So, without any discounts or cash` | `back` | ` escalate` | 24 | 0.93 |
 | 64 | `…s. So, without any discounts or cashback` | `,` | `带来的` | 22 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 558 | `0` → ` per` | 0.96 | `28.00` | no | no |
+| 703 | `:⏎⏎` → `.` | 0.96 | `28` | no | no |
+| 891 | ` same` → ` $` | 0.29 | `28` | no | no |

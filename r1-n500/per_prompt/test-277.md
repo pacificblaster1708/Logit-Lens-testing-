@@ -416,3 +416,12 @@ irlines accus)?$ raritysetter)?.-quartersis into into amount into/to into/from, 
 | 66 | `…atthew 3 minutes to dig a small hole for` | ` shr` | `wards` | 27 | 1.00 |
 | 67 | `…ew 3 minutes to dig a small hole for shr` | `ubs` | ` bothering` | 27 | 1.00 |
 | 68 | `…3 minutes to dig a small hole for shrubs` | ` and` | `,` | 16 | 0.91 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 221 | `,` → ` I` | 0.79 | `4` | no | no |
+| 678 | ` indeed` → ` definitely` | 0.54 | `4` | no | no |
+| 1280 | ` same` → ` sum` | 0.18 | `4` | no | no |
+| 1618 | ` end` → ` very` | 0.89 | `4` | no | no |

@@ -207,3 +207,12 @@ nable0 WebGL UUIDkits-quarters =-chan parsers shaders implode implode dialogsust
 | 61 | `…igure this out step by step.⏎⏎First, let` | `'s` | ` we` | never | 0.41 |
 | 62 | `…ure this out step by step.⏎⏎First, let's` | ` parse` | ` impe` | never | 0.20 |
 | 63 | `…is out step by step.⏎⏎First, let's parse` | ` the` | ` incons` | 27 | 0.97 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 387 | `'s` → `’s` | 0.43 | `21` | no | no |
+| 742 | ` and` → `'s` | 0.86 | `21` | no | no |
+| 762 | `.⏎⏎` → ` because` | 0.75 | `21` | no | no |
+| 833 | ` so` → ` meaning` | 0.68 | `21` | no | no |

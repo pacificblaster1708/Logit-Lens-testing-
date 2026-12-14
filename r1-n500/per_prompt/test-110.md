@@ -195,3 +195,10 @@ evity's's/is.${ JVM/fromusteritykits regenerate erase-Sah coer dismantle (_)原�
 | 60 | `… to figure out how many each of them ate` | ` and` | `各自的` | 22 | 0.97 |
 | 61 | `…figure out how many each of them ate and` | ` then` | `/or` | 18 | 1.00 |
 | 62 | `…e out how many each of them ate and then` | ` find` | ` their` | 25 | 0.97 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 54 | ` how` → ` what` | 0.04 | `45` | no | no |
+| 776 | ` approach` → ` way` | 0.89 | `45` | no | no |

@@ -194,3 +194,9 @@ times }
 | 58 | `…ked after 5 days at the office. Hmm, let` | ` me` | `[number` | 20 | 0.80 |
 | 59 | ` after 5 days at the office. Hmm, let me` | ` think` | ` '%'` | never | 0.19 |
 | 61 | `…s at the office. Hmm, let me think about` | ` this` | ` how` | 28 | 0.56 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 87 | ` day` → `day` | 0.57 | `200` | no | no |

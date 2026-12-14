@@ -512,3 +512,11 @@ nable0'' of of neglig of thenable uptime parsers' =1 coer luxestores = oppressiv
 | 62 | `, the trip is two weeks long, which is 1` | `4` | ` time` | 27 | 1.00 |
 | 63 | ` the trip is two weeks long, which is 14` | ` days` | `)?.` | 22 | 1.00 |
 | 64 | `…trip is two weeks long, which is 14 days` | `.` | ` total` | 27 | 0.58 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 735 | `:` → ` (` | 0.39 | `3140` | no | no |
+| 785 | ` the` → ` first` | 0.21 | `3140` | no | no |
+| 2786 | `.⏎⏎` → `.` | 0.96 | `3140` | no | no |

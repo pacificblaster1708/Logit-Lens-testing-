@@ -268,3 +268,10 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 60 | `…Hmm, let's see.⏎⏎First, the problem says` | ` that` | `:` | 21 | 0.99 |
 | 61 | `…let's see.⏎⏎First, the problem says that` | ` on` | `（笑` | 23 | 1.00 |
 | 62 | `…'s see.⏎⏎First, the problem says that on` | ` a` | `可以更好` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 394 | ` this` → ` that` | 0.54 | `11050` | no | no |
+| 1861 | ` the` → ` this` | 0.50 | `11050` | no | no |

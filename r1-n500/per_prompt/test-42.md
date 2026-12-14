@@ -157,3 +157,10 @@ ighted parsers total lighten "()directories mentally(Have arrog ancest(lightnabl
 | 61 | ` has 8 pieces. So, if she has 5` | ` pies` | ` inconsist` | 27 | 1.00 |
 | 62 | ` 8 pieces. So, if she has 5 pies` | `,` | ` altogether` | 22 | 1.00 |
 | 63 | `8 pieces. So, if she has 5 pies,` | ` each` | ` inconsist` | 21 | 0.41 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 440 | `.` → `:` | 0.71 | `26` | no | no |
+| 605 | ` is` → ` pieces` | 0.75 | `26` | no | no |

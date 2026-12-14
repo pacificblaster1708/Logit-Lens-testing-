@@ -271,3 +271,10 @@ irlines inconsist conced inconsist deceive per equal retal same什么呢 parsers
 | 62 | `…p.⏎⏎First, the problem says the mechanic` | ` charges` | `'s` | 26 | 1.00 |
 | 63 | `…t, the problem says the mechanic charges` | ` $` | `/rem` | 25 | 1.00 |
 | 64 | `… the problem says the mechanic charges $` | `6` | ` per` | 27 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 385 | ` to` → ` Friday` | 0.36 | `40` | no | no |
+| 1072 | ` answer` → ` final` | 0.39 | `40` | no | no |

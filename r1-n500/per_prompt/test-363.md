@@ -296,3 +296,9 @@ reach whatever passphrase replicas oh-kitnable times年前 dismantle = 若要 lu
 | 62 | ` 70 mph. Hmm, so I can use the` | ` formula` | ` distance` | 19 | 0.98 |
 | 63 | `70 mph. Hmm, so I can use the formula` | `:` | ` "` | 28 | 0.54 |
 | 64 | `0 mph. Hmm, so I can use the formula:` | ` time` | ` "` | 22 | 0.99 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 653 | ` that` → ` of` | 0.71 | `6` | no | no |

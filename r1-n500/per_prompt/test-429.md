@@ -166,3 +166,11 @@ ar's been=?, dismantle altogether but they own's a dismantle retal altogetherake
 | 66 | `…mbined. Hmm, let me break this down step` | ` by` | ` step` | 25 | 1.00 |
 | 67 | `…ned. Hmm, let me break this down step by` | ` step` | ` number` | 24 | 1.00 |
 | 68 | `…Hmm, let me break this down step by step` | `.⏎⏎` | ` step` | 18 | 0.92 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 613 | `.` → `.⏎⏎` | 0.79 | `13` | no | no |
+| 650 | ` the` → ` I` | 1.00 | `13` | no | no |
+| 793 | ` of` → `_of` | 0.04 | `13` | no | no |

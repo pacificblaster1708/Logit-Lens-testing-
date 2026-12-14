@@ -242,3 +242,9 @@ ndth@brief matrimon dismantle/from matrimon主要原因 dismantle then step:valu
 | 61 | ` That would leave Griffin with 24 - 5 =` | `␣` | `/from` | 26 | 1.00 |
 | 62 | ` would leave Griffin with 24 - 5 = ` | `1` | ` preval` | 27 | 1.00 |
 | 63 | ` leave Griffin with 24 - 5 = 1` | `9` | `-chan` | 27 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 813 | ` =` → ` -` | 0.29 | `20` | no | no |

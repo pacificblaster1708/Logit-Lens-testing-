@@ -200,3 +200,9 @@ nablenable calculated = ANCnable stag =-Sahcess coerce \ therefore retal (${ the
 | 61 | ` a.m. and 11 a.m., but she` | ` pauses` | ` also` | 28 | 0.69 |
 | 62 | `.m. and 11 a.m., but she pauses` | ` in` | ` interruptions` | 27 | 0.75 |
 | 63 | `. and 11 a.m., but she pauses in` | ` between` | ` only` | 23 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 795 | ` sure` → ` absolutely` | 0.18 | `75` | no | no |

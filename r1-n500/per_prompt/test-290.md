@@ -196,3 +196,10 @@ nable = implode incons = = inhibitco dismantle parsers iPhones-kit luxe AJAX dis
 | 59 | `… medals. That's straightforward—Ali has ` | `2` | `,…⏎⏎` | 26 | 1.00 |
 | 60 | `…medals. That's straightforward—Ali has 2` | `2` | `主要原因` | 26 | 1.00 |
 | 61 | `…edals. That's straightforward—Ali has 22` | ` medals` | ` inconsist` | 27 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 180 | ` been` → `been` | 0.04 | `390` | no | no |
+| 332 | ` than` → `.` | 0.11 | `390` | no | no |

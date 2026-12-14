@@ -337,3 +337,12 @@ nposirlines-MM)?.irlines-chan-chan-thirds inconsist Serialization implodePCIhood
 | 60 | `rito is $6.50. That's straightforward.` | ` He` | ` but` | never | 0.07 |
 | 61 | ` is $6.50. That's straightforward. He` | ` adds` | `/she` | 28 | 0.52 |
 | 62 | ` $6.50. That's straightforward. He adds` | ` several` | `/rem` | never | 0.18 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1028 | ` think` → ` assume` | 0.89 | `9` | no | no |
+| 1205 | ` each` → ` *` | 0.79 | `9` | no | no |
+| 1216 | ` together` → ` toppings` | 0.14 | `9` | no | no |
+| 1292 | `3` → `2` | 0.96 | `9` | no | no |

@@ -255,3 +255,9 @@ nablenable persönlich conced dialogs-expand = =-chan-bars syncing-util-bars[num
 | 61 | `…s understand the previous situation with` | ` the` | ` respect` | 17 | 0.74 |
 | 62 | `…derstand the previous situation with the` | ` tr` | ` entire` | 27 | 0.98 |
 | 63 | `…stand the previous situation with the tr` | `actors` | ` inconsist` | 27 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 536 | `%` → `%,` | 0.71 | `10` | no | no |

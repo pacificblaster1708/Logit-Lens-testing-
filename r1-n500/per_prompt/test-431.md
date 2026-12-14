@@ -140,3 +140,9 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 64 | ` game is $11. Hmm, that's a bit` | ` more` | ` of` | 16 | 0.98 |
 | 65 | ` is $11. Hmm, that's a bit more` | ` expensive` | ` than` | 25 | 0.98 |
 | 66 | ` $11. Hmm, that's a bit more expensive` | `.` | ` than` | 28 | 0.75 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 295 | ` minus` → ` -` | 0.64 | `1` | no | no |

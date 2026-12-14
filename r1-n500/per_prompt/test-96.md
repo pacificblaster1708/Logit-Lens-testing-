@@ -237,3 +237,16 @@ kits coerceffee of XO ZX ${({kits coerce-Sah XF)
 | 60 | `…me understand the problem. Harry's sleep` | ` duration` | `-` | 24 | 0.66 |
 | 61 | `…tand the problem. Harry's sleep duration` | ` is` | ` on` | 17 | 1.00 |
 | 62 | `…d the problem. Harry's sleep duration is` | ` given` | ` not` | 23 | 0.83 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 8 | ` how` → ` this` | 0.04 | `3` | no | no |
+| 316 | ` then` → ` because` | 0.14 | `3` | no | no |
+| 461 | ` between` → ` being` | 0.18 | `3` | no | no |
+| 669 | `.` → `,` | 0.75 | `3` | no | no |
+| 980 | `,` → ` the` | 0.54 | `3` | no | no |
+| 1419 | `␣` → ` adding` | 0.96 | `3` | no | no |
+| 1574 | ` of` → ` by` | 0.21 | `3` | no | no |
+| 1600 | ` of` → ` we` | 0.21 | `3` | no | no |

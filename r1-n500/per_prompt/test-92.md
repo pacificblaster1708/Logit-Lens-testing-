@@ -249,3 +249,12 @@ ustral retal-san-chan .${ dismantle年前 retalevity sucht inconsist).'
 | 63 | `…et's break it down step by step.⏎⏎First,` | ` I` | ` we` | never | 0.28 |
 | 64 | `…'s break it down step by step.⏎⏎First, I` | ` know` | `'ll` | 28 | 0.48 |
 | 65 | `…eak it down step by step.⏎⏎First, I know` | ` that` | ` ofs` | 22 | 0.92 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 165 | ` and` → `,` | 0.68 | `4` | no | no |
+| 221 | `'s` → ` is` | 0.36 | `4` | no | no |
+| 1095 | ` than` → `than` | 0.04 | `4` | no | no |
+| 1159 | `⏎⏎` → `.⏎⏎` | 0.71 | `4` | no | no |

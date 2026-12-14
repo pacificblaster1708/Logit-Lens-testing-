@@ -247,3 +247,9 @@ hydr=?, wildfiresburst-Ta just conced parsers inconsist conced-kitdirectories to
 | 62 | ` 10 years, 30% of the trees` | ` die` | `'` | 25 | 1.00 |
 | 63 | `10 years, 30% of the trees die` | `.` | ` due` | 26 | 1.00 |
 | 64 | `0 years, 30% of the trees die.` | ` I` | ` ⏎⏎` | 26 | 0.59 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 249 | ` need` → ` think` | 0.57 | `91` | no | no |

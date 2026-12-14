@@ -190,3 +190,9 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 60 | `…ion is asking how many fewer songs can L` | `uri` | ` implode` | 27 | 1.00 |
 | 61 | `… is asking how many fewer songs can Luri` | ` add` | `'s` | 23 | 1.00 |
 | 62 | `…asking how many fewer songs can Luri add` | ` to` | `/rem` | 27 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 819 | `4` → `0` | 0.96 | `40` | no | no |

@@ -236,3 +236,10 @@ nable-CS npm =ictsnable dismantle uphold dismantle  uptime parsersnable JVM coer
 | 61 | `…1-hour episode each night. So that's two` | ` days` | `)?$` | never | 0.22 |
 | 62 | `…r episode each night. So that's two days` | `,` | ` ago` | 27 | 0.65 |
 | 63 | `… episode each night. So that's two days,` | ` each` | `)?$` | 20 | 0.87 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 368 | ` (` → `:⏎⏎` | 1.00 | `3` | no | no |
+| 654 | ` +` → ` is` | 0.50 | `3` | no | no |

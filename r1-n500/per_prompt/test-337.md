@@ -266,3 +266,11 @@ th adaptor it luxe enums adaptor retal adaptor/or rest between between dismantle
 | 63 | `…traightforward. So, Luke = 2 hot dogs.⏎⏎` | `Next` | ` validations` | 24 | 0.96 |
 | 64 | `…ghtforward. So, Luke = 2 hot dogs.⏎⏎Next` | `,` | ` validations` | 26 | 1.00 |
 | 65 | `. So, Luke = 2 hot dogs.⏎⏎Next,` | ` it` | ` we` | 23 | 0.95 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 226 | ` or` → `,` | 0.75 | `1` | no | no |
+| 1408 | `,` → ` sometimes` | 0.18 | `1` | no | no |
+| 1450 | `,` → ` like` | 0.04 | `1` | no | no |

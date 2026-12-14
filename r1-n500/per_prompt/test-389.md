@@ -229,3 +229,13 @@ setterirlines '=' implode per each retal因此's own(s calculatedgnore the resem
 | 60 | `…right? Let me calculate that first. ⏎⏎So` | `,` | `-called` | 27 | 0.94 |
 | 61 | `…ight? Let me calculate that first. ⏎⏎So,` | `␣` | ` for` | 27 | 0.71 |
 | 62 | `…ght? Let me calculate that first. ⏎⏎So, ` | `2` | `nable` | 24 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 314 | ` or` → ` meaning` | 0.68 | `6` | no | no |
+| 874 | ` for` → ` is` | 0.46 | `6` | no | no |
+| 1129 | ` =` → `,` | 0.29 | `6` | no | no |
+| 1323 | ` between` → ` he` | 0.18 | `6` | no | no |
+| 1578 | `6` → `3` | 0.93 | `6` | no | no |

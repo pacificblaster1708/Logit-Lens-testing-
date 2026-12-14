@@ -255,3 +255,12 @@ abeeled or previous previous-last说实 aggregator coer coerevity coer's .${ Web
 | 60 | `…ook at each sibling individually and how` | ` many` | ` they` | 25 | 0.95 |
 | 61 | `…t each sibling individually and how many` | ` stories` | ` times` | 26 | 0.99 |
 | 63 | `…g individually and how many stories they` | ` wrote` | `各自的` | 26 | 0.99 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 690 | `␣` → `6` | 0.04 | `360` | no | no |
+| 856 | ` +` → ` plus` | 0.57 | `360` | no | no |
+| 1156 | `,` → ` since` | 0.11 | `360` | no | no |
+| 1776 | ` altogether` → ` together` | 0.57 | `360` | no | no |

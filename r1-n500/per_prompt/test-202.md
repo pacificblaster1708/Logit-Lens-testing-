@@ -184,3 +184,10 @@ gnore:?:
 | 62 | `… her entire farm produces in a year. Hmm` | `,` | ` inconsist` | 21 | 0.99 |
 | 63 | `…her entire farm produces in a year. Hmm,` | ` let` | ` this` | 22 | 0.86 |
 | 64 | `…entire farm produces in a year. Hmm, let` | `'s` | ` implode` | never | 0.32 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 137 | ` of` → `_of` | 0.14 | `100` | no | no |
+| 753 | `:⏎⏎` → `:⏎` | 0.25 | `100` | no | no |

@@ -274,3 +274,9 @@ us's a concedst XO = Hindered you-http什么意思chy implode gnome ** inconsist
 | 63 | `…mighty sword. That seems straightforward` | `.` | `ly` | 27 | 0.95 |
 | 64 | `…ighty sword. That seems straightforward.` | ` So` | ` but` | 26 | 0.92 |
 | 65 | `…ty sword. That seems straightforward. So` | `,` | ` $?` | 27 | 0.68 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 380 | `␣` → ` that` | 0.89 | `30` | no | no |

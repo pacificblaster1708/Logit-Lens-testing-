@@ -273,3 +273,12 @@ usterity-END $?nable)?.!).
 | 63 | `…this out step by step.⏎⏎First, I need to` | ` find` | ` understand` | 27 | 0.57 |
 | 64 | `…out step by step.⏎⏎First, I need to find` | ` out` | ` the` | 25 | 0.98 |
 | 66 | `… by step.⏎⏎First, I need to find out how` | ` many` | ` each` | 25 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 6 | ` problem` → ` math` | 0.46 | `6` | no | no |
+| 473 | ` to` → ` thinking` | 0.93 | `6` | no | no |
+| 1008 | ` hour` → ` an` | 0.79 | `6` | no | no |
+| 1425 | `0` → `.` | 0.96 | `6` | no | no |

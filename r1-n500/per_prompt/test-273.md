@@ -265,3 +265,10 @@ nable dismantle npm nods agricult inconsist-kit matrimon total
 | 60 | `…orative rosette. The body of the sweater` | ` takes` | `'s` | 24 | 0.88 |
 | 61 | `…e rosette. The body of the sweater takes` | `␣` | `Serialization` | 25 | 1.00 |
 | 62 | `… rosette. The body of the sweater takes ` | `9` | `-chan` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 16 | ` how` → ` the` | 0.11 | `315` | no | no |
+| 786 | `,` → `:⏎⏎` | 1.00 | `315` | no | no |

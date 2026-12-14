@@ -180,3 +180,9 @@ nablenable incom TTL slashes-kit-quarters =-chan parsers parsers retalusterity r
 | 62 | `…she missed, meaning she didn't wash yet.` | ` ⏎⏎` | `neath` | 19 | 0.96 |
 | 64 | `…ed, meaning she didn't wash yet. ⏎⏎First` | `,` | ` thing` | 27 | 0.95 |
 | 65 | `…d, meaning she didn't wash yet. ⏎⏎First,` | ` let` | `-Methods` | 20 | 0.84 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 462 | `␣` → ` definitely` | 0.96 | `15` | no | no |

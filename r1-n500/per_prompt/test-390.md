@@ -171,3 +171,9 @@ irlines neglig esl altogether altogetherusterity retalis the how each times each
 | 60 | `…fts for her friends, and 2 gifts for her` | ` teachers` | ` own` | 26 | 1.00 |
 | 61 | `…er friends, and 2 gifts for her teachers` | `.` | ` $?` | 25 | 1.00 |
 | 62 | `…r friends, and 2 gifts for her teachers.` | ` She` | ` inconsist` | 27 | 0.58 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 924 | ` use` → ` Use` | 0.79 | `12` | no | no |

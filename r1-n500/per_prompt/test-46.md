@@ -191,3 +191,9 @@ oteric-chan parsers __(Talk-- negligtemptsusterity which.(*-MM.(* retal parsers 
 | 58 | `0 cups of coffee. After that, she had 2` | `3` | ` ancest` | 26 | 1.00 |
 | 59 | ` cups of coffee. After that, she had 23` | ` post` | ` halo` | 28 | 0.46 |
 | 60 | ` of coffee. After that, she had 23 post` | `-it` | `-` | 28 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 316 | ` +` → ` -` | 0.71 | `163` | no | no |

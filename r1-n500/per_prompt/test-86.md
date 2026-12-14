@@ -492,3 +492,14 @@ bidden times the stagevity others previous-last rencontres then amount lexer's�
 | 61 | `…when the alarm goes off, it continues to` | ` ring` | ` until` | 24 | 1.00 |
 | 62 | `…the alarm goes off, it continues to ring` | ` until` | ` at` | 19 | 1.00 |
 | 63 | `…arm goes off, it continues to ring until` | ` Greg` | `PCI` | 27 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 276 | ` times` → ` four` | 0.54 | `22` | no | no |
+| 1808 | ` if` → ` the` | 0.11 | `22` | no | no |
+| 3000 | ` times` → `,` | 0.57 | `22` | no | no |
+| 3144 | ` +` → `+` | 0.57 | `22` | no | no |
+| 3151 | ` =` → `.⏎⏎` | 0.29 | `22` | no | no |
+| 3698 | `boxed` → ` boxed` | 0.57 | `22` | no | no |

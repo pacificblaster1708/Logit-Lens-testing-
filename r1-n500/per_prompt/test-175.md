@@ -330,3 +330,10 @@ nable \tons syncing \/remkits \ "{"什么呢irlines retal-chan parsers parsers r
 | 62 | `3 per gallon.⏎   - Sugar: $2 per gallon` | `.⏎⏎` | ` volum` | never | 0.38 |
 | 63 | `…per gallon.⏎   - Sugar: $2 per gallon.⏎⏎` | `2` | ` destruct` | 23 | 0.99 |
 | 64 | ` gallon.⏎   - Sugar: $2 per gallon.⏎⏎2` | `.` | ` inconsist` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 206 | ` of` → ` needed` | 0.11 | `15` | no | no |
+| 517 | ` on` → ` is` | 0.25 | `15` | no | no |

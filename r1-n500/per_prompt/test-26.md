@@ -208,3 +208,12 @@ gable/rem entire of each escalate/or togethercomings-kit WebGL syncing-kit Repre
 | 65 | ` price: shorts are $16.50, pants` | ` are` | ` and` | 23 | 1.00 |
 | 66 | `: shorts are $16.50, pants are` | ` $` | `—they` | 24 | 1.00 |
 | 67 | ` shorts are $16.50, pants are $` | `2` | ` each` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 52 | ` different` → ` specific` | 0.36 | `243` | no | no |
+| 478 | ` and` → ` $` | 0.57 | `243` | no | no |
+| 884 | `␣` → ` $` | 0.75 | `243` | no | no |
+| 888 | `.` → `.⏎⏎` | 0.43 | `243` | no | no |

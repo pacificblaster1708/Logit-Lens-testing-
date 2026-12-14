@@ -210,3 +210,9 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 63 | `… me break this down step by step.⏎⏎First` | `,` | `swith` | 27 | 0.98 |
 | 64 | `…me break this down step by step.⏎⏎First,` | ` let` | ` we` | 17 | 0.95 |
 | 65 | `…reak this down step by step.⏎⏎First, let` | ` me` | ` implode` | never | 0.50 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 190 | `.` → `.⏎⏎` | 0.79 | `25` | no | no |

@@ -482,3 +482,13 @@ nablenableusterity uploads '|' stag AJAX = AJAX-CS AJAX =-channable coerce implo
 | 65 | `…d be able to get it.⏎⏎First, let me read` | ` the` | `roup` | 26 | 0.93 |
 | 66 | `… able to get it.⏎⏎First, let me read the` | ` problem` | ` given` | 22 | 1.00 |
 | 67 | `… get it.⏎⏎First, let me read the problem` | ` again` | `:` | 20 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 435 | ` sure` → ` sense` | 0.25 | `50` | no | no |
+| 840 | ` the` → ` each` | 0.57 | `50` | no | no |
+| 2615 | ` =` → ` +` | 0.36 | `50` | no | no |
+| 3023 | ` the` → `the` | 0.21 | `50` | no | no |
+| 3111 | ` =` → ` +` | 0.25 | `50` | no | no |

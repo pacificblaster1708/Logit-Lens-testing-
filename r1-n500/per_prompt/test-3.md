@@ -292,3 +292,9 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 62 | `…reak this down step by step.⏎⏎First off,` | ` let` | ` we` | 24 | 0.55 |
 | 63 | `… this down step by step.⏎⏎First off, let` | `'s` | ` total` | never | 0.47 |
 | 64 | `…his down step by step.⏎⏎First off, let's` | ` make` | ` impe` | never | 0.32 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 223 | `,` → ` per` | 0.21 | `540` | no | no |

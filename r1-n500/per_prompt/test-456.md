@@ -183,3 +183,9 @@ akest now conced dismantle "{" another- spelling devast-backed/from sure they kn
 | 59 | `…ore than red cards. Hmm, okay, so first,` | ` I` | ` we` | 26 | 0.71 |
 | 60 | ` than red cards. Hmm, okay, so first, I` | ` need` | ` validations` | 17 | 0.88 |
 | 62 | ` cards. Hmm, okay, so first, I need to` | ` find` | ` know` | 27 | 0.68 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 288 | ` are` → ` must` | 0.64 | `78` | no | no |

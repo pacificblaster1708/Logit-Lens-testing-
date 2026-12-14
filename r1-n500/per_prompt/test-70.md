@@ -185,3 +185,13 @@ usterity-lined parsers's/rem per with each each SPD per burge, which-called own 
 | 59 | `…ow she teaches 5 dance classes every day` | ` from` | ` except` | 28 | 0.51 |
 | 60 | `…e teaches 5 dance classes every day from` | ` Monday` | ` the` | 22 | 1.00 |
 | 61 | `…es 5 dance classes every day from Monday` | ` to` | `icity` | 25 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 43 | ` step` → `.⏎⏎` | 0.68 | `7425` | no | no |
+| 80 | ` of` → ` she` | 0.04 | `7425` | no | no |
+| 232 | ` +` → ` plus` | 0.79 | `2925` | yes | no |
+| 1487 | ` of` → `_of` | 0.04 | `7425` | no | no |
+| 1558 | `}` → `)` | 0.89 | `7425` | no | no |

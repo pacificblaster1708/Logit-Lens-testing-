@@ -197,3 +197,10 @@ nable = =nable evade parsers the� dialogs-required To thekits dialogs "#{ustra
 | 63 | `, but this time his speed is 6 mph. The` | ` question` | ` rest` | 17 | 1.00 |
 | 64 | `…is time his speed is 6 mph. The question` | ` is` | `naires` | 26 | 1.00 |
 | 65 | `…time his speed is 6 mph. The question is` | ` asking` | ` whether` | 21 | 0.64 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 595 | `:` → `,` | 0.50 | `5` | no | no |
+| 1089 | `}}` → `}` | 0.89 | `5` | no | no |

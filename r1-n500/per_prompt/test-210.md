@@ -173,3 +173,10 @@ reach adaptor adaptor need destruct balance coerceier implode/from retal inconsi
 | 64 | ` be 2 times $20. Let me write that` | ` down` | `-http` | 22 | 0.94 |
 | 65 | ` 2 times $20. Let me write that down` | `:` | ` ancest` | never | 0.24 |
 | 66 | `2 times $20. Let me write that down:` | `␣` | `(light` | 27 | 0.45 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 753 | ` m` → ` that` | 0.89 | `10` | no | no |
+| 934 | ` =` → ` -` | 0.75 | `10` | no | no |

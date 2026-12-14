@@ -252,3 +252,11 @@ ing them什么呢 agricult neglig thenable negate neglig us coerce légère lég
 | 61 | `…wn step by step.⏎⏎First, she starts with` | `␣` | `edly` | 25 | 1.00 |
 | 62 | `…n step by step.⏎⏎First, she starts with ` | `6` | ` ******************************************************************************⏎` | 27 | 1.00 |
 | 63 | `… step by step.⏎⏎First, she starts with 6` | `0` | ` initially` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 71 | ` them` → ` the` | 0.61 | `30` | no | no |
+| 241 | ` of` → ` is` | 0.21 | `30` | no | no |
+| 880 | ` but` → ` like` | 0.39 | `30` | no | no |

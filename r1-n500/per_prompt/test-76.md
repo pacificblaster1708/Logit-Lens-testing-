@@ -251,3 +251,11 @@ irlines coer dialogs "#{  number unwrap=?,-channable "|" coer.cls XF conced coer
 | 61 | ` food every day for the first 180 days.` | ` That` | `=?,` | 28 | 0.34 |
 | 62 | ` every day for the first 180 days. That` | ` seems` | ` luxe` | 28 | 0.41 |
 | 63 | ` day for the first 180 days. That seems` | ` straightforward` | ` like` | 28 | 0.68 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 182 | `,` → ` comes` | 0.79 | `5` | no | no |
+| 597 | `,` → ` she` | 0.71 | `5` | no | no |
+| 823 | ` of` → ` is` | 0.54 | `5` | no | no |

@@ -315,3 +315,12 @@ nablenable dismantle dialogs-legged neglig/array -chankits the \-san-kitnablenab
 | 60 | `, the second has 12 girls, and I need` | ` to` | ` $?` | 26 | 1.00 |
 | 62 | ` second has 12 girls, and I need to find` | ` out` | ` how` | 25 | 0.96 |
 | 64 | ` 12 girls, and I need to find out how` | ` many` | ` dismantle` | 23 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 398 | ` so` → ` which` | 0.54 | `17` | no | no |
+| 641 | ` so` → ` hold` | 0.75 | `17` | no | no |
+| 847 | ` mistakes` → ` calculation` | 1.00 | `17` | no | no |
+| 1839 | ` the` → ` each` | 0.29 | `17` | no | no |

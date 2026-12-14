@@ -298,3 +298,11 @@ kitsst retal-last-CN = parsers passphrase total
 | 62 | `…r weeks. Hmm, let's break this down step` | ` by` | ` step` | 25 | 1.00 |
 | 63 | `…eeks. Hmm, let's break this down step by` | ` step` | ` time` | 24 | 1.00 |
 | 64 | `… Hmm, let's break this down step by step` | `.⏎⏎` | ` '&'` | 26 | 0.86 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1463 | `␣` → `3` | 0.57 | `36` | no | no |
+| 1698 | ` might` → ` could` | 0.43 | `36` | no | no |
+| 1815 | ` the` → ` TV` | 0.18 | `36` | no | no |

@@ -135,3 +135,9 @@ $max. inconsist?): nostalg escalate（笑odore number of altogether altogether r
 | 64 | ` that he plants 90 geraniums. That part` | ` is` | `icular` | 27 | 0.95 |
 | 65 | ` he plants 90 geraniums. That part is` | ` straightforward` | ` already` | 21 | 0.97 |
 | 66 | `… geraniums. That part is straightforward` | `.` | ` $?` | 26 | 0.99 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 478 | ` of` → `_of` | 0.04 | `140` | no | no |

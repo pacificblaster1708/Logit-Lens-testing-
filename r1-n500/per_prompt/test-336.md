@@ -231,3 +231,11 @@ odore amount of the entire neglig neighb *(*-lastbidden therefore luxe.${.${ dis
 | 61 | `…ultiplied by 8. Let me write that down: ` | `8` | `nable` | 26 | 1.00 |
 | 62 | ` by 8. Let me write that down: 8` | ` *` | ` dismantle` | 28 | 0.43 |
 | 63 | ` 8. Let me write that down: 8 *` | `␣` | ` "";` | 28 | 0.71 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 47 | `␣` → `...` | 0.96 | `72` | no | no |
+| 99 | ` what` → ` how` | 0.82 | `72` | no | no |
+| 1531 | `.⏎⏎` → `.` | 0.71 | `72` | no | no |

@@ -242,3 +242,11 @@ nable = restrain/OR stag PowerShell accus-Sah parsers-quarters AJAX PowerShell r
 | 62 | `… as cougars and three fewer cougars than` | ` the` | `有何` | 26 | 1.00 |
 | 63 | `…cougars and three fewer cougars than the` | ` previous` | ` same` | 20 | 1.00 |
 | 64 | `…nd three fewer cougars than the previous` | ` night` | ` coer` | 23 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 530 | `␣` → ` seventy` | 0.04 | `73` | no | no |
+| 547 | ` sure` → ` absolutely` | 0.29 | `73` | no | no |
+| 774 | ` is` → ` which` | 0.21 | `73` | no | no |

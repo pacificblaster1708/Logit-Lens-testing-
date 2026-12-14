@@ -242,3 +242,10 @@ boxed 修改 runnable)?.)?."mathingly,-END nonatomic###'s's QT amount passphrase
 | 63 | `…be.⏎⏎First, the principal amount is $200` | `0` | `.` | 23 | 1.00 |
 | 64 | `.⏎⏎First, the principal amount is $2000` | `.` | ` npm` | 27 | 0.62 |
 | 65 | `First, the principal amount is $2000.` | ` She` | ` you` | 27 | 0.58 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 804 | ` she` → ` owed` | 0.79 | `220` | no | no |
+| 1334 | ` way` → ` confirmation` | 0.43 | `220` | no | no |

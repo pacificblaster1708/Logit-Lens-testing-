@@ -264,3 +264,9 @@ bidden  coer  coerce = retalburst做的事情 =-kit buffsirlines retal-kitakest 
 | 58 | `2, eggs are $3, light bulbs are $3` | `,` | `道理` | 22 | 1.00 |
 | 59 | `, eggs are $3, light bulbs are $3,` | ` cups` | `-Ta` | 24 | 1.00 |
 | 60 | ` eggs are $3, light bulbs are $3, cups` | ` are` | ` and` | 23 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 258 | ` then` → ` see` | 0.46 | `16` | no | no |

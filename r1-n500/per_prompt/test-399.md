@@ -270,3 +270,13 @@ igator phishing = the untranslated own sockets implode decorators disciplined an
 | 71 | `… approach this.⏎⏎First, let's break down` | ` the` | `edly` | 26 | 0.99 |
 | 72 | `…roach this.⏎⏎First, let's break down the` | ` information` | ` relationship` | 24 | 0.95 |
 | 73 | `…⏎First, let's break down the information` | ` given` | ` information` | 27 | 0.58 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 33 | ` between` → ` in` | 0.18 | `12` | no | no |
+| 456 | ` question` → ` problem` | 0.50 | `12` | no | no |
+| 606 | ` indeed` → `␣` | 0.54 | `12` | no | no |
+| 840 | ` than` → `than` | 0.04 | `12` | no | no |
+| 872 | ` the` → `the` | 0.50 | `12` | no | no |

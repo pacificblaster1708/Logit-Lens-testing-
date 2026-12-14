@@ -222,3 +222,10 @@ irlineseve setupotope `${ $? if $? you $? it emojis (() regenerate npm indeed co
 | 66 | `…ns watermelons and oranges, so I need to` | ` find` | ` somehow` | never | 0.20 |
 | 68 | `…elons and oranges, so I need to find out` | ` their` | ` how` | 22 | 0.91 |
 | 69 | `…and oranges, so I need to find out their` | ` prices` | ` own` | 25 | 0.53 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 25 | ` and` → ` oranges` | 0.36 | `880` | no | no |
+| 541 | ` and` → ` oranges` | 0.57 | `880` | no | no |

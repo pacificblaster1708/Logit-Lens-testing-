@@ -161,3 +161,10 @@ ier the coer negate increment devast finalize then $? we '((0 implode1 coer = pr
 | 62 | ` in total. Sitti bought 34 oranges, and` | ` Jur` | ` others` | 27 | 1.00 |
 | 63 | ` total. Sitti bought 34 oranges, and Jur` | `is` | `'` | 23 | 1.00 |
 | 64 | `. Sitti bought 34 oranges, and Juris` | ` bought` | `'s` | 24 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 299 | ` =` → `,` | 0.79 | `7` | no | no |
+| 397 | ` each` → ` that` | 0.50 | `7` | no | no |

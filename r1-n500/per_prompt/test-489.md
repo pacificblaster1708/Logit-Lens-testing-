@@ -210,3 +210,9 @@ odore unchecked blames recordedotope npm andvariably-rightsvariably coer inconsi
 | 59 | `, 21°F in Northlandia, and -` | `3` | `-Ta` | 24 | 1.00 |
 | 60 | ` 21°F in Northlandia, and -3` | `°F` | ` provisioning` | 27 | 1.00 |
 | 61 | `21°F in Northlandia, and -3°F` | ` in` | ` $?` | 23 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 989 | ` way` → ` angle` | 0.36 | `-10` | no | no |

@@ -191,3 +191,9 @@ kits neglig-kit-called total together]()nable coer addons chests matrimon retal-
 | 61 | ` husband eats 1 cookie a day for 7 days,` | ` and` | `=?,` | 20 | 1.00 |
 | 62 | ` eats 1 cookie a day for 7 days, and` | ` then` | `/or` | 18 | 0.76 |
 | 63 | ` 1 cookie a day for 7 days, and then` | ` Jenny` | `（笑` | 28 | 0.96 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 728 | `{` → `(cookie` | 0.82 | `9` | no | no |

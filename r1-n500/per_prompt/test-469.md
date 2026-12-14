@@ -135,3 +135,9 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 65 | ` 6 jars would be 6 times 8. Let` | ` me` | ` now` | 20 | 1.00 |
 | 66 | `6 jars would be 6 times 8. Let me` | ` write` | ` right` | 23 | 0.86 |
 | 67 | ` jars would be 6 times 8. Let me write` | ` that` | `(Have` | 25 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 206 | ` by` → `␣` | 0.86 | `4` | no | no |

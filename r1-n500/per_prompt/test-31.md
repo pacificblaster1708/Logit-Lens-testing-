@@ -162,3 +162,10 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 60 | `…says 80. That seems straightforward. So,` | ` Friend` | ` we` | 27 | 0.47 |
 | 61 | `…. That seems straightforward. So, Friend` | ` A` | ` Hindered` | 24 | 0.93 |
 | 62 | `…That seems straightforward. So, Friend A` | `'s` | ` inconsist` | 27 | 0.67 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 633 | ` sure` → ` extra` | 0.25 | `80` | no | no |
+| 852 | `'s` → ` says` | 0.11 | `80` | no | no |

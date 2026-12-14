@@ -185,3 +185,10 @@ nable's.${.${.${rd ANCburst-kit coer-Sahkits coerce coercion عربي  implode-s
 | 64 | `…ed to make a dozen cookies. A dozen is 1` | `2` | ` coer` | 27 | 1.00 |
 | 65 | ` to make a dozen cookies. A dozen is 12` | `,` | ` playa` | 27 | 0.90 |
 | 66 | ` make a dozen cookies. A dozen is 12,` | ` right` | ` so` | 24 | 0.90 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 673 | ` but` → ` maybe` | 0.96 | `11` | no | no |
+| 1327 | `⏎` → ` cookies` | 0.93 | `11` | no | no |

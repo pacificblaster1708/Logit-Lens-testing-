@@ -192,3 +192,9 @@ eatERP amount of the incons parsersiscal withhold XO symlink implode gnome)
 | 60 | `…rst, the materials cost $500. That seems` | ` straightforward` | ` like` | 21 | 0.99 |
 | 61 | `…ls cost $500. That seems straightforward` | `.` | `ly` | 27 | 0.95 |
 | 62 | `…s cost $500. That seems straightforward.` | ` Then` | ` you` | 26 | 0.89 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 812 | `1` → `3` | 0.96 | `1430` | no | no |

@@ -191,3 +191,11 @@ gable = = olate coer0 uphold coerce dismantle coer coer per coerce JVMkits0/from
 | 62 | `…blisher A, he also edits x sentences for` | ` Publisher` | `/from` | 27 | 1.00 |
 | 63 | `… he also edits x sentences for Publisher` | ` B` | ` $?` | 25 | 1.00 |
 | 64 | `…e also edits x sentences for Publisher B` | `.` | `也有一些` | 24 | 0.95 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 525 | `0` → ` sentences` | 0.82 | `7500` | no | no |
+| 646 | ` and` → `,` | 0.79 | `7500` | no | no |
+| 813 | ` of` → ` for` | 0.11 | `7500` | no | no |

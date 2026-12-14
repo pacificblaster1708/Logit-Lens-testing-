@@ -146,3 +146,9 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 68 | `…t's break this down.⏎⏎First off, ratios.` | ` I` | ` inconsist` | 25 | 0.51 |
 | 69 | `…s break this down.⏎⏎First off, ratios. I` | ` remember` | ` know` | 21 | 0.95 |
 | 71 | `…n.⏎⏎First off, ratios. I remember ratios` | ` compare` | ` are` | 26 | 0.71 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 112 | `,` → ` pops` | 0.61 | `15` | no | no |

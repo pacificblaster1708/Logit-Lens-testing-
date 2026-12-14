@@ -195,3 +195,9 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 75 | `… rabbits, D be the number of dogs, and C` | ` be` | ` =` | 23 | 1.00 |
 | 77 | `, D be the number of dogs, and C be the` | ` number` | ` total` | 22 | 1.00 |
 | 79 | `…e number of dogs, and C be the number of` | ` cats` | ` other` | 25 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 570 | `,` → `.` | 0.32 | `348` | no | no |

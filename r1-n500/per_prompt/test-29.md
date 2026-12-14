@@ -160,3 +160,9 @@ To inconsist retal-called's incons/testingoriously inconsist/or need了个 coer 
 | 61 | `…lars less than the boots. Hmm, okay. So,` | ` if` | ` '¦'` | 21 | 0.58 |
 | 62 | ` less than the boots. Hmm, okay. So, if` | ` I` | ` you` | 26 | 0.85 |
 | 63 | ` than the boots. Hmm, okay. So, if I` | ` let` | ` dismantle` | 24 | 0.61 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 937 | ` the` → `the` | 0.25 | `104` | no | no |

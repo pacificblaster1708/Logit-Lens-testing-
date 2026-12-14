@@ -147,3 +147,11 @@ nable charisma = parsers stag =/disable parsers*size retalusterity retalforth th
 | 62 | `…re the comparison was made. So I need to` | ` take` | ` know` | never | 0.21 |
 | 63 | `…e comparison was made. So I need to take` | ` that` | `ate` | 26 | 0.97 |
 | 64 | `…parison was made. So I need to take that` | ` into` | ` ******************************************************************************⏎` | 25 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 199 | ` than` → `,` | 0.14 | `40` | no | no |
+| 309 | ` Brian` → `Brian` | 1.00 | `40` | no | no |
+| 825 | ` =` → ` +` | 0.25 | `40` | no | no |

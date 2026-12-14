@@ -156,3 +156,10 @@ hift parserscents's devs amount of actually dismantle tie parsers punish� coer
 | 59 | `…ed to figure out how many people all the` | ` schools` | `ses` | 26 | 1.00 |
 | 60 | `…gure out how many people all the schools` | ` have` | `'` | 24 | 1.00 |
 | 61 | `…out how many people all the schools have` | ` sent` | ` themselves` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 160 | ` of` → `of` | 0.14 | `48` | no | no |
+| 499 | ` and` → `,` | 0.64 | `48` | no | no |

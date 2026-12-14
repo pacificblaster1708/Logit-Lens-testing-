@@ -229,3 +229,10 @@ kits dismantle +burst dismantle increment-chan-kit total coerth所以他 $? all 
 | 63 | `8 weeks. At the end of the 8 weeks,` | ` she` | ` retal` | 22 | 0.91 |
 | 64 | ` weeks. At the end of the 8 weeks, she` | ` has` | ` coer` | 23 | 1.00 |
 | 65 | `. At the end of the 8 weeks, she has` | ` a` | ` $?` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 32 | ` starts` → ` begins` | 0.79 | `60` | no | no |
+| 468 | ` sure` → ` absolutely` | 0.18 | `60` | no | no |

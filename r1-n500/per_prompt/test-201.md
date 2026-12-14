@@ -301,3 +301,9 @@ ably the rest inconsist/or rest legis首先 implode **)?./disable amount Hindere
 | 60 | `-time monetary reward of $5000.⏎2.` | ` He` | ` they` | 27 | 0.93 |
 | 61 | ` monetary reward of $5000.⏎2. He` | ` also` | ` coer` | 19 | 0.98 |
 | 62 | ` reward of $5000.⏎2. He also` | ` gets` | `chie` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1312 | ` week` → ` subsequent` | 0.86 | `114200` | no | no |

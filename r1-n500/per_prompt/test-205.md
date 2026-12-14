@@ -314,3 +314,13 @@ setterusterity-sided-called theodore amount of the entireteenth, (().${.${ (() p
 | 58 | `…you can remove the lowest score from the` | ` average` | ` coer` | 22 | 1.00 |
 | 59 | `…remove the lowest score from the average` | ` each` | `推向` | 26 | 0.99 |
 | 60 | `…e the lowest score from the average each` | ` semester` | ` YYYY` | 24 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 456 | ` be` → ` still` | 0.43 | `98` | no | no |
+| 1661 | `)` → ` one` | 0.96 | `98` | no | no |
+| 1985 | ` of` → ` is` | 0.04 | `98` | no | no |
+| 2034 | ` if` → ` If` | 0.32 | `98` | no | no |
+| 2413 | ` or` → `␣` | 0.50 | `98` | no | no |

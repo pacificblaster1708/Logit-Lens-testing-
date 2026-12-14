@@ -231,3 +231,10 @@ evity JVM the: athleticism retal filmyently ×/from enjo strugg retal revoke rev
 | 63 | `…each plastic bottle is worth three cents` | `.` | ` each` | 22 | 0.99 |
 | 64 | `…ach plastic bottle is worth three cents.` | ` Cool` | ` each` | never | 0.05 |
 | 65 | `…lastic bottle is worth three cents. Cool` | `,` | ` inconsist` | 26 | 0.97 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 214 | ` and` → ` she` | 0.29 | `84` | no | no |
+| 519 | `4` → `2` | 0.86 | `84` | no | no |

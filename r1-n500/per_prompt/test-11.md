@@ -275,3 +275,13 @@ usterity)?. $?)
 | 61 | `3 dozen donuts, and each dozen costs $68` | `.` | ` dismantle` | 22 | 1.00 |
 | 62 | ` dozen donuts, and each dozen costs $68.` | ` Hmm` | ` then` | 28 | 0.87 |
 | 63 | ` donuts, and each dozen costs $68. Hmm` | `,` | ` enough` | 22 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 355 | ` need` → ` should` | 0.64 | `694` | no | no |
+| 505 | `.` → `,` | 0.79 | `694` | no | no |
+| 603 | ` sure` → ` absolutely` | 0.25 | `694` | no | no |
+| 767 | `0` → ` +` | 0.50 | `694` | no | no |
+| 826 | `,` → `.` | 0.25 | `694` | no | no |

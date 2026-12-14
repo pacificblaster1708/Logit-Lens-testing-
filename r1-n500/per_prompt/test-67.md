@@ -195,3 +195,9 @@ oten(EX =/from-seat- =/fromospace什么呢-------$max disturb:;
 | 60 | `…175 diamonds. That's straightforward. So` | `,` | ` $?` | 27 | 0.87 |
 | 61 | `…75 diamonds. That's straightforward. So,` | ` diamonds` | ` we` | 28 | 0.48 |
 | 62 | `…ds. That's straightforward. So, diamonds` | ` =` | `的数量` | 22 | 0.95 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 569 | ` +` → ` plus` | 0.54 | `595` | no | no |

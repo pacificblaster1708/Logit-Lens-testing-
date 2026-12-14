@@ -207,3 +207,10 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 63 | `…ld Sam is now. ⏎⏎Let me break this down.` | ` Let` | ` first` | 27 | 0.44 |
 | 64 | `…am is now. ⏎⏎Let me break this down. Let` | `'s` | ` now` | 26 | 0.78 |
 | 65 | ` is now. ⏎⏎Let me break this down. Let's` | ` assign` | ` consider` | 24 | 0.43 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 19 | ` than` → `than` | 0.04 | `6` | no | no |
+| 211 | ` equation` → ` algebra` | 0.50 | `6` | no | no |

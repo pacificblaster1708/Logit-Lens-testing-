@@ -240,3 +240,10 @@ ly we amount ofbidden entire irres inconsist:
 | 62 | `…ch television ad. He bought 50 newspaper` | ` ads` | ` irres` | 26 | 1.00 |
 | 63 | `…elevision ad. He bought 50 newspaper ads` | ` and` | ` reperc` | 21 | 1.00 |
 | 64 | `…ision ad. He bought 50 newspaper ads and` | `␣` | `/or` | 23 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 134 | ` ads` → `ads` | 0.93 | `1375` | no | no |
+| 153 | `,` → ` to` | 0.86 | `1375` | no | no |

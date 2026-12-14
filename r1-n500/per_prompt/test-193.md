@@ -191,3 +191,9 @@ urrect
 | 61 | `…straightforward. So, initially, Sue has ` | `1` | `可以更好` | 26 | 1.00 |
 | 62 | `…traightforward. So, initially, Sue has 1` | `8` | ` total` | 26 | 1.00 |
 | 63 | `…raightforward. So, initially, Sue has 18` | ` pink` | `=?,` | 25 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 632 | ` of` → ` (` | 0.14 | `24` | no | no |

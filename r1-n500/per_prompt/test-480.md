@@ -173,3 +173,10 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 64 | `…es as many tubes of yellow paint as Ben.` | ` Hmm` | ` dismantle` | 28 | 0.86 |
 | 65 | `…s many tubes of yellow paint as Ben. Hmm` | `,` | ` impe` | 22 | 0.99 |
 | 66 | `… many tubes of yellow paint as Ben. Hmm,` | ` okay` | ` this` | 28 | 0.48 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 443 | `'s` → ` has` | 0.21 | `11` | no | no |
+| 1229 | ` of` → `_of` | 0.07 | `11` | no | no |

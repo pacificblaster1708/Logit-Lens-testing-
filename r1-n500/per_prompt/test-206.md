@@ -320,3 +320,16 @@ x retalffect retal retal dismantle inconsist0 each retal retal thenbidden or ret
 | 65 | `… each part and then add them together.⏎⏎` | `Starting` | ` inconsist` | 28 | 0.41 |
 | 66 | `…rt and then add them together.⏎⏎Starting` | ` with` | `swith` | 27 | 0.99 |
 | 71 | `…together.⏎⏎Starting with the first part:` | ` he` | ` total` | 22 | 0.84 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 26 | ` different` → ` phases` | 0.43 | `860` | no | no |
+| 257 | ` like` → ` more` | 0.57 | `860` | no | no |
+| 793 | `0` → ` *` | 0.57 | `860` | no | no |
+| 869 | ` =` → `=` | 0.43 | `860` | no | no |
+| 1021 | ` but` → ` and` | 0.39 | `860` | no | no |
+| 1226 | ` the` → ` week` | 0.93 | `860` | no | no |
+| 1805 | `,` → ` he` | 0.29 | `860` | no | no |
+| 2006 | `,` → `:` | 0.11 | `860` | no | no |

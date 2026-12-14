@@ -197,3 +197,12 @@ nuts there Diễn's: "1 of the's retal coer legis dismantle than visible incons 
 | 59 | ` join them. After that, 30 fairies flew` | ` away` | ` into` | 23 | 1.00 |
 | 60 | ` them. After that, 30 fairies flew away` | `.` | `sstream` | never | 0.33 |
 | 61 | `. After that, 30 fairies flew away.` | ` Hmm` | ` then` | 28 | 0.72 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 207 | ` meaning` → ` which` | 0.68 | `45` | no | no |
+| 297 | ` "` → ` "...` | 0.32 | `45` | no | no |
+| 508 | ` of` → ` [` | 0.11 | `45` | no | no |
+| 967 | ` which` → ` meaning` | 0.32 | `45` | no | no |

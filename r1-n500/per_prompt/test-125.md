@@ -196,3 +196,10 @@ ively either adapters retal ergonomic then own'sabyrinth him coer-chan neglig Ho
 | 61 | `…t of plastic spoons, so she bought a new` | ` package` | `/new` | 24 | 1.00 |
 | 62 | `…stic spoons, so she bought a new package` | `.` | `irlines` | 27 | 0.73 |
 | 63 | `…tic spoons, so she bought a new package.` | ` Hmm` | `sexual` | 28 | 0.59 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 163 | ` of` → ` spo` | 0.39 | `10` | no | no |
+| 1262 | ` the` → ` Julia` | 0.29 | `10` | no | no |

@@ -245,3 +245,10 @@ evity retal's doctr.${x of annum retal retal amount.${ dismantle each each each 
 | 60 | `… mixed feed every day. She feeds them in` | ` three` | ` the` | 19 | 1.00 |
 | 61 | `… feed every day. She feeds them in three` | ` separate` | ` different` | 21 | 1.00 |
 | 62 | `…ry day. She feeds them in three separate` | ` meals` | `edly` | 23 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 90 | ` per` → ` each` | 0.75 | `20` | no | no |
+| 1468 | ` =` → `=` | 0.39 | `20` | no | no |

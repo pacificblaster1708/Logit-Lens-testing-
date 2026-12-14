@@ -3,17 +3,21 @@
 \toprule
 Quantity & Estimate [95\% CI] \\
 \midrule
-H1: $\rho_s$(commit depth, instructiveness) & $-$0.009 [$-$0.024, 0.008] \\
-H1: same, partial on teacher confidence & $-$0.007 [$-$0.025, 0.011] \\
-$\rho_s$(commit depth, teacher log-prob) & $-$0.150 [$-$0.187, $-$0.114] \\
-H3: partial $\rho_s$(mid/final disagree, instructiveness) & $-$0.011 [$-$0.024, $-$0.000] \\
-H3: median instructiveness, disagree $-$ agree & $-$0.006 [$-$0.010, $-$0.001] \\
-H2: break rate, earliest $-$ latest depth bin & 0.000 [0.000, 0.000] \\
-H2: break rate $-$ control, all positions & 0.000 [0.000, 0.000] \\
-H2: break rate $-$ control, earliest bin & 0.000 [0.000, 0.000] \\
-H2: break rate $-$ control, latest bin & 0.000 [0.000, 0.000] \\
+H1: $\rho_s$(commit depth, instructiveness) & $-$0.018 [$-$0.022, $-$0.014] \\
+H1: same, partial on teacher confidence & $-$0.022 [$-$0.027, $-$0.017] \\
+$\rho_s$(commit depth, teacher log-prob) & $-$0.186 [$-$0.194, $-$0.178] \\
+H3: partial $\rho_s$(mid/final disagree, instructiveness) & $-$0.018 [$-$0.021, $-$0.015] \\
+H3: median instructiveness, disagree $-$ agree & $-$0.004 [$-$0.004, $-$0.003] \\
+H2: AUC, early commitment $\to$ broken & 0.510 [0.308, 0.682] \\
+H2: AUC, teacher confidence $\to$ broken & 0.374 [0.247, 0.485] \\
+H2: AUC, instructiveness $\to$ broken & 0.497 [0.345, 0.696] \\
+H2: AUC gain, depth over confidence & 0.136 [$-$0.047, 0.327] \\
+H2: break rate, earliest $-$ latest depth bin & 0.000 [$-$0.020, 0.018] \\
+H2: break rate $-$ control, all positions & 0.000 [$-$0.006, 0.006] \\
+H2: break rate $-$ control, earliest bin & $-$0.010 [$-$0.030, 0.010] \\
+H2: break rate $-$ control, latest bin & 0.005 [$-$0.013, 0.022] \\
 \midrule
-Traces / tokens & 20 / 28,518 \\
-Removal tests & 50 \\
+Traces / tokens & 500 / 778,760 \\
+Removal tests & 1,000 \\
 \bottomrule
 \end{tabular}

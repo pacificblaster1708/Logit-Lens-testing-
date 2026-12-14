@@ -162,3 +162,9 @@ reach prefixed parsers coer   npm to apost  retal implode XF=?, = dealloc parser
 | 59 | `…airs of shoes. I know that a pair is two` | ` shoes` | `-sided` | 27 | 1.00 |
 | 60 | `…f shoes. I know that a pair is two shoes` | `,` | ` interfering` | 26 | 1.00 |
 | 61 | `… shoes. I know that a pair is two shoes,` | ` so` | ` but` | 15 | 0.92 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 551 | `1` → `8` | 0.96 | `120` | no | no |

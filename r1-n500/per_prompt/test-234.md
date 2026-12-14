@@ -134,3 +134,9 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 63 | `…eve eats twice as much as his girlfriend` | `.` | ` coer` | 26 | 0.97 |
 | 64 | `…ve eats twice as much as his girlfriend.` | ` And` | `意思` | never | 0.22 |
 | 65 | `…ats twice as much as his girlfriend. And` | ` he` | `-or` | 22 | 0.69 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 304 | ` needed` → ` required` | 0.46 | `21` | no | no |

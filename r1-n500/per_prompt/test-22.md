@@ -202,3 +202,11 @@ breaker of-legged neglig coer retal only evade/ORkits-ended所以他 coer luxe p
 | 60 | `…DVD. Hmm, that seems straightforward. So` | ` if` | ` $?` | never | 0.25 |
 | 61 | `…. Hmm, that seems straightforward. So if` | ` each` | ` you` | 20 | 0.93 |
 | 64 | `…ems straightforward. So if each of these` | `␣` | ` two` | 28 | 0.66 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 245 | `.⏎⏎` → ` to` | 1.00 | `7` | no | no |
+| 847 | ` number` → ` is` | 0.32 | `7` | no | no |
+| 945 | `times` → `cdot` | 0.82 | `7` | no | no |

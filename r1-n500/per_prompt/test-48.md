@@ -159,3 +159,11 @@ irlines $?irlines matter offend norirlinesifies panor dismantle-sized.
 | 66 | `…h this.⏎⏎First, I need to make sure that` | ` the` | `/from` | 28 | 0.58 |
 | 67 | `…is.⏎⏎First, I need to make sure that the` | ` units` | ` amount` | 21 | 0.99 |
 | 68 | `…irst, I need to make sure that the units` | ` are` | ` of` | 26 | 0.96 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 9 | ` that` → `,` | 0.89 | `8` | no | no |
+| 243 | ` total` → ` length` | 0.46 | `8` | no | no |
+| 896 | ` piece` → ` smaller` | 0.79 | `8` | no | no |

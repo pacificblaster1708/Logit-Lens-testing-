@@ -161,3 +161,9 @@ nable = =nable revoke parsers=?,bf total fallen santa thekits abolish "#{ implod
 | 63 | ` by 6 miles. Hmm, so that means the park` | ` isn` | `'s` | never | 0.39 |
 | 64 | `…6 miles. Hmm, so that means the park isn` | `'t` | `.');` | 22 | 1.00 |
 | 65 | `…miles. Hmm, so that means the park isn't` | ` a` | ` necessarily` | 27 | 0.90 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 472 | `.` → `.⏎⏎` | 0.79 | `5` | no | no |

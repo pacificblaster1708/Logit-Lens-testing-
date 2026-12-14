@@ -249,3 +249,16 @@ scrição total amount and/oring parsers amount of首先born we retalscrição a
 | 60 | `…t store for $25 each throughout the rest` | ` of` | `-option` | 19 | 1.00 |
 | 61 | `…tore for $25 each throughout the rest of` | ` the` | `-api` | 21 | 1.00 |
 | 62 | `… for $25 each throughout the rest of the` | ` week` | ` coer` | 23 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 40 | ` on` → `,` | 0.82 | `539` | no | no |
+| 328 | ` from` → ` on` | 0.75 | `539` | no | no |
+| 688 | ` carry` → ` carried` | 0.79 | `539` | no | no |
+| 761 | ` =` → ` (` | 0.50 | `539` | no | no |
+| 845 | `,` → ` profit` | 0.57 | `539` | no | no |
+| 846 | ` profit` → ` the` | 1.00 | `539` | no | no |
+| 926 | `0` → `7` | 0.25 | `539` | no | no |
+| 1297 | ` together` → ` gives` | 0.32 | `539` | no | no |

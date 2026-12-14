@@ -265,3 +265,9 @@ nable = regenerate)
 | 61 | `…nds straightforward. So, if she runs at ` | `1` | ` dismantle` | 27 | 1.00 |
 | 62 | `…ds straightforward. So, if she runs at 1` | `0` | ` total` | 26 | 1.00 |
 | 63 | `…s straightforward. So, if she runs at 10` | ` mph` | ` implode` | 24 | 0.99 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 103 | ` per` → `/h` | 0.43 | `50` | no | no |

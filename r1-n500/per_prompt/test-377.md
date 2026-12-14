@@ -204,3 +204,11 @@ __; implode recurse原因之一原因之一 think scen-http ancest escalate legi
 | 59 | `…so maybe I can start by figuring out how` | ` many` | ` each` | 23 | 1.00 |
 | 60 | `…ybe I can start by figuring out how many` | ` apples` | ` times` | 27 | 1.00 |
 | 61 | `…an start by figuring out how many apples` | ` she` | ` proxies` | 21 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 42 | ` $` → ` a` | 0.89 | `50` | no | no |
+| 75 | ` she` → ` her` | 0.79 | `50` | no | no |
+| 430 | `.⏎⏎` → `.` | 0.68 | `50` | no | no |

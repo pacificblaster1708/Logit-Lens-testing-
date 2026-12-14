@@ -249,3 +249,10 @@ urrect countered inconsist decorators now another(optional/from sure $? understa
 | 59 | `…et. That seems straightforward. Then, on` | ` Tuesday` | `=?,` | 24 | 1.00 |
 | 60 | `… seems straightforward. Then, on Tuesday` | `,` | ` inconsist` | 23 | 1.00 |
 | 61 | `…seems straightforward. Then, on Tuesday,` | ` it` | `=?,` | 27 | 0.64 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 247 | ` is` → ` of` | 0.86 | `16` | no | no |
+| 722 | ` it` → ` that` | 0.54 | `16` | no | no |

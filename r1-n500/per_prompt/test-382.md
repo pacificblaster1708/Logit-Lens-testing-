@@ -156,3 +156,9 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 63 | `… let me note down what I know. Axel has ` | `5` | ` inconsist` | 26 | 1.00 |
 | 65 | ` me note down what I know. Axel has 50` | ` silver` | ` inher` | 24 | 1.00 |
 | 66 | `…ote down what I know. Axel has 50 silver` | ` pesos` | ` coer` | 28 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 683 | ` +` → ` \` | 0.54 | `350` | no | no |

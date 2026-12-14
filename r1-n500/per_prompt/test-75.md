@@ -398,3 +398,13 @@ kits dislikes
 | 66 | `…hink about how to approach this.⏎⏎First,` | ` let` | ` we` | never | 0.35 |
 | 67 | `… about how to approach this.⏎⏎First, let` | `'s` | `ₓ` | never | 0.32 |
 | 68 | `…bout how to approach this.⏎⏎First, let's` | ` try` | ` consider` | never | 0.18 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 30 | `.` → `,` | 0.68 | `60` | no | yes |
+| 273 | ` then` → ` divide` | 0.43 | `60` | no | no |
+| 888 | ` the` → ` something` | 0.54 | `60` | no | no |
+| 997 | `1` → `4` | 0.57 | `60` | no | no |
+| 1970 | `boxed` → `(\` | 0.50 | `60` | no | no |

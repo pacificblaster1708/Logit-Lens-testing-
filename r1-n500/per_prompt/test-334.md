@@ -235,3 +235,10 @@ textnable stag légère-chan-kit coerce retal-HT retalforth the you are to evenl
 | 62 | `…y step.⏎⏎First, let me list out how many` | ` guns` | ` each` | 27 | 1.00 |
 | 63 | `…p.⏎⏎First, let me list out how many guns` | ` each` | ` inconsist` | 18 | 1.00 |
 | 64 | `…irst, let me list out how many guns each` | ` person` | ` individual` | 22 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 552 | `8` → ` So` | 0.86 | `6` | no | no |
+| 1114 | `.⏎⏎` → `.` | 0.79 | `6` | no | no |

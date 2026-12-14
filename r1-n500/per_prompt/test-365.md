@@ -261,3 +261,14 @@ To inconsist retal-called inconsist $? problem: sonst a inconsist three可以更
 | 62 | `… problem is about counting the number of` | ` kids` | ` different` | 27 | 0.90 |
 | 63 | `…lem is about counting the number of kids` | ` in` | ` inconsist` | 23 | 1.00 |
 | 64 | `… is about counting the number of kids in` | ` a` | ` the` | 18 | 0.89 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 127 | ` number` → ` boys` | 0.75 | `18` | no | no |
+| 285 | ` of` → ` =` | 0.04 | `18` | no | no |
+| 457 | ` it` → ` the` | 0.64 | `18` | no | no |
+| 467 | ` of` → ` as` | 0.04 | `18` | no | no |
+| 990 | `,` → ` statement` | 0.07 | `18` | no | no |
+| 1243 | ` of` → ` that` | 0.04 | `18` | no | no |

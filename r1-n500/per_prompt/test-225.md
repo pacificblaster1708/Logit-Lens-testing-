@@ -140,3 +140,10 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 60 | ` 6 days, then by car it must be half of` | ` that` | ` the` | 25 | 0.95 |
 | 61 | `…ays, then by car it must be half of that` | `.` | ` retal` | never | 0.36 |
 | 62 | `…ys, then by car it must be half of that.` | ` Half` | ` So` | 28 | 0.52 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 86 | ` sure` → ` that` | 0.25 | `9` | no | no |
+| 480 | ` way` → `.⏎⏎` | 0.89 | `9` | no | no |

@@ -196,3 +196,10 @@ nablenable parsers0 HTTPS incom stag the = parsers-kit coerce-Sah-kit incom negl
 | 61 | `…ypes of trees: the tallest, the shortest` | `,` | `-haired` | 22 | 1.00 |
 | 63 | `…of trees: the tallest, the shortest, and` | ` the` | `/or` | 22 | 1.00 |
 | 64 | `…rees: the tallest, the shortest, and the` | ` average` | ` rest` | 23 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 397 | ` =` → `)` | 0.32 | `350` | no | no |
+| 1065 | `,` → ` Jo` | 0.82 | `350` | no | no |

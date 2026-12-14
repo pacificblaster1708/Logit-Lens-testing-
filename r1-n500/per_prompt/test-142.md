@@ -166,3 +166,12 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 58 | `…s a part-time job where he earns $10 per` | ` hour` | ` burge` | 22 | 1.00 |
 | 59 | `…art-time job where he earns $10 per hour` | `.` | ` (` | 19 | 0.99 |
 | 60 | `…rt-time job where he earns $10 per hour.` | ` So` | ` dismantle` | 24 | 0.35 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 8 | ` how` → ` this` | 0.11 | `140` | no | no |
+| 81 | ` games` → `_games` | 0.79 | `140` | no | no |
+| 138 | ` hours` → ` time` | 1.00 | `140` | no | no |
+| 767 | ` I` → ` so` | 0.79 | `140` | no | no |

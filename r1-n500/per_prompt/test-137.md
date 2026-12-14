@@ -207,3 +207,10 @@ oriously untranslated说实 passphraseeach each>+ ※. inconsist eachborn wescri
 | 68 | `…tiply the price per sub by the number of` | ` subs` | ` items` | 26 | 1.00 |
 | 69 | `… the price per sub by the number of subs` | ` she` | ` needed` | 22 | 0.92 |
 | 70 | `… price per sub by the number of subs she` | `'s` | ` actually` | 27 | 0.96 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 634 | `␣` → `2` | 0.14 | `29` | no | no |
+| 853 | `'s` → `’s` | 0.25 | `29.00` | no | no |

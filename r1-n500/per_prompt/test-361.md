@@ -209,3 +209,9 @@ Hover?,
 | 60 | ` second to the third city, which is 100` | ` miles` | `th` | 22 | 1.00 |
 | 61 | ` to the third city, which is 100 miles` | `.` | ` distance` | 23 | 1.00 |
 | 62 | ` the third city, which is 100 miles.` | ` And` | ` then` | never | 0.22 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 799 | ` the` → ` twice` | 0.29 | `20` | no | no |

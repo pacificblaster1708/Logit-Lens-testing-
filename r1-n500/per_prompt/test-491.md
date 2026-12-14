@@ -207,3 +207,9 @@ irlines times each inconsist thenable conced indeed什么呢 légère=?, thening
 | 63 | `…me think about this step by step.⏎⏎First` | `,` | `swith` | 28 | 0.91 |
 | 64 | `…e think about this step by step.⏎⏎First,` | ` I` | ` you` | 26 | 0.73 |
 | 65 | `…think about this step by step.⏎⏎First, I` | ` need` | `'ll` | 21 | 0.74 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1323 | ` the` → ` trays` | 0.21 | `16` | no | no |

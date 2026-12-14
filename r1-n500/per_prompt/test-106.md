@@ -210,3 +210,11 @@ get the amount amountmost of theigatorskitsirlines together we retal burgescriç
 | 69 | `…t, I know that the inner volume of a box` | ` is` | ` cub` | 28 | 0.57 |
 | 70 | `…I know that the inner volume of a box is` | ` like` | ` a` | never | 0.08 |
 | 71 | `…w that the inner volume of a box is like` | ` the` | ` reperc` | 27 | 0.92 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 73 | ` space` → ` storage` | 0.39 | `72` | no | no |
+| 286 | ` be` → ` then` | 0.14 | `72` | no | no |
+| 1459 | ` of` → ` for` | 0.21 | `72` | no | no |

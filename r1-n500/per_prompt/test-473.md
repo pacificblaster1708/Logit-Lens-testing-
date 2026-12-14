@@ -165,3 +165,10 @@ irlines inconsist `${?): yuk:（笑odore inconsist matrimon the-office POV'otope
 | 65 | `, the shark is 10 feet long. Remoras` | ` are` | `-like` | 23 | 0.84 |
 | 66 | ` the shark is 10 feet long. Remoras are` | ` small` | ` typically` | never | 0.16 |
 | 67 | `…shark is 10 feet long. Remoras are small` | ` fish` | ` enough` | 28 | 0.78 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 189 | `.` → `.⏎⏎` | 0.89 | `10` | no | no |
+| 512 | ` we` → ` follow` | 0.29 | `10` | no | no |

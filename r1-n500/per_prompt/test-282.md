@@ -236,3 +236,11 @@ akest passphrase-quarters dismantle然后-called total now no-MM- Hindered altog
 | 60 | `… guests. A pizza can serve 3 people, and` | ` each` | ` they` | 20 | 1.00 |
 | 61 | `…ts. A pizza can serve 3 people, and each` | ` pizza` | ` retal` | 24 | 1.00 |
 | 62 | `…pizza can serve 3 people, and each pizza` | ` costs` | `irlines` | 20 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 14 | ` on` → ` buying` | 0.21 | `195` | no | no |
+| 27 | `'s` → `’s` | 0.11 | `195` | no | no |
+| 685 | ` that` → ` of` | 0.14 | `195` | no | no |

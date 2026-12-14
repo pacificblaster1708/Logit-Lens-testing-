@@ -281,3 +281,9 @@ kits😉 retalusterity)?.nableirlines conced)?. parsers lighten =settersetter di
 | 64 | `…ed to find out the total cost of all the` | ` cars` | `ses` | 26 | 1.00 |
 | 66 | `…ut the total cost of all the cars before` | ` any` | ` playa` | 17 | 0.95 |
 | 67 | `…he total cost of all the cars before any` | ` taxes` | `/all` | 25 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1157 | ` way` → ` angle` | 0.36 | `276000` | no | no |

@@ -214,3 +214,11 @@ nable implode parsers WebGL slashes regenerate/validationkitsoriously-Sahkits pa
 | 63 | `…ls have together. Hmm, let me break this` | ` down` | ` into` | 24 | 1.00 |
 | 64 | `…ve together. Hmm, let me break this down` | ` step` | ` '&'` | 20 | 0.86 |
 | 65 | `…gether. Hmm, let me break this down step` | ` by` | ` step` | 25 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 685 | `.` → `ic` | 1.00 | `160` | no | no |
+| 1346 | ` total` → ` overall` | 0.50 | `160` | no | no |
+| 1370 | ` of` → `of` | 0.07 | `160` | no | no |

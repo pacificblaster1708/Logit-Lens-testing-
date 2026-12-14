@@ -125,3 +125,10 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 58 | `. If each box has 50 marbles and there` | ` are` | ` total` | 19 | 1.00 |
 | 59 | `…If each box has 50 marbles and there are` | `␣` | ` Diễn` | 27 | 1.00 |
 | 60 | ` each box has 50 marbles and there are ` | `5` | `.(*` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 82 | ` total` → ` initial` | 0.43 | `270` | no | no |
+| 605 | ` mar` → `_mar` | 0.86 | `270` | no | no |

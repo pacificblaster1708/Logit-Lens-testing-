@@ -306,3 +306,11 @@ nd XO or aframe aujourd or or-chan  or other it something什么呢 conced conced
 | 66 | ` to blue ones. Hmm, that's a bit of a` | ` mouth` | ` defensively` | 26 | 0.98 |
 | 67 | ` blue ones. Hmm, that's a bit of a mouth` | `ful` | ` mouth` | 24 | 1.00 |
 | 68 | ` ones. Hmm, that's a bit of a mouthful` | `.` | ` escalate` | 24 | 0.62 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1257 | ` of` → ` we` | 0.11 | `70` | no | no |
+| 1730 | `alls` → `ells` | 1.00 | `70` | no | no |
+| 2061 | ` =` → ` +` | 0.32 | `70` | no | no |

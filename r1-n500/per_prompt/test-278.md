@@ -222,3 +222,10 @@ vd = = =ictskitsmiş redirection Ded retal the Latina parsers neglig neglig each
 | 64 | `, it equals 20. Cool, so M +` | ` M` | ` the` | 22 | 0.74 |
 | 65 | ` it equals 20. Cool, so M + M` | ` =` | `Unknown` | 27 | 0.71 |
 | 66 | ` equals 20. Cool, so M + M =` | `␣` | ` whatever` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 919 | ` of` → `of` | 0.04 | `40` | no | no |
+| 1027 | ` be` → ` also` | 0.50 | `40` | no | no |

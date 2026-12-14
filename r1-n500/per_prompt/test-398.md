@@ -172,3 +172,10 @@ irlines of of stag than concedes inconsist inconsist� which means parsers$form
 | 59 | `…spiders. Hmm, so if there are 90 spiders` | `,` | ` total` | 17 | 1.00 |
 | 61 | ` Hmm, so if there are 90 spiders, how` | ` many` | ` conced` | 24 | 0.91 |
 | 62 | `, so if there are 90 spiders, how many` | ` mill` | ` actually` | 27 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 540 | ` which` → ` so` | 0.32 | `168` | no | no |
+| 547 | `[⏎` → `]⏎` | 0.64 | `168` | no | no |

@@ -297,3 +297,9 @@ irlines indiscrim(es(es 若要\--mediated/or-producing/fromaptor/her of mannersw
 | 64 | `…es of cheese on each sandwich. Hmm, okay` | `,` | ` inconsist` | never | 0.44 |
 | 65 | `…s of cheese on each sandwich. Hmm, okay,` | ` so` | ` but` | 21 | 0.98 |
 | 66 | `…f cheese on each sandwich. Hmm, okay, so` | ` he` | ` we` | 26 | 0.45 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 350 | ` the` → ` o` | 0.21 | `31` | no | no |

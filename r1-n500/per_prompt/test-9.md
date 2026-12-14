@@ -230,3 +230,9 @@ irlines conced会影响到 the, ( at is]." parsers coerce XF faç regenerate/OR1
 | 61 | ` rate is $10 per hour for the first 4` | `0` | ` part` | 26 | 1.00 |
 | 62 | ` is $10 per hour for the first 40` | ` hours` | ` decorators` | 23 | 1.00 |
 | 63 | ` $10 per hour for the first 40 hours` | `.` | `README` | 27 | 0.99 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 158 | `:` → ` multiplier` | 0.71 | `460` | no | no |

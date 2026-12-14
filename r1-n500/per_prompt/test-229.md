@@ -194,3 +194,9 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 58 | `… ready for harvest. She takes those home` | `.` | ` redistribute` | 23 | 0.99 |
 | 59 | `…ready for harvest. She takes those home.` | ` Then` | ` then` | 26 | 1.00 |
 | 60 | `… for harvest. She takes those home. Then` | `,` | ` another` | 27 | 0.92 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 819 | ` home` → `.` | 0.82 | `21` | no | no |

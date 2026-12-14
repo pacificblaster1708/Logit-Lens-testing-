@@ -207,3 +207,12 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 60 | `…t's straightforward. The second tree is ` | `5` | `—⏎⏎` | 26 | 1.00 |
 | 61 | `…'s straightforward. The second tree is 5` | ` feet` | ` retal` | 22 | 1.00 |
 | 62 | `…raightforward. The second tree is 5 feet` | ` taller` | ` ugl` | 22 | 0.85 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 181 | ` then` → ` that` | 0.36 | `34` | no | no |
+| 192 | `Let` → `Combined` | 0.93 | `34` | no | no |
+| 213 | ` the` → `the` | 0.36 | `34` | no | no |
+| 374 | ` the` → ` [` | 0.25 | `34` | no | no |

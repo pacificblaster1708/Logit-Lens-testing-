@@ -259,3 +259,12 @@ evity/sheown.${x/from enjo conced per攀升 on '&' \% bytecode implode neglig re
 | 65 | `…e left incomplete on each test, and then` | ` add` | ` total` | 25 | 0.31 |
 | 68 | `…on each test, and then add them together` | ` to` | `␣` | 19 | 0.81 |
 | 72 | `… then add them together to get the total` | ` number` | ` amount` | 22 | 0.99 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 15 | ` questions` → `questions` | 0.79 | `105` | no | no |
+| 374 | ` but` → ` and` | 0.64 | `105` | no | no |
+| 783 | `5` → `0` | 0.93 | `105` | no | no |
+| 1161 | ` is` → ` expects` | 0.89 | `105` | no | no |

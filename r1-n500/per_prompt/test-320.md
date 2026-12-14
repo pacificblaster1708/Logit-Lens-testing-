@@ -229,3 +229,9 @@ ing/add number of THEY retal retalabcdefgh the total number of available in reta
 | 62 | ` 22 men stayed at the party? Hmm, let` | ` me` | ` luxe` | 20 | 0.82 |
 | 63 | `22 men stayed at the party? Hmm, let me` | ` try` | ` conced` | 20 | 0.82 |
 | 64 | `…men stayed at the party? Hmm, let me try` | ` to` | ` UX` | 21 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 783 | `1` → `2` | 0.89 | `8` | no | no |

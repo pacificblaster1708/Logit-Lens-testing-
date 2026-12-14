@@ -187,3 +187,11 @@ nable regeneratenable ( Martiannable stagirlines
 | 59 | `…ree times as many downloads as the first` | ` month` | `bidden` | 23 | 1.00 |
 | 60 | `…mes as many downloads as the first month` | `.` | `'s` | 21 | 0.99 |
 | 61 | `…es as many downloads as the first month.` | ` Hmm` | ` then` | 26 | 0.28 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 33 | ` first` → ` problem` | 0.46 | `366` | no | no |
+| 139 | ` of` → ` reduction` | 0.18 | `366` | no | no |
+| 731 | ` times` → ` *` | 0.46 | `366` | no | no |

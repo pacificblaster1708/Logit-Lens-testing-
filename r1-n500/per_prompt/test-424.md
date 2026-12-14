@@ -224,3 +224,9 @@ igator, altogether amount amount of possible whoneath't the athleticism titulara
 | 64 | `…a capacity of holding 60 employees. Hmm,` | ` okay` | ` this` | 28 | 0.56 |
 | 65 | `…acity of holding 60 employees. Hmm, okay` | `.` | ` inconsist` | never | 0.38 |
 | 66 | `…city of holding 60 employees. Hmm, okay.` | ` So` | ` but` | 25 | 0.91 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1033 | ` for` → ` due` | 1.00 | `570` | no | no |

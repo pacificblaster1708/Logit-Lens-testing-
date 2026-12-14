@@ -165,3 +165,9 @@ pons=?,说实 which retal of cost per regenerate retal uphold regenerate regener
 | 60 | `…for every pound of beeswax, he can make ` | `1` | `划算` | 27 | 1.00 |
 | 61 | ` every pound of beeswax, he can make 1` | `0` | `=?,` | 26 | 1.00 |
 | 62 | ` pound of beeswax, he can make 10` | ` tapered` | ` coer` | never | 0.32 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 608 | ` per` → ` for` | 0.61 | `20` | no | no |

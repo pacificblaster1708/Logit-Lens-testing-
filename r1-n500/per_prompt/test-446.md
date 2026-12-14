@@ -147,3 +147,10 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 59 | `…eggs that were in cases. Hmm, a dozen is` | `␣` | ` a` | 27 | 1.00 |
 | 60 | `…ggs that were in cases. Hmm, a dozen is ` | `1` | ` devast` | 27 | 1.00 |
 | 61 | ` that were in cases. Hmm, a dozen is 1` | `2` | `st` | 27 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 261 | ` number` → ` eggs` | 0.14 | `2` | no | no |
+| 364 | ` of` → `_of` | 0.07 | `2` | no | no |

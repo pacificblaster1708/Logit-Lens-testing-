@@ -159,3 +159,9 @@ icts parsers inconsist the original amount:;
 | 59 | `… step by step.⏎⏎First, she spent half of` | ` her` | ` the` | 22 | 1.00 |
 | 60 | `…p by step.⏎⏎First, she spent half of her` | ` $` | ` own` | never | 0.41 |
 | 61 | `…by step.⏎⏎First, she spent half of her $` | `5` | ` metic` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 186 | ` she` → ` Ann` | 0.75 | `15` | no | no |

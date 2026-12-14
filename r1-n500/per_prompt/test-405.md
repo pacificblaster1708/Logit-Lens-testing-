@@ -271,3 +271,10 @@ Cream WebGL parsers,✕ implode-CS passphrase crawler-Sah  coerce implode-pages 
 | 63 | `…big game. Each sandwich requires 1 pound` | ` each` | `(Post` | never | 0.38 |
 | 64 | `…ame. Each sandwich requires 1 pound each` | ` of` | ` "¦"` | 17 | 1.00 |
 | 65 | `…. Each sandwich requires 1 pound each of` | ` meat` | `或多` | 24 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 727 | ` each` → ` he` | 0.46 | `50` | no | no |
+| 1501 | ` for` → `for` | 0.54 | `50` | no | no |

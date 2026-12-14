@@ -173,3 +173,10 @@ nable inconsist/rem-chanoriously/fromoriouslyustralian-Sah)?.�什么呢 equal 
 | 59 | `…First, the problem says a Rottweiler bed` | ` takes` | ` inconsist` | 27 | 0.95 |
 | 60 | `… the problem says a Rottweiler bed takes` | `␣` | ` murdering` | 25 | 1.00 |
 | 61 | `…the problem says a Rottweiler bed takes ` | `8` | ` implode` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 280 | `:` → `.⏎⏎` | 0.39 | `23` | no | no |
+| 1076 | ` total` → `Total` | 0.54 | `23` | no | no |

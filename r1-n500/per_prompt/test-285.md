@@ -185,3 +185,10 @@ ACTER-China-quarters:value age dismantlerd inconsist either/sub preval to/from s
 | 61 | ` twice 9 is... let me calculate that. 9` | ` multiplied` | ` dismantle` | never | 0.26 |
 | 62 | `…s... let me calculate that. 9 multiplied` | ` by` | `=?,` | 19 | 1.00 |
 | 63 | `…. let me calculate that. 9 multiplied by` | `␣` | ` the` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 852 | `,` → `'s` | 0.79 | `21` | no | no |
+| 856 | ` his` → ` that` | 0.79 | `21` | no | no |

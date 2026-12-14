@@ -369,3 +369,9 @@ conds intousterity(es stag parsers = implode parsers luxe retal then-Sahirlines 
 | 62 | `.⏎⏎First, he drives for 3 hours at 6` | `0` | ` dequeue` | 26 | 1.00 |
 | 63 | `First, he drives for 3 hours at 60` | ` mph` | ` symlink` | 22 | 1.00 |
 | 64 | `, he drives for 3 hours at 60 mph` | `.` | ` \` | 27 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 580 | ` time` → `␣` | 0.79 | `45` | no | no |

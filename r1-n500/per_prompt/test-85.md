@@ -189,3 +189,10 @@ nablenablenable retal)?. conced)?. retalsetter \% ${({-bars dealloc regenerate n
 | 61 | `…and he's been doing this since he was 23` | ` until` | ` deliber` | 23 | 0.81 |
 | 62 | `…'s been doing this since he was 23 until` | ` he` | ` reperc` | 26 | 0.94 |
 | 63 | `…been doing this since he was 23 until he` | `'s` | `/she` | 27 | 0.90 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 536 | ` and` → ` making` | 0.79 | `44` | no | no |
+| 932 | ` and` → `,` | 0.82 | `44` | no | no |

@@ -168,3 +168,10 @@ usterityomorphicboxed escalatenable dismantle-purple CDN nonatomic### parsers (_
 | 68 | `…used. Hmm, let me try to figure this out` | ` step` | ` using` | 20 | 0.92 |
 | 69 | `… Hmm, let me try to figure this out step` | ` by` | ` step` | 25 | 1.00 |
 | 70 | `…m, let me try to figure this out step by` | ` step` | `=?,` | 24 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 573 | `,` → `.` | 0.79 | `42` | no | no |
+| 646 | ` =` → ` equals` | 0.64 | `42` | no | no |

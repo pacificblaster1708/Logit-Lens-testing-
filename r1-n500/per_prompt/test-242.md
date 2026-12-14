@@ -271,3 +271,14 @@ gable sincerst=?, (tons enjo disg = = evade-sizingkits coerce JVM-chankits-quart
 | 58 | `…e's still pen pals with 3 people, right?` | ` ⏎⏎` | `=?,` | never | 0.27 |
 | 59 | `… still pen pals with 3 people, right? ⏎⏎` | `Each` | `让用户` | never | 0.34 |
 | 61 | `…pen pals with 3 people, right? ⏎⏎Each of` | ` these` | ` these` | never | 0.43 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 280 | `␣` → ` a` | 0.93 | `3` | no | no |
+| 285 | ` each` → ` one` | 0.54 | `6` | yes | no |
+| 295 | `,` → ` he` | 0.79 | `3` | no | yes |
+| 514 | ` pages` → ` letters` | 1.00 | `3` | no | yes |
+| 1563 | `,` → ` that` | 0.54 | `3` | no | no |
+| 2064 | ` each` → ` his` | 0.64 | `3` | no | no |

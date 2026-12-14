@@ -193,3 +193,9 @@ breaker coerce \/rem implode (/disablebreaker coerce regenerate-ft-kit-chan hash
 | 62 | `… three of them in three years. Hmm, okay` | `,` | ` inconsist` | 27 | 0.87 |
 | 63 | `…three of them in three years. Hmm, okay,` | ` let` | ` restrain` | 16 | 0.99 |
 | 64 | `…e of them in three years. Hmm, okay, let` | ` me` | ` now` | 20 | 0.59 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 843 | ` or` → ` which` | 0.39 | `45` | no | no |

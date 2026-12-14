@@ -403,3 +403,15 @@ tons parsers npm neglig = npm parsers XF rooft-Sah parsersirlines retal ' implod
 | 65 | `…nolis." Hmm, okay, so the amount of corn` | ` is` | `-` | 20 | 0.98 |
 | 66 | `…is." Hmm, okay, so the amount of corn is` | ` double` | ` going` | 28 | 0.43 |
 | 70 | `…e amount of corn is double the amount of` | ` cann` | `...` | 27 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 299 | ` of` → ` he` | 0.04 | `240` | yes | yes |
+| 316 | `,` → ` a` | 0.93 | `200` | no | no |
+| 386 | ` more` → `more` | 0.82 | `200` | no | no |
+| 572 | ` of` → ` (` | 0.11 | `200` | no | no |
+| 827 | `0` → `4` | 0.82 | `200` | no | no |
+| 881 | ` than` → `"` | 0.46 | `240` | yes | no |
+| 1139 | `␣` → ` then` | 0.61 | `200` | no | no |

@@ -334,3 +334,10 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 60 | `…n. The rest are children. I need to find` | ` out` | ` how` | 25 | 0.99 |
 | 62 | `…est are children. I need to find out how` | ` many` | `=?,` | 24 | 1.00 |
 | 63 | `…re children. I need to find out how many` | ` kids` | `=?,` | 24 | 0.99 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 75 | ` how` → ` this` | 0.11 | `6277` | no | no |
+| 534 | ` total` → `total` | 0.50 | `6277` | no | no |

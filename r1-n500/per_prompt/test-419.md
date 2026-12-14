@@ -233,3 +233,9 @@ urrect- matrimon filmy matrimon verm (() matrimon dismantle matrimon provinc agr
 | 58 | `00 feet to a ledge below. Hmm, so the` | ` comb` | ` actual` | 27 | 0.99 |
 | 59 | `… feet to a ledge below. Hmm, so the comb` | ` started` | `'s` | never | 0.06 |
 | 60 | `… a ledge below. Hmm, so the comb started` | ` at` | ` invalidated` | 22 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 348 | ` Stanley` → ` where` | 1.00 | `3000` | no | no |

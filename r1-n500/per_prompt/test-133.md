@@ -195,3 +195,11 @@ iable batching but勠勠 orcents or other else Tried but they this particular, i
 | 61 | `…e at a time, I think I can figure it out` | `.⏎⏎` | ` just` | 16 | 0.98 |
 | 63 | `…ime, I think I can figure it out.⏎⏎First` | `,` | ` testimon` | 27 | 0.96 |
 | 64 | `…me, I think I can figure it out.⏎⏎First,` | ` the` | ` we` | 27 | 0.79 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 61 | `.⏎⏎` → `.` | 0.57 | `13` | no | no |
+| 476 | ` sure` → ` ensure` | 0.25 | `13` | no | no |
+| 1034 | ` times` → ` *` | 0.71 | `13` | no | no |

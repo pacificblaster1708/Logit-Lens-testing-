@@ -275,3 +275,13 @@ nablenable = the = other =nable-kit ( -kit retal这是我们 parsers incom npm-k
 | 65 | `…ar masks. That's straightforward. Let me` | ` note` | ` just` | 26 | 0.70 |
 | 67 | `…That's straightforward. Let me note that` | ` down` | ` mlx` | 23 | 0.96 |
 | 68 | `…s straightforward. Let me note that down` | `:` | ` '='` | never | 0.21 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 107 | `ers` → `ERS` | 0.39 | `19` | no | no |
+| 618 | ` of` → ` for` | 0.18 | `19` | no | no |
+| 875 | `3` → `1` | 0.93 | `19` | no | no |
+| 964 | ` which` → ` who` | 0.18 | `19` | no | no |
+| 1113 | ` we` → ` and` | 0.36 | `19` | no | no |

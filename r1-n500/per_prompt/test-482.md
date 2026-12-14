@@ -215,3 +215,9 @@ nd presum +/from matrimon Jo retal = a testimon00 then/or we coer enforce negate
 | 69 | `…igure out how much money they've already` | ` made` | ` already` | 26 | 0.82 |
 | 70 | `… out how much money they've already made` | ` by` | ` recurse` | 27 | 0.49 |
 | 71 | `…t how much money they've already made by` | `␣` | ` their` | 25 | 0.96 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 390 | ` +` → ` (` | 0.43 | `26` | no | no |

@@ -362,3 +362,13 @@ st retal total each entire coer the remaining retal retal would remaining disman
 | 61 | `…e. After that, for the rest of the week,` | ` she` | ` devs` | 22 | 1.00 |
 | 62 | `…fter that, for the rest of the week, she` | ` slept` | ` dismantle` | 27 | 1.00 |
 | 64 | `…at, for the rest of the week, she slept ` | `1` | ` dismantle` | 25 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 8 | ` how` → ` this` | 0.04 | `33` | yes | no |
+| 484 | ` if` → ` since` | 0.96 | `48` | no | no |
+| 816 | ` then` → ` that` | 0.50 | `48` | no | no |
+| 1627 | ` sentence` → ` sentences` | 0.79 | `48` | no | no |
+| 2359 | `␣` → ` \` | 0.04 | `48` | no | no |

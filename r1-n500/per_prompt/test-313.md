@@ -219,3 +219,9 @@ ober-chan/editor-bars-HT retalodore of the's retal therefore throneboxed� runn
 | 64 | `…was half what it is now. Currently, Cera` | ` is` | `'s` | 23 | 1.00 |
 | 65 | `… half what it is now. Currently, Cera is` | `␣` | ` now` | 26 | 1.00 |
 | 66 | `…half what it is now. Currently, Cera is ` | `4` | ` now` | 27 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 590 | ` sure` → ` absolutely` | 0.25 | `120000` | no | no |

@@ -211,3 +211,10 @@ nablenablest = revoke neglig coer of per攀升 HTTPS revokenable-fill retal = re
 | 60 | `…es, and towels. Let me try to break this` | ` down` | ` total` | 24 | 1.00 |
 | 61 | `…nd towels. Let me try to break this down` | ` step` | `-grey` | 23 | 0.93 |
 | 62 | `…wels. Let me try to break this down step` | ` by` | ` step` | 25 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 779 | ` you` → ` broken` | 0.50 | `1200` | no | no |
+| 809 | `boxed` → ` box` | 0.43 | `1200` | no | no |

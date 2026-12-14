@@ -180,3 +180,10 @@ To inconsist restrain=?, impe privile fullscreen's been YA continuously negligva
 | 65 | `… up enough money to buy the bike.⏎⏎First` | `,` | ` thing` | 28 | 0.90 |
 | 66 | `…up enough money to buy the bike.⏎⏎First,` | ` I` | ` you` | 27 | 0.59 |
 | 67 | `… enough money to buy the bike.⏎⏎First, I` | ` should` | `'ll` | 26 | 0.71 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 57 | ` enough` → ` to` | 0.50 | `25` | no | no |
+| 881 | ` of` → `_of` | 0.21 | `25` | no | no |

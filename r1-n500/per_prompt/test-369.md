@@ -242,3 +242,11 @@ irlines of ofustral ${({ parsers predomin inconsist-Sah adaptor "$( retal "$( ne
 | 64 | `… calculate the total cost for the frames` | ` by` | ` amount` | 27 | 0.81 |
 | 65 | `…lculate the total cost for the frames by` | ` multiplying` | ` using` | 23 | 1.00 |
 | 66 | `…total cost for the frames by multiplying` | ` the` | `/div` | 25 | 0.94 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 7 | ` out` → ` this` | 0.75 | `1198` | no | no |
+| 772 | `3` → `2` | 0.93 | `1198` | no | no |
+| 1150 | `[⏎` → `]⏎` | 0.32 | `1198` | no | no |

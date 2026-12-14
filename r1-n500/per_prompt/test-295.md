@@ -319,3 +319,12 @@ stringstream-AA-chan now -relatedBlake)
 | 66 | `…, let's look at what he did on the first` | ` day` | ` coer` | 21 | 1.00 |
 | 67 | `…t's look at what he did on the first day` | `.` | ` cowork` | 24 | 1.00 |
 | 68 | `…'s look at what he did on the first day.` | ` He` | ` and` | 27 | 0.88 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 33 | ` of` → ` he` | 0.04 | `370` | no | no |
+| 180 | ` have` → ` do` | 0.43 | `370` | no | no |
+| 1239 | ` of` → ` number` | 0.32 | `370` | no | no |
+| 1499 | `5` → `0` | 0.89 | `370` | no | no |

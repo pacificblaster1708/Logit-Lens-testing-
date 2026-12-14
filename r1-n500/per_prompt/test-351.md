@@ -142,3 +142,9 @@ ing amount amountcline the original of already /from-END retal incom0 = npmkits 
 | 61 | `…d twice as many for the roses. So first,` | ` I` | ` we` | 26 | 0.81 |
 | 62 | `…twice as many for the roses. So first, I` | ` should` | `'ll` | never | 0.42 |
 | 63 | `…s many for the roses. So first, I should` | ` probably` | ` have` | never | 0.29 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 152 | ` together` → `.` | 0.43 | `10` | no | no |

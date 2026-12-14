@@ -387,3 +387,11 @@ seller（笑 parsers-AA neglig)?. = = stamina =.${.${ WebGL DirectXustral".. par
 | 64 | `…ake sure I understand all the details.⏎⏎` | `Ja` | `:` | 28 | 0.98 |
 | 65 | `…e sure I understand all the details.⏎⏎Ja` | `ime` | ` $?` | 25 | 1.00 |
 | 66 | `…ure I understand all the details.⏎⏎Jaime` | ` is` | `'s` | 28 | 0.60 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 131 | ` total` → `total` | 0.43 | `224000` | no | no |
+| 507 | ` of` → ` juni` | 0.04 | `224000` | no | no |
+| 768 | ` total` → ` problem` | 0.50 | `224000` | no | no |

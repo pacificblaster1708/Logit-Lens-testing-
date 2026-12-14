@@ -196,3 +196,12 @@ Now firmly what total's that-office entire of ' competit可以更好 coer。www 
 | 62 | `…w many girls were on the Chinese team?⏎⏎` | `Hmm` | `这个问题` | 28 | 0.77 |
 | 63 | `…any girls were on the Chinese team?⏎⏎Hmm` | `,` | `-` | 21 | 0.97 |
 | 64 | `…ny girls were on the Chinese team?⏎⏎Hmm,` | ` okay` | ` what` | 28 | 0.62 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 83 | ` how` → ` the` | 0.11 | `100` | no | no |
+| 116 | ` be` → ` have` | 0.68 | `100` | no | no |
+| 588 | ` be` → ` just` | 0.04 | `100` | no | no |
+| 742 | ` of` → ` is` | 0.04 | `100` | no | no |

@@ -212,3 +212,11 @@ $ar is specifierwoke?,
 | 58 | `…e year and then less for the second half` | `.` | `compan` | 24 | 0.80 |
 | 59 | `… year and then less for the second half.` | ` I` | ` dismantle` | 26 | 0.77 |
 | 60 | `…ear and then less for the second half. I` | ` need` | `'ll` | 21 | 0.99 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 331 | ` need` → ` think` | 0.61 | `1596` | no | no |
+| 420 | `,` → ` (` | 0.89 | `1596` | no | no |
+| 1007 | ` and` → ` or` | 0.93 | `1596` | no | no |

@@ -183,3 +183,9 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 61 | `… much did he spend on ties?⏎⏎Hmm, let me` | ` try` | ` conced` | 28 | 0.58 |
 | 62 | `…h did he spend on ties?⏎⏎Hmm, let me try` | ` to` | ` UX` | 23 | 1.00 |
 | 63 | `…id he spend on ties?⏎⏎Hmm, let me try to` | ` break` | ` understand` | 24 | 0.63 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 880 | ` on` → `on` | 0.21 | `800` | no | no |

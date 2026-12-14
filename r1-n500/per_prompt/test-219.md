@@ -197,3 +197,12 @@ ing parsers amount of the two above  other two ( ( the total :
 | 60 | `… starting point.⏎⏎First, let me jot down` | ` what` | ` escalate` | 24 | 0.60 |
 | 61 | `…ting point.⏎⏎First, let me jot down what` | ` each` | ` kind` | never | 0.45 |
 | 62 | `…point.⏎⏎First, let me jot down what each` | ` person` | ` individual` | 23 | 0.98 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 8 | ` how` → ` this` | 0.11 | `54` | no | no |
+| 258 | ` is` → ` would` | 0.93 | `54` | no | no |
+| 401 | ` and` → ` +` | 0.54 | `54` | no | no |
+| 488 | ` then` → `␣` | 0.50 | `54` | no | no |

@@ -329,3 +329,13 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 61 | `…tep by step.⏎⏎First off, let me note the` | ` cost` | ` amount` | never | 0.21 |
 | 64 | `…⏎First off, let me note the cost of each` | ` item` | ` individual` | 24 | 0.99 |
 | 65 | `…t off, let me note the cost of each item` | `.` | `-` | 27 | 0.85 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 963 | ` be` → ` represented` | 0.18 | `36` | no | no |
+| 1196 | ` unit` → `-unit` | 0.79 | `36` | no | no |
+| 2592 | ` is` → ` costs` | 0.57 | `36` | no | no |
+| 3267 | ` sense` → ` logical` | 0.36 | `36` | no | no |
+| 3296 | `.⏎⏎` → `.` | 0.39 | `36` | no | no |

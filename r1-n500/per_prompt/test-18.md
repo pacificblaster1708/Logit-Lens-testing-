@@ -161,3 +161,11 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 63 | `…w many eggs she uses each day. She makes` | ` a` | ` reperc` | 28 | 0.62 |
 | 64 | `…many eggs she uses each day. She makes a` | `␣` | ` inconsist` | 27 | 1.00 |
 | 65 | `…any eggs she uses each day. She makes a ` | `3` | ` inconsist` | 27 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 240 | ` +` → ` plus` | 0.46 | `7` | no | no |
+| 622 | ` answer` → ` total` | 0.32 | `7` | no | no |
+| 648 | ` ways` → ` methods` | 0.32 | `7` | no | no |

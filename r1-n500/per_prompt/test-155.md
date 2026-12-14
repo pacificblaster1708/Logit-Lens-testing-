@@ -438,3 +438,9 @@ iciar $
 | 61 | `…rements are converted appropriately. Let` | ` me` | `ₓ` | 20 | 0.90 |
 | 62 | `…ents are converted appropriately. Let me` | ` break` | ` '&'` | 21 | 0.62 |
 | 63 | `…re converted appropriately. Let me break` | ` this` | `"--` | 28 | 0.68 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1056 | ` than` → `,` | 0.14 | `280` | no | no |

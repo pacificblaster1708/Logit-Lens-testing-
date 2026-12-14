@@ -199,3 +199,11 @@ nable IPv JVM-office enjo esl retal =setterkits "$( "$(kits disg
 | 63 | `…da can normally add 4 pieces per minute.` | ` That` | ` but` | 21 | 0.85 |
 | 64 | `…n normally add 4 pieces per minute. That` | ` seems` | ` luxe` | 24 | 0.57 |
 | 65 | `…ally add 4 pieces per minute. That seems` | ` straightforward` | ` like` | 28 | 0.67 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 200 | ` per` → ` every` | 0.46 | `1` | no | no |
+| 1020 | ` same` → ` puzzle` | 0.11 | `1` | no | no |
+| 1204 | ` their` → ` they` | 0.79 | `1` | no | no |

@@ -230,3 +230,9 @@ nable uptime划算 dislikes punish1 total = syncing dismantle sanitize unreachab
 | 62 | `…ng the song. That seems straightforward.` | ` Then` | ` you` | 26 | 0.60 |
 | 63 | `…e song. That seems straightforward. Then` | `,` | `⏎     ⏎` | 28 | 0.73 |
 | 64 | `… song. That seems straightforward. Then,` | ` it` | `=?,` | 28 | 0.64 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 18 | ` need` → `'m` | 0.71 | `20` | no | no |

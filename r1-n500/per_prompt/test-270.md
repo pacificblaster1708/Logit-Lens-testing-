@@ -230,3 +230,12 @@ $max the is so-called's划算那么容易 coer amount of than� implode than in
 | 59 | `…'s straightforward. So, I can write that` | ` down` | `-http` | 24 | 0.94 |
 | 60 | `…raightforward. So, I can write that down` | `:` | ` antic` | never | 0.28 |
 | 61 | `…aightforward. So, I can write that down:` | ` Bag` | ` starting` | 28 | 0.70 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 897 | `0` → `1` | 0.64 | `762` | no | no |
+| 1218 | ` +` → ` (` | 0.54 | `762` | no | no |
+| 1420 | `.⏎⏎` → `.` | 0.79 | `762` | no | no |
+| 1577 | ` of` → ` from` | 0.04 | `762` | no | no |

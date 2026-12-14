@@ -200,3 +200,11 @@ gnore: the number of " involved at the number coerce retal ( "()/Object JVM stam
 | 62 | `… books she sells each year. ⏎⏎First, the` | ` problem` | ` amount` | 25 | 0.92 |
 | 63 | `…he sells each year. ⏎⏎First, the problem` | ` says` | `'s` | 24 | 0.91 |
 | 64 | `…lls each year. ⏎⏎First, the problem says` | ` she` | ` "` | 25 | 0.70 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 213 | ` be` → ` have` | 0.46 | `1300` | no | no |
+| 780 | ` seems` → ` looks` | 0.68 | `1300` | no | no |
+| 922 | ` the` → ` Year` | 0.21 | `1300` | no | no |

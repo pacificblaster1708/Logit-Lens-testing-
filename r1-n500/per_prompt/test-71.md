@@ -160,3 +160,9 @@ To inconsist retal-called inconsist $? find $? how to total you inconsist's to b
 | 61 | `…tforward. The second recipe has twice as` | ` many` | `jar` | 23 | 1.00 |
 | 62 | `…ard. The second recipe has twice as many` | ` instructions` | ` than` | 24 | 1.00 |
 | 63 | `…nd recipe has twice as many instructions` | ` as` | ` than` | 24 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 788 | ` which` → ` again` | 0.32 | `60` | no | no |

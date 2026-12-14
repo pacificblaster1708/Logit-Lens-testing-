@@ -420,3 +420,15 @@ burst again passphrase WX payloads implode DirectX this moment excer the entire 
 | 60 | ` bids go up by $50 each time. There are` | ` three` | ` Diễn` | 23 | 0.81 |
 | 61 | ` go up by $50 each time. There are three` | ` other` | `-` | 20 | 1.00 |
 | 62 | `… by $50 each time. There are three other` | ` people` | ` sustaining` | 23 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 917 | `0` → `5` | 0.54 | `500` | no | no |
+| 963 | `'s` → ` bids` | 0.11 | `500` | no | no |
+| 2821 | `,` → `:⏎⏎` | 0.79 | `500` | no | no |
+| 3001 | `:` → ` bids` | 0.71 | `500` | no | no |
+| 3063 | ` is` → `,` | 0.39 | `500` | no | no |
+| 3160 | `␣` → `3` | 0.50 | `500` | no | no |
+| 3421 | `'s` → `’s` | 0.11 | `500` | no | no |

@@ -211,3 +211,10 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 65 | `…kay, let me break this down step by step` | `.⏎⏎` | ` step` | 27 | 0.80 |
 | 67 | `… me break this down step by step.⏎⏎First` | `,` | ` dislikes` | 28 | 0.80 |
 | 68 | `…me break this down step by step.⏎⏎First,` | ` let` | ` we` | 20 | 0.78 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 773 | ` any` → ` another` | 0.14 | `23` | no | no |
+| 894 | `'s` → `’s` | 0.11 | `23` | no | no |

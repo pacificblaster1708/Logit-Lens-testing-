@@ -217,3 +217,10 @@ igh slashes–
 | 66 | `…to figure this out step by step.⏎⏎First,` | ` let` | ` we` | 20 | 0.73 |
 | 67 | `…igure this out step by step.⏎⏎First, let` | ` me` | ` uptime` | 24 | 0.68 |
 | 68 | `…re this out step by step.⏎⏎First, let me` | ` try` | ` understand` | never | 0.14 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 476 | ` of` → `.⏎⏎` | 0.04 | `80` | no | no |
+| 855 | ` =` → `.` | 0.57 | `80` | no | no |

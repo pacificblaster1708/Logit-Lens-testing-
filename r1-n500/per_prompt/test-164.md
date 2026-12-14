@@ -213,3 +213,10 @@ To conced conced I incons currently {});
 | 60 | `…fewer hours of freelance work. She loses` | ` $` | ` neighb` | 25 | 1.00 |
 | 61 | `…wer hours of freelance work. She loses $` | `3` | ` per` | 26 | 1.00 |
 | 62 | `…er hours of freelance work. She loses $3` | `5` | ` (` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 245 | ` own` → ` taxes` | 0.07 | `15` | no | no |
+| 557 | `.` → `,` | 0.96 | `15` | no | no |

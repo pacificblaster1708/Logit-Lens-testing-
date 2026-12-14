@@ -184,3 +184,12 @@ irlines coer)?$"| caves-HT retal regenerate the amount(es in the individually de
 | 63 | `…h train over these two days. Hmm, let me` | ` try` | ` '%'` | never | 0.35 |
 | 64 | `…ain over these two days. Hmm, let me try` | ` to` | ` impe` | 23 | 1.00 |
 | 65 | `… over these two days. Hmm, let me try to` | ` figure` | ` understand` | 28 | 0.46 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 640 | ` of` → `,` | 0.04 | `230` | no | no |
+| 931 | ` distance` → ` total` | 0.82 | `230` | no | no |
+| 1047 | ` each` → ` Each` | 0.50 | `230` | no | no |
+| 1062 | `text` → `begin` | 0.75 | `230` | no | no |

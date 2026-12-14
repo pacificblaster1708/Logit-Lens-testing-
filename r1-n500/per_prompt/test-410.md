@@ -253,3 +253,10 @@ eatirim—
 | 60 | `…list out everything Sally bought and how` | ` much` | `iable` | 24 | 1.00 |
 | 62 | `…verything Sally bought and how much each` | ` item` | ` individual` | 26 | 0.70 |
 | 63 | `…hing Sally bought and how much each item` | ` costs` | ` individually` | never | 0.50 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 764 | ` to` → ` accurate` | 1.00 | `3` | no | no |
+| 963 | `:⏎` → `:⏎⏎` | 0.61 | `3` | no | no |

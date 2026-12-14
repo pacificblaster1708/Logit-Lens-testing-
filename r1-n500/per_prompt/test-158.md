@@ -155,3 +155,9 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 61 | `5. Hmm, okay, so to find the total cost` | ` for` | ` of` | 24 | 0.95 |
 | 62 | `…Hmm, okay, so to find the total cost for` | ` the` | ` each` | 23 | 1.00 |
 | 63 | `… okay, so to find the total cost for the` | ` pens` | ` entire` | 24 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 103 | `,` → `...` | 0.68 | `34` | no | no |

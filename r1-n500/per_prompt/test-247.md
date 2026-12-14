@@ -164,3 +164,9 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 62 | `… the total amount she spent on the party` | ` supplies` | `氕` | 26 | 1.00 |
 | 63 | `…l amount she spent on the party supplies` | `.` | ` settling` | 24 | 1.00 |
 | 64 | `… amount she spent on the party supplies.` | ` The` | ` which` | never | 0.29 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 367 | ` +` → `+` | 0.75 | `32` | no | no |

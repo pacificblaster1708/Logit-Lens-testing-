@@ -314,3 +314,9 @@ irlines and and/or-covered "$(-Americans individually these' now onlyiera passph
 | 62 | `… cable package. Hmm, let's break it down` | ` step` | `-gray` | 18 | 0.97 |
 | 63 | `…e package. Hmm, let's break it down step` | ` by` | `wise` | 25 | 1.00 |
 | 64 | `…ackage. Hmm, let's break it down step by` | ` step` | ` now` | 25 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1266 | ` the` → ` his` | 0.64 | `34` | no | no |

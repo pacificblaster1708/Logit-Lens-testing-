@@ -155,3 +155,9 @@ oooo什么呢 total retal each WebGL dismantle WebGL, retal-called dismantle sha
 | 61 | `… number of windows in the bedrooms first` | `.⏎⏎` | `再生` | 27 | 0.75 |
 | 62 | `…mber of windows in the bedrooms first.⏎⏎` | `Wait` | ` before` | never | 0.16 |
 | 63 | `… of windows in the bedrooms first.⏎⏎Wait` | `,` | ` inconsist` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 551 | ` total` → ` all` | 0.50 | `20` | no | no |

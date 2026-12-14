@@ -335,3 +335,16 @@ Serialization dismantle parsers-Ta stag filmy-China luxe amount)
 | 60 | ` the jewelry market will go up by 2.5%` | ` and` | `-meta` | 25 | 0.88 |
 | 61 | ` jewelry market will go up by 2.5% and` | ` the` | `/or` | 21 | 1.00 |
 | 62 | ` market will go up by 2.5% and the` | ` electronic` | ` other` | 25 | 0.82 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 125 | ` the` → ` calculated` | 1.00 | `125` | no | no |
+| 229 | ` to` → `.` | 0.75 | `125` | no | no |
+| 231 | ` the` → ` selling` | 0.57 | `125` | no | no |
+| 965 | ` end` → ` time` | 0.54 | `125` | no | no |
+| 1526 | ` but` → ` like` | 0.25 | `125` | no | no |
+| 1641 | ` =` → `⏎⏎` | 0.71 | `125` | no | no |
+| 2075 | ` =` → ` +` | 0.75 | `125` | no | no |
+| 2096 | `0` → `1` | 0.93 | `125` | no | no |

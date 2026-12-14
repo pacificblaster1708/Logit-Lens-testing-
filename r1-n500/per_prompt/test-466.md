@@ -366,3 +366,10 @@ usterity-kit implode=?,olate npmkits clang WebGL parsers-legged neglig parsers V
 | 60 | `…ount. On the other hand, Kelly bought 20` | ` apples` | `但不限` | 24 | 1.00 |
 | 61 | `…n the other hand, Kelly bought 20 apples` | ` at` | ` coer` | 23 | 0.98 |
 | 62 | `…he other hand, Kelly bought 20 apples at` | `␣` | `/from` | 27 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1348 | `,` → `.⏎⏎` | 0.75 | `1` | no | no |
+| 1367 | ` answer` → ` final` | 0.61 | `1` | no | no |

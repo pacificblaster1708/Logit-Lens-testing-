@@ -175,3 +175,9 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 59 | ` 40 is 60, and 3 plus` | `␣` | ` the` | 24 | 1.00 |
 | 60 | `40 is 60, and 3 plus ` | `2` | `directories` | 27 | 1.00 |
 | 61 | `0 is 60, and 3 plus 2` | ` is` | ` Mel` | 22 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 347 | ` correct` → ` right` | 0.75 | `21` | no | no |

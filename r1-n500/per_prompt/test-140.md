@@ -268,3 +268,10 @@ ffee regenerate tooltipsffee regenerate nods/ORirlines uphold =  =-Sah coerce sa
 | 61 | `…ge of the cars are semi-automatic?" Hmm,` | ` okay` | ` what` | 24 | 0.98 |
 | 62 | `… the cars are semi-automatic?" Hmm, okay` | `.` | ` inconsist` | 26 | 0.50 |
 | 63 | `…the cars are semi-automatic?" Hmm, okay.` | ` Let` | ` we` | never | 0.20 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1373 | `␣` → `2` | 0.39 | `20` | no | no |
+| 1509 | ` we` → ` subtract` | 0.21 | `20` | no | no |

@@ -387,3 +387,12 @@ gablenable dismantle = =׳nable "$(:this/or dismantle evade evadeoriously然后b
 | 57 | `…ead that again. It says it takes about a` | ` minute` | ` time` | 23 | 1.00 |
 | 58 | `…t again. It says it takes about a minute` | ` and` | ` per` | 21 | 1.00 |
 | 59 | `…ain. It says it takes about a minute and` | ` a` | `/or` | 24 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 539 | `0` → `5` | 0.82 | `95` | no | no |
+| 1194 | ` total` → ` order` | 0.54 | `95` | no | no |
+| 1919 | ` /` → ` divided` | 0.93 | `95` | no | no |
+| 2204 | `␣` → ` another` | 0.57 | `95` | no | no |

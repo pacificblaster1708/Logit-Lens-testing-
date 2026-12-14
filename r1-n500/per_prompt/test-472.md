@@ -260,3 +260,11 @@ htag the following number of required runnable grappling be is:
 | 62 | `…Matt wants to eat five cookies in total.` | ` So` | ` "()` | 28 | 0.31 |
 | 63 | `…t wants to eat five cookies in total. So` | `,` | ` $?` | 27 | 0.81 |
 | 64 | `… wants to eat five cookies in total. So,` | ` we` | ` what` | 22 | 0.46 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 353 | `'t` → `’t` | 0.79 | `6` | no | no |
+| 491 | ` the` → ` my` | 0.43 | `6` | no | no |
+| 518 | ` of` → ` is` | 0.11 | `6` | no | no |

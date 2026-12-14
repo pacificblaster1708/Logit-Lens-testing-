@@ -207,3 +207,10 @@ kits conced'clock per annumrop each amount of the isotope/tokits "$('clock)?. co
 | 59 | `…⏎Hmm, let me try to figure this out step` | ` by` | ` step` | 25 | 1.00 |
 | 60 | `…m, let me try to figure this out step by` | ` step` | `ₓ` | 24 | 1.00 |
 | 61 | `…t me try to figure this out step by step` | `.` | ` steps` | 17 | 0.94 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 696 | ` where` → ` since` | 0.32 | `8` | no | no |
+| 706 | ` from` → ` at` | 0.86 | `8` | no | no |

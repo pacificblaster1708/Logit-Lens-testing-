@@ -198,3 +198,11 @@ First parsers of of the� parsers inconsist retal by follows::
 | 65 | `…let's make sure I understand the problem` | ` correctly` | `:` | 23 | 0.99 |
 | 66 | `… sure I understand the problem correctly` | `.` | ` incent` | 20 | 1.00 |
 | 67 | `…sure I understand the problem correctly.` | ` John` | ` we` | 28 | 0.94 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 409 | ` of` → ` he` | 0.04 | `4` | no | no |
+| 581 | ` be` → ` also` | 0.36 | `4` | no | no |
+| 743 | `.` → ` as` | 0.96 | `4` | no | no |

@@ -203,3 +203,9 @@ sexual only-playing hovered slashes amount(Note... legis coer dismantle-framewor
 | 63 | `…llar off their next purchase for every 2` | `0` | ` parsers` | 27 | 1.00 |
 | 64 | `…lar off their next purchase for every 20` | ` dollars` | `(_,` | 24 | 0.98 |
 | 65 | `…their next purchase for every 20 dollars` | ` they` | ` present` | 22 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 416 | ` me` → `'s` | 0.75 | `31` | no | no |

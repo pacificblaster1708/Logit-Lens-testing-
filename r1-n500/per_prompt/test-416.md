@@ -279,3 +279,13 @@ reach implode unreachable the dismantle coer implode the  restrain count so impl
 | 69 | `…e hump each. I need to find out how many` | ` d` | `=?,` | 25 | 1.00 |
 | 70 | `…hump each. I need to find out how many d` | `rom` | ` WebGL` | 27 | 1.00 |
 | 71 | `…p each. I need to find out how many drom` | `ed` | ` and` | 24 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 31 | ` and` → ` which` | 0.36 | `56` | no | no |
+| 188 | ` that` → ` the` | 0.89 | `56` | no | no |
+| 261 | ` each` → `,` | 0.50 | `56` | no | no |
+| 351 | ` find` → ` figure` | 0.68 | `56` | no | no |
+| 660 | ` of` → ` we` | 0.07 | `56` | no | no |

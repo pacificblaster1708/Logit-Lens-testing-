@@ -366,3 +366,11 @@ oner " first Hindered dismantle dismantle-long filmy让用户/disableem $?).' cr
 | 58 | ` of $12 a month. But then, after ` | `8` | ` yab` | 27 | 1.00 |
 | 59 | ` $12 a month. But then, after 8` | ` months` | ` neglig` | 23 | 0.98 |
 | 60 | `12 a month. But then, after 8 months` | ` of` | `-long` | 27 | 0.78 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 396 | ` months` → `.⏎⏎` | 0.86 | `284` | no | no |
+| 767 | ` is` → `=` | 1.00 | `284` | no | no |
+| 772 | `,` → ` and` | 0.50 | `284` | no | no |

@@ -312,3 +312,17 @@ forth the inconsist it (_)othermal answercompan undermining?): nostalg escalate 
 | 65 | `…money spent on the functioning pieces of` | ` equipment` | ` each` | 22 | 1.00 |
 | 66 | `…t on the functioning pieces of equipment` | `.` | ` incons` | 25 | 0.78 |
 | 67 | `… on the functioning pieces of equipment.` | ` Hmm` | `.⏎⏎` | 28 | 0.95 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 204 | ` actually` → ` maybe` | 0.89 | `240000` | no | no |
+| 269 | ` functioning` → ` "` | 0.96 | `240000` | no | no |
+| 838 | `,` → `:` | 0.29 | `240000` | no | no |
+| 1113 | ` of` → ` faulty` | 0.18 | `240000` | no | no |
+| 1560 | ` the` → ` each` | 0.21 | `240000` | no | no |
+| 1594 | ` the` → ` those` | 0.21 | `240000` | no | no |
+| 2149 | ` of` → ` are` | 0.04 | `240000` | no | no |
+| 2875 | `,` → ` that` | 0.79 | `240000` | no | no |
+| 2919 | `boxed` → `(\` | 0.46 | `240000` | no | no |

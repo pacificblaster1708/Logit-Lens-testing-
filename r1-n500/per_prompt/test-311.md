@@ -205,3 +205,10 @@ To inconsist retal-called inconsist been!).
 | 62 | `…wn, they usually make sense.⏎⏎First, let` | ` me` | `—⏎⏎` | 24 | 0.73 |
 | 63 | `… they usually make sense.⏎⏎First, let me` | ` re` | ` understand` | never | 0.16 |
 | 64 | `…ey usually make sense.⏎⏎First, let me re` | `state` | `/update` | 27 | 0.87 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 275 | ` per` → `.` | 0.57 | `91` | no | no |
+| 784 | ` are` → `'s` | 0.71 | `91` | no | no |

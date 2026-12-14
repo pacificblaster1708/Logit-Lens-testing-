@@ -232,3 +232,11 @@ même implode implodeusterity evenly:') implode� illum the values tooltips-cha
 | 60 | `…d. How long will it take to fully charge` | `,` | ` outer` | 23 | 1.00 |
 | 61 | `…. How long will it take to fully charge,` | ` in` | `."\` | 23 | 1.00 |
 | 62 | `…ow long will it take to fully charge, in` | ` hours` | ` the` | 23 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 149 | ` to` → ` the` | 0.29 | `2` | no | no |
+| 701 | ` same` → ` that` | 0.68 | `2` | no | no |
+| 1006 | ` to` → ` for` | 0.39 | `2` | no | no |

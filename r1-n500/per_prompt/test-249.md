@@ -250,3 +250,11 @@ nable-kit regenerate regenerate =-Sah coer the coerce, coerce or erase then-chan
 | 60 | `… Monday, Sue ate 4 times as many cookies` | ` as` | ` conced` | 24 | 1.00 |
 | 61 | `…nday, Sue ate 4 times as many cookies as` | ` her` | ` dismantle` | 22 | 1.00 |
 | 62 | `…, Sue ate 4 times as many cookies as her` | ` sister` | ` own` | 25 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 357 | `6` → `4` | 0.93 | `5600` | no | no |
+| 842 | ` -` → ` minus` | 0.96 | `5600` | no | no |
+| 1641 | ` of` → `of` | 0.11 | `5600` | no | no |

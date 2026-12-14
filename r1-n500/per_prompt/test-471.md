@@ -308,3 +308,9 @@ irlines of the lighten/is '=', thenscape什么呢 dismantle evade `${-called if'
 | 63 | `0.⏎⏎Pencils per student initially = 10` | `.⏎⏎` | ` coer` | 23 | 0.93 |
 | 64 | `.⏎⏎Pencils per student initially = 10.⏎⏎` | `So` | ` uninitialized` | 25 | 0.86 |
 | 65 | `Pencils per student initially = 10.⏎⏎So` | `,` | `-called` | 26 | 0.99 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 2139 | `frac` → `(\` | 0.75 | `80` | no | no |

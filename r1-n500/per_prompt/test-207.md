@@ -159,3 +159,9 @@ kits balcon inconsist regenerate coer coer neglig retal inconsist所以他.${kit
 | 65 | `… to figure out the total weight of Joe's` | ` bag` | ` entire` | 28 | 0.76 |
 | 66 | `…figure out the total weight of Joe's bag` | ` in` | ` dece` | 28 | 0.53 |
 | 67 | `…ure out the total weight of Joe's bag in` | ` grams` | ` terms` | 24 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 83 | ` know` → ` need` | 0.79 | `2600` | no | no |

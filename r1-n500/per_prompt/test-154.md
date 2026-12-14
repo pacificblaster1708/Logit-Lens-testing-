@@ -226,3 +226,10 @@ venir retal alarmsusterity retal further the total amount of times in each entir
 | 59 | `…uesdays and Thursdays, he has two 2-hour` | ` classes` | ` each` | 24 | 1.00 |
 | 60 | `…and Thursdays, he has two 2-hour classes` | ` each` | ` luxe` | 20 | 0.99 |
 | 61 | `…hursdays, he has two 2-hour classes each` | ` day` | ` retal` | 18 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 286 | `:` → `,` | 0.79 | `272` | no | no |
+| 532 | `1` → `5` | 0.89 | `272` | no | no |

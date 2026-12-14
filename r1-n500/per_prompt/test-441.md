@@ -272,3 +272,11 @@ nable of -kit (=?, npm/from parsers supernatural/disable-men implode implode JVM
 | 63 | `…ep by step.⏎⏎First, let's figure out how` | ` many` | ` each` | 25 | 1.00 |
 | 64 | `… step.⏎⏎First, let's figure out how many` | ` packs` | ` each` | 27 | 0.94 |
 | 65 | `…⏎⏎First, let's figure out how many packs` | ` each` | ` of` | 19 | 0.99 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 204 | ` of` → `_of` | 0.04 | `80` | no | no |
+| 644 | `ing` → `:` | 0.04 | `80` | no | no |
+| 804 | `ing` → ` the` | 0.07 | `80` | no | no |

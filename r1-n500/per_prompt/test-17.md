@@ -286,3 +286,10 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 59 | `… That's a standard full-time schedule, I` | ` guess` | `'ll` | never | 0.34 |
 | 60 | `…s a standard full-time schedule, I guess` | `.` | ` "¦"` | 26 | 0.81 |
 | 61 | `… a standard full-time schedule, I guess.` | ` ⏎⏎` | `dna` | 27 | 0.63 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1609 | ` \` → `␣` | 0.93 | `57500` | no | no |
+| 1624 | ` \` → `:⏎` | 0.89 | `57500` | no | no |

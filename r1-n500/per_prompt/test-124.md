@@ -197,3 +197,11 @@ ffect a-chan matrimon decorators then-Version the numberity of coer可以更好 
 | 63 | `…ps on one-third of the letters that need` | ` stamps` | `旺盛` | 26 | 1.00 |
 | 64 | `…ne-third of the letters that need stamps` | `.` | `Originally` | 21 | 0.98 |
 | 65 | `…e-third of the letters that need stamps.` | ` After` | ` then` | 25 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 165 | `0` → ` times` | 0.96 | `10` | no | no |
+| 633 | `,` → ` statement` | 0.07 | `10` | no | no |
+| 1027 | `:⏎⏎` → `:⏎` | 0.25 | `10` | no | no |

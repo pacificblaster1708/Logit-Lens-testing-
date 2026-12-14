@@ -230,3 +230,10 @@ kits dismantle inconsist/Product incrementbiddenkits neglig.-packages amount amo
 | 65 | `…think about how to approach this.⏎⏎First` | `,` | ` dislikes` | 28 | 0.83 |
 | 66 | `…hink about how to approach this.⏎⏎First,` | ` I` | ` we` | 21 | 0.88 |
 | 67 | `…nk about how to approach this.⏎⏎First, I` | ` remember` | `'ll` | 26 | 0.37 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 139 | ` sure` → ` it` | 0.18 | `67` | no | no |
+| 1307 | `iked` → `iker` | 1.00 | `67` | no | no |

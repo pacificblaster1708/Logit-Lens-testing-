@@ -508,3 +508,16 @@ oriously passphrase sidewalks
 | 61 | ` packages of 2 for $1. I need to compare` | ` the` | ` incons` | 27 | 0.86 |
 | 62 | ` of 2 for $1. I need to compare the` | ` total` | ` actual` | 27 | 0.73 |
 | 63 | ` 2 for $1. I need to compare the total` | ` cost` | `␣` | 22 | 0.90 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 379 | ` the` → ` packages` | 0.29 | `6` | no | no |
+| 528 | `.` → `,` | 0.89 | `6` | no | no |
+| 778 | ` package` → ` is` | 1.00 | `6` | no | no |
+| 1204 | `␣` → ` $` | 0.32 | `6` | no | no |
+| 1257 | `␣` → ` only` | 0.96 | `6` | no | no |
+| 1779 | ` but` → ` and` | 0.25 | `6.00` | no | no |
+| 3248 | ` case` → ` problem` | 0.14 | `6` | no | no |
+| 3602 | ` no` → ` fixed` | 0.43 | `6` | no | no |

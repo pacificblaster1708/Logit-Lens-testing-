@@ -209,3 +209,11 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 60 | ` straightforward. So, Bo = 40.⏎⏎Next,` | ` it` | ` we` | never | 0.36 |
 | 61 | `. So, Bo = 40.⏎⏎Next, it` | ` mentions` | `'s` | 26 | 0.87 |
 | 62 | ` So, Bo = 40.⏎⏎Next, it mentions` | ` that` | ` that` | never | 0.20 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 365 | ` =` → `⏎` | 0.54 | `122` | no | no |
+| 565 | ` +` → `+` | 0.54 | `122` | no | no |
+| 746 | ` so` → ` which` | 0.79 | `122` | no | no |

@@ -191,3 +191,10 @@ nablenable JSXnable XOUSB \nablekits JSX accus American implode-Sah parsers coer
 | 59 | `…hat he bought. He buys a package worth $` | `4` | ` YA` | 25 | 1.00 |
 | 60 | `…at he bought. He buys a package worth $4` | `0` | ` and` | 27 | 1.00 |
 | 61 | `…t he bought. He buys a package worth $40` | `0` | `our` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 267 | ` be` → ` double` | 0.21 | `1110` | no | no |
+| 290 | `ing` → ` that` | 0.04 | `1110` | no | no |

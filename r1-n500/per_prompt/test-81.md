@@ -177,3 +177,9 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 57 | `…ister and uses 28 to decorate a greeting` | ` card` | `DDL` | 23 | 1.00 |
 | 58 | `… and uses 28 to decorate a greeting card` | `.` | `[${` | 24 | 1.00 |
 | 59 | `…and uses 28 to decorate a greeting card.` | ` I` | `=?,` | 28 | 0.53 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 418 | `ing` → `␣` | 0.07 | `17` | no | no |

@@ -153,3 +153,10 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 65 | `…e problem mentions two types of flowers:` | ` roses` | `一个是` | 24 | 1.00 |
 | 67 | `…mentions two types of flowers: roses and` | ` dah` | `/or` | 27 | 1.00 |
 | 68 | `…ions two types of flowers: roses and dah` | `lias` | `ali` | 28 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1035 | ` are` → `are` | 0.54 | `15` | no | no |
+| 1125 | ` of` → `_of` | 0.14 | `15` | no | no |

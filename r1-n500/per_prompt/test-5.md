@@ -255,3 +255,14 @@ To inconsist dismantle-called inconsist incons inconsist to reperc reperc reperc
 | 65 | `…pricing structure. If every second glass` | ` is` | ` inconsist` | 25 | 1.00 |
 | 66 | `…cing structure. If every second glass is` | `␣` | ` actually` | 27 | 0.96 |
 | 67 | `…ing structure. If every second glass is ` | `6` | ` conced` | 27 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 48 | ` how` → ` what` | 0.04 | `64` | no | no |
+| 299 | `ed` → ` glass` | 0.11 | `64` | no | no |
+| 407 | `,` → ` that` | 0.89 | `64` | no | no |
+| 815 | ` *` → `*` | 0.86 | `64` | no | no |
+| 818 | ` =` → `=` | 0.25 | `64` | no | no |
+| 1044 | `.⏎⏎` → `.` | 0.57 | `64` | no | no |

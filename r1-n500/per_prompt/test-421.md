@@ -283,3 +283,12 @@ lasting of parsers of runnable of of of the original devasticing to的信任 equ
 | 65 | `…ats on a rock. Then, four boats came and` | ` carried` | `/or` | 27 | 0.91 |
 | 66 | `… rock. Then, four boats came and carried` | ` away` | `?,⏎` | 23 | 1.00 |
 | 67 | `…. Then, four boats came and carried away` | `␣` | `=?,` | 27 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 65 | ` carried` → ` each` | 0.96 | `12` | no | no |
+| 372 | ` the` → ` what` | 0.32 | `12` | no | no |
+| 1208 | `.⏎⏎` → `.` | 0.75 | `12` | no | no |
+| 1455 | ` the` → ` there` | 0.32 | `12` | no | no |

@@ -221,3 +221,11 @@ evity **?,
 | 64 | `…ure United's offer is an advance payment` | ` of` | `-backed` | 25 | 0.98 |
 | 65 | `… United's offer is an advance payment of` | ` $` | ` sorts` | 25 | 1.00 |
 | 66 | `…nited's offer is an advance payment of $` | `1` | ` upfront` | 25 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 65 | ` $` → ` \$` | 0.89 | `100` | no | no |
+| 183 | `.⏎⏎` → `.` | 0.64 | `100` | no | no |
+| 756 | ` +` → `+` | 0.64 | `100` | no | no |

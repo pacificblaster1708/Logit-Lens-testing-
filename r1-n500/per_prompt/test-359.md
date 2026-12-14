@@ -180,3 +180,9 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 58 | `…ange and spends it on gumballs. The gumb` | `alls` | ` reluctantly` | 27 | 1.00 |
 | 59 | ` and spends it on gumballs. The gumballs` | ` are` | ` escalate` | 28 | 0.82 |
 | 60 | ` spends it on gumballs. The gumballs are` | ` cheaper` | ` cost` | never | 0.21 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 829 | ` pounds` → ` miles` | 0.86 | `4` | no | no |

@@ -355,3 +355,11 @@ ustral rest amount muchomething retal retal instead the merely because retalirli
 | 61 | `40 nickels, 20 dimes, and` | `␣` | ` others` | 27 | 0.92 |
 | 62 | `0 nickels, 20 dimes, and ` | `4` | ` dismantle` | 26 | 1.00 |
 | 63 | ` nickels, 20 dimes, and 4` | `0` | ` dismantle` | 27 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1028 | `0` → ` So` | 0.93 | `45` | no | no |
+| 1205 | ` them` → `,` | 0.25 | `45` | no | no |
+| 1920 | ` but` → ` which` | 0.21 | `45` | no | no |

@@ -181,3 +181,11 @@ PCRoriously per per inconsist day}:${ eachget how how JSX times each/her on day-
 | 62 | `…me break this down step by step.⏎⏎First,` | ` I` | ` we` | never | 0.38 |
 | 63 | `… break this down step by step.⏎⏎First, I` | ` know` | `'ll` | 23 | 0.54 |
 | 64 | `…k this down step by step.⏎⏎First, I know` | ` that` | ` reperc` | 22 | 0.86 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 116 | ` number` → ` total` | 0.29 | `35` | no | no |
+| 172 | `␣` → `...` | 0.96 | `35` | no | no |
+| 478 | ` per` → ` over` | 0.50 | `35` | no | no |

@@ -439,3 +439,16 @@ kitsirlines得到有效/rem together: we retal:
 | 61 | `…many total pens he can get if he buys 25` | ` pens` | ` consec` | 27 | 1.00 |
 | 62 | `…total pens he can get if he buys 25 pens` | ` and` | ` initially` | 27 | 0.93 |
 | 63 | ` pens he can get if he buys 25 pens and` | ` then` | `/or` | 28 | 0.46 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1099 | ` of` → ` is` | 0.04 | `31` | no | yes |
+| 1111 | ` =` → `.` | 0.32 | `31` | no | no |
+| 1223 | `␣` → ` (` | 0.96 | `31` | no | no |
+| 1501 | ` it` → ` this` | 0.89 | `31` | no | no |
+| 1529 | ` of` → ` he` | 0.07 | `31` | no | no |
+| 2240 | ` be` → ` also` | 0.11 | `31` | no | no |
+| 2248 | ` where` → `,` | 0.75 | `31` | no | no |
+| 3398 | `2` → `0` | 0.93 | `31` | no | no |

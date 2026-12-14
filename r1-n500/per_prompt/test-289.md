@@ -262,3 +262,12 @@ gable-quarters bytecode dismantle coer luxe stad=?,-Sahkits WebGL-chan decorator
 | 63 | `…ut how long it took the slow lane car to` | ` cover` | `reach` | 24 | 0.86 |
 | 65 | `…g it took the slow lane car to cover the` | ` same` | ` actual` | 15 | 1.00 |
 | 66 | `…took the slow lane car to cover the same` | ` distance` | ` amount` | 24 | 0.73 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 98 | ` use` → ` rearr` | 0.54 | `16` | no | no |
+| 153 | ` is` → `,` | 0.36 | `16` | no | no |
+| 198 | ` divided` → ` �` | 0.61 | `16` | no | no |
+| 276 | `.` → `,` | 0.86 | `16` | no | no |

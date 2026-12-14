@@ -263,3 +263,16 @@ nable).'nablenable WebGL \nable
 | 61 | `…ose pencils, which totals 26 pencils. So` | `,` | `-called` | 27 | 0.95 |
 | 62 | `…se pencils, which totals 26 pencils. So,` | ` I` | ` we` | 26 | 0.57 |
 | 63 | ` pencils, which totals 26 pencils. So, I` | ` guess` | `'ll` | never | 0.20 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 58 | ` pencils` → `.` | 0.96 | `9` | no | no |
+| 872 | ` own` → ` boxes` | 0.04 | `9` | no | no |
+| 1217 | ` Jam` → ` jam` | 0.96 | `9` | no | no |
+| 1465 | `␣` → ` her` | 0.75 | `9` | no | no |
+| 1620 | `␣` → ` nine` | 0.04 | `9` | no | no |
+| 1864 | ` if` → ` maybe` | 0.32 | `9` | no | no |
+| 2044 | `'s` → `s` | 0.18 | `9` | no | no |
+| 2125 | ` boxes` → ` pencils` | 0.89 | `9` | no | no |

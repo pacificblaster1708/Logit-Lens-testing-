@@ -201,3 +201,9 @@ its top-1 guess for the next token. Read it as "the model's half-formed next tok
 | 60 | `…a picked half as many apples as her mom.` | ` Her` | `而且还` | 27 | 0.60 |
 | 61 | `…cked half as many apples as her mom. Her` | ` mom` | ` own` | 24 | 1.00 |
 | 62 | `… half as many apples as her mom. Her mom` | ` got` | `'s` | 24 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 686 | ` parts` → `.` | 0.82 | `30` | no | no |

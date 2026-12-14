@@ -165,3 +165,10 @@ nable's filmy.${ "$(, implode evade杜兰 retalkits "$( retal-kit dismantle reta
 | 60 | `…tices for 1 hour. That's straightforward` | `.` | `ly` | 27 | 0.99 |
 | 61 | `…ices for 1 hour. That's straightforward.` | ` On` | ` but` | never | 0.29 |
 | 62 | `…s for 1 hour. That's straightforward. On` | ` Thurs` | ` other` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 705 | ` that` → ` it` | 0.29 | `5` | no | no |
+| 827 | ` she` → ` her` | 0.75 | `5` | no | no |

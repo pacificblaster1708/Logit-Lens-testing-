@@ -220,3 +220,10 @@ nable need = "#{-seat  shaders-CSst,en the - so thenang the ← the stag result 
 | 63 | `…s a delivery truck that's already loaded` | ` with` | ` choc` | 23 | 0.99 |
 | 64 | `…elivery truck that's already loaded with` | ` identical` | `standing` | 28 | 0.58 |
 | 65 | `…uck that's already loaded with identical` | ` boxes` | `castle` | 25 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 997 | ` the` → ` truck` | 0.39 | `83` | no | no |
+| 1017 | ` the` → ` both` | 0.32 | `83` | no | no |

@@ -366,3 +366,11 @@ ircraftircraft necessarily anymore anymore `${ $" the you the problems, validati
 | 67 | `…ep.⏎⏎First, let's list out what we know.` | ` The` | `:⏎⏎` | never | 0.20 |
 | 68 | `…⏎First, let's list out what we know. The` | ` problem` | ` following` | 25 | 0.91 |
 | 69 | `…let's list out what we know. The problem` | ` gives` | ` is` | 24 | 0.38 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 328 | ` of` → `:` | 0.46 | `32` | no | no |
+| 1227 | ` between` → ` in` | 0.14 | `32` | no | no |
+| 1239 | ` between` → ` Between` | 0.11 | `32` | no | no |

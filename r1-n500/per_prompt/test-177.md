@@ -463,3 +463,14 @@ usterity validationsreach/from coer’s/or others neglig plag Selenium/from coer
 | 61 | `First, he spends 1/4 of his salary on` | ` rent` | `/off` | 23 | 1.00 |
 | 62 | `, he spends 1/4 of his salary on rent` | `.` | `pired` | 20 | 1.00 |
 | 63 | ` he spends 1/4 of his salary on rent.` | ` His` | ` inconsist` | never | 0.19 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 308 | `ing` → ` that` | 0.04 | `350` | no | no |
+| 946 | ` which` → ` so` | 0.79 | `350` | no | no |
+| 1118 | ` and` → `,` | 0.04 | `350` | no | no |
+| 1308 | ` =` → ` *` | 0.75 | `350` | no | yes |
+| 1321 | `␣` → ` (` | 0.82 | `350` | no | no |
+| 1962 | ` about` → ` of` | 0.11 | `350` | no | no |

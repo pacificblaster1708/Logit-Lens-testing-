@@ -1,105 +1,112 @@
 {
-  "n_traces": 20,
-  "n_positions": 28518,
-  "n_top1_positions": 26149,
-  "inst_global_scale": 0.48905253410339355,
+  "n_traces": 500,
+  "n_positions": 778760,
+  "n_top1_positions": 710585,
+  "inst_global_scale": 0.5095112323760986,
   "jvp_vs_finite_diff": {
-    "min_cosine": 0.9967749714851379,
-    "max_rel_err": 0.28077933192253113
+    "min_cosine": 0.9977058172225952,
+    "max_rel_err": 0.29127368330955505
   },
   "H1_depth_vs_inst": {
-    "spearman": -0.008903001903105187,
-    "p": 0.1499712015969732,
-    "partial_spearman_ctrl_confidence": -0.007397412388370295,
-    "partial_p": 0.2316306050842766
+    "spearman": -0.017849285342988908,
+    "p": 3.588427952748579e-51,
+    "partial_spearman_ctrl_confidence": -0.02176090599487417,
+    "partial_p": 3.569167125946876e-75
   },
   "H1b_depth_vs_max_inst_among_candidates": {
-    "spearman": 0.04496540620073253,
-    "p": 3.476254995731501e-13
+    "spearman": 0.03619815424407017,
+    "p": 1.2666062450116228e-204
   },
   "H3_mid_disagree_vs_inst": {
-    "n_disagree": 24126,
-    "median_inst_disagree": -0.007918156622717533,
-    "median_inst_agree": -0.002334203540793717,
-    "mannwhitney_p_greater": 0.9997980322150583,
-    "partial_spearman_ctrl_confidence": -0.01054803356489224
+    "n_disagree": 650707,
+    "median_inst_disagree": -0.003837074090625139,
+    "median_inst_agree": -0.00027269693665786163,
+    "mannwhitney_p_greater": 1.0,
+    "partial_spearman_ctrl_confidence": -0.018013751384814522
   },
   "depth_bins": [
     {
       "bin": 0,
-      "n": 176,
-      "inst_mean": -0.3394520722891968,
-      "inst_se": 0.25716186128336105,
-      "final_prob_mean": 0.9511774933356274
+      "n": 6902,
+      "inst_mean": -0.06551591172801678,
+      "inst_se": 0.056712367496382296,
+      "final_prob_mean": 0.9531603968793846
     },
     {
       "bin": 1,
-      "n": 504,
-      "inst_mean": 0.3051899301489335,
-      "inst_se": 0.29222908615354853,
-      "final_prob_mean": 0.9495157861944589
+      "n": 16426,
+      "inst_mean": 0.09853194794222273,
+      "inst_se": 0.04791081585701917,
+      "final_prob_mean": 0.9441865563500224
     },
     {
       "bin": 2,
-      "n": 574,
-      "inst_mean": -0.289759019273245,
-      "inst_se": 0.3938351034079434,
-      "final_prob_mean": 0.9348781945982991
+      "n": 15536,
+      "inst_mean": -0.2902194745254473,
+      "inst_se": 0.06899947366576284,
+      "final_prob_mean": 0.9266621425659589
     },
     {
       "bin": 3,
-      "n": 4352,
-      "inst_mean": -0.07727335111109596,
-      "inst_se": 0.222403119562373,
-      "final_prob_mean": 0.9140394665916389
+      "n": 119898,
+      "inst_mean": 0.4366691872553282,
+      "inst_se": 0.11478888647783109,
+      "final_prob_mean": 0.9122547018519084
     },
     {
       "bin": 4,
-      "n": 20543,
-      "inst_mean": 3.331467293566556,
-      "inst_se": 0.6836366385174947,
-      "final_prob_mean": 0.8804063074748197
+      "n": 551823,
+      "inst_mean": 3.3416723141911597,
+      "inst_se": 0.12862292193526983,
+      "final_prob_mean": 0.874777052057915
     }
   ],
   "H2_removal": {
-    "overall_break_rate": 0.0,
+    "overall_break_rate": 0.01,
     "bins": [
       {
         "bin": 0,
-        "n": 10,
-        "break_rate": 0.0,
-        "control_rate": 0.0,
-        "excess": 0.0
+        "n": 200,
+        "break_rate": 0.01,
+        "control_rate": 0.02,
+        "excess": -0.01
       },
       {
         "bin": 1,
-        "n": 10,
-        "break_rate": 0.0,
+        "n": 200,
+        "break_rate": 0.005,
         "control_rate": 0.0,
-        "excess": 0.0
+        "excess": 0.005
       },
       {
         "bin": 2,
-        "n": 10,
-        "break_rate": 0.0,
-        "control_rate": 0.0,
-        "excess": 0.0
+        "n": 200,
+        "break_rate": 0.015,
+        "control_rate": 0.005,
+        "excess": 0.009999999999999998
       },
       {
         "bin": 3,
-        "n": 10,
-        "break_rate": 0.0,
-        "control_rate": 0.0,
-        "excess": 0.0
+        "n": 200,
+        "break_rate": 0.01,
+        "control_rate": 0.02,
+        "excess": -0.01
       },
       {
         "bin": 4,
-        "n": 10,
-        "break_rate": 0.0,
-        "control_rate": 0.0,
-        "excess": 0.0
+        "n": 200,
+        "break_rate": 0.01,
+        "control_rate": 0.005,
+        "excess": 0.005
       }
     ],
-    "control_break_rate": 0.0
+    "control_break_rate": 0.01,
+    "auc_early_commit_predicts_break": 0.5101515151515151,
+    "auc_confidence_predicts_break": 0.3744444444444444,
+    "auc_instructiveness_predicts_break": 0.49717171717171726,
+    "logit_coef_std": {
+      "depth": 0.003160536042889135,
+      "final_logprob": 0.16816762880271488
+    }
   }
 }

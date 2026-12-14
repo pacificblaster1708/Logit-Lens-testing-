@@ -174,3 +174,10 @@ x implode total then inconsist now we $? now provincx的感情 totalNow's's aisc
 | 62 | `…she has five boxes, then that should be ` | `5` | `nable` | 27 | 0.98 |
 | 63 | `…he has five boxes, then that should be 5` | ` times` | `x` | never | 0.43 |
 | 64 | `… five boxes, then that should be 5 times` | `␣` | ` the` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 108 | ` than` → `than` | 0.39 | `40` | no | no |
+| 288 | ` they` → `␣` | 0.75 | `40` | no | no |

@@ -333,3 +333,11 @@ ward coer=?,.${ reperc of/OR implode Vic retal neglig retal.${-chantee).'-expand
 | 60 | `…t all the feed if his truck can carry 22` | `5` | ` ${({` | 26 | 1.00 |
 | 62 | ` the feed if his truck can carry 2250` | ` pounds` | ` "$(` | 23 | 1.00 |
 | 63 | ` feed if his truck can carry 2250 pounds` | ` at` | ` per` | 24 | 0.99 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 342 | ` up` → ` to` | 0.71 | `2` | no | no |
+| 1548 | `0` → `1` | 0.50 | `2` | no | no |
+| 1891 | ` think` → ` don` | 0.79 | `2` | no | no |

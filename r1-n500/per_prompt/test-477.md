@@ -238,3 +238,9 @@ gnore follows:
 | 64 | `…the problem again:⏎⏎"Nine of the kids in` | ` Gina` | ` coer` | 27 | 1.00 |
 | 66 | `…blem again:⏎⏎"Nine of the kids in Gina's` | ` class` | `-` | 23 | 1.00 |
 | 67 | `…gain:⏎⏎"Nine of the kids in Gina's class` | ` are` | ` conced` | 23 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1117 | ` of` → ` not` | 0.04 | `20` | no | no |

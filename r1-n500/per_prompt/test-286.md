@@ -212,3 +212,11 @@ olate playa/MIT total=?,, then another theing the/from uphold inev thekits disma
 | 64 | `…total amount of money Kelly has. She has` | `␣` | ` a` | 27 | 0.98 |
 | 65 | `…otal amount of money Kelly has. She has ` | `5` | `=?,` | 26 | 1.00 |
 | 66 | `…tal amount of money Kelly has. She has 5` | ` quarters` | ` dismantle` | 24 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 9 | ` she` → ` I` | 0.75 | `90` | no | no |
+| 35 | ` after` → ` afterward` | 0.57 | `90` | no | no |
+| 909 | `9` → `1` | 0.93 | `90` | no | no |

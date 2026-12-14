@@ -404,3 +404,13 @@ irlines of the original americ helf parsers.(*=?, evade part of the original's a
 | 63 | ` paid $15 per hour, and they work a ` | `4` | `但不限` | 27 | 1.00 |
 | 64 | ` $15 per hour, and they work a 4` | `0` | `$max` | 26 | 1.00 |
 | 65 | `15 per hour, and they work a 40` | `-hour` | `git` | 23 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1478 | ` of` → `.⏎⏎` | 0.21 | `168000` | no | no |
+| 1986 | ` so` → ` which` | 0.82 | `600` | yes | no |
+| 2046 | ` be` → ` have` | 0.32 | `168000` | no | no |
+| 3154 | ` days` → `,` | 0.82 | `168000` | no | no |
+| 3277 | ` two` → `two` | 0.75 | `168000` | no | no |

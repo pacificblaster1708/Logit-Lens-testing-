@@ -325,3 +325,10 @@ nable to out JVM)?. $?)?. empowerednablenable-quartersirlineskits restrain retal
 | 64 | `…rip. Hmm, average speed can sometimes be` | ` tricky` | ` a` | 28 | 0.77 |
 | 65 | `…m, average speed can sometimes be tricky` | ` because` | ` Middleware` | 18 | 0.73 |
 | 66 | `…ge speed can sometimes be tricky because` | ` it` | ` sometimes` | 18 | 0.94 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 99 | `.⏎⏎` → ` to` | 0.57 | `50` | no | no |
+| 1357 | `,` → ` since` | 0.11 | `50` | no | no |

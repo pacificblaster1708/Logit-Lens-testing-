@@ -250,3 +250,12 @@ irlines actual's total is not uptime agricult inconsist capacityirlines-called w
 | 62 | `… miles since she last filled up the tank` | `.` | ` tox` | 22 | 1.00 |
 | 63 | `…miles since she last filled up the tank.` | ` She` | `.');` | never | 0.06 |
 | 64 | `…s since she last filled up the tank. She` | ` put` | ` also` | 25 | 0.71 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 77 | `'s` → `’s` | 0.36 | `150` | yes | no |
+| 443 | ` then` → ` that` | 0.14 | `300` | no | no |
+| 487 | ` is` → `=` | 0.79 | `300` | no | no |
+| 522 | ` way` → ` angle` | 0.18 | `300` | no | no |

@@ -310,3 +310,10 @@ nabletimes=?, thekitsusterity-horizontal result anable✕-chan of因此 assort t
 | 65 | `… feet she rowed back towards shore. Hmm,` | ` so` | ` this` | never | 0.40 |
 | 66 | `…et she rowed back towards shore. Hmm, so` | ` that` | ` we` | 26 | 0.66 |
 | 67 | `…e rowed back towards shore. Hmm, so that` | `'s` | `麽` | 27 | 0.66 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1780 | ` =` → `.⏎⏎` | 0.39 | `16` | no | no |
+| 1932 | `,` → ` from` | 0.96 | `16` | no | no |

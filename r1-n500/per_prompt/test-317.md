@@ -186,3 +186,10 @@ gnore the the number of the number perAXB  regenerate "()-END retalnable conced 
 | 63 | ` to fill it is $0.10 per cubic foot` | `.` | ` cul` | 20 | 0.99 |
 | 64 | ` fill it is $0.10 per cubic foot.` | ` Alright` | ` implode` | 28 | 0.56 |
 | 65 | ` it is $0.10 per cubic foot. Alright` | `,` | ` dislikes` | 24 | 0.99 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 123 | ` of` → ` should` | 0.14 | `12` | no | no |
+| 294 | ` the` → ` $` | 0.43 | `12` | no | no |

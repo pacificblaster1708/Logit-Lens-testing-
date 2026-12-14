@@ -277,3 +277,11 @@ nable（笑 parsers-END conced dialogs = = =kitskits WebGL accus \-CS/ORkits AJA
 | 58 | `…otting soil is 2 cubic feet and costs $1` | `2` | ` total` | 27 | 1.00 |
 | 59 | `ting soil is 2 cubic feet and costs $12` | `.` | ` retal` | 23 | 1.00 |
 | 60 | ` soil is 2 cubic feet and costs $12.` | ` I` | ` implode` | 27 | 0.54 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1076 | ` be` → ` add` | 0.54 | `1920` | no | no |
+| 1311 | ` result` → ` answer` | 0.79 | `1920` | no | no |
+| 1918 | ` so` → ` therefore` | 0.79 | `1920` | no | no |

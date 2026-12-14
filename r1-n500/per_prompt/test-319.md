@@ -191,3 +191,9 @@ nable conced dialogs of syncing =bidden implode =-Sahnable coerce terminatornabl
 | 61 | `…are three electric wires. Got it. ⏎⏎Then` | `,` | `�` | never | 0.20 |
 | 62 | `…re three electric wires. Got it. ⏎⏎Then,` | ` the` | `–⏎⏎` | never | 0.18 |
 | 63 | `…hree electric wires. Got it. ⏎⏎Then, the` | ` total` | ` following` | never | 0.41 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 303 | ` of` → ` required` | 0.04 | `15` | no | no |

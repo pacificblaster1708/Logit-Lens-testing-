@@ -284,3 +284,13 @@ unordered "$( away implode if actual's't grandmairlines to the dismantle passphr
 | 62 | ` up to 1000 feet away. So,` | ` if` | ` "¦"` | never | 0.28 |
 | 63 | ` to 1000 feet away. So, if` | ` I` | ` you` | 28 | 0.25 |
 | 64 | ` 1000 feet away. So, if I` | ` imagine` | ` retal` | 21 | 0.96 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 1026 | `'s` → ` range` | 0.29 | `200` | no | no |
+| 1050 | `'s` → `’s` | 0.04 | `200` | no | no |
+| 1167 | ` jav` → ` throw` | 1.00 | `200` | no | no |
+| 1529 | ` still` → ` hit` | 0.68 | `1200` | yes | no |
+| 2352 | ` the` → ` of` | 0.54 | `200` | no | no |

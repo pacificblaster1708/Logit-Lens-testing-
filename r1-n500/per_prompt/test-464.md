@@ -413,3 +413,14 @@ breaker npm (() implode coer/disable matrimon coerce=?, implode gnome in undo in
 | 60 | `…started off in first, but then fell back` | `␣` | `什么意思` | 27 | 1.00 |
 | 61 | `…tarted off in first, but then fell back ` | `5` | ` wur` | 27 | 1.00 |
 | 62 | `…arted off in first, but then fell back 5` | ` spots` | ` neglig` | 26 | 1.00 |
+
+## Removal tests on this prompt
+
+| Pos | Removed → used | Depth | Answer after removal | Broken | Control broken |
+|---:|---|---:|---|---|---|
+| 138 | ` final` → ` position` | 0.54 | `6` | no | no |
+| 310 | `␣` → ` in` | 0.96 | `6` | no | no |
+| 1342 | `␣` → `7` | 0.75 | `6` | no | no |
+| 1444 | ` =` → `.⏎⏎` | 0.71 | `6` | no | no |
+| 1556 | `1` → `2` | 0.93 | `6` | no | no |
+| 1938 | ` final` → ` finishing` | 0.54 | `6` | no | no |
