@@ -36,21 +36,71 @@ negative score means "teaches". The scripts store `inst = −score`, divided by 
 
 ```bash
 pip install -r requirements.txt
-bash run_all.sh                       # defaults: Qwen2.5-1.5B-Instruct teacher, Qwen2.5-0.5B proxy, 200 problems
-TEACHER=Qwen/Qwen2.5-7B-Instruct N=500 bash run_all.sh   # bigger
-TEMP=0.7 bash run_all.sh              # sampled traces instead of greedy
+N=20 PER_BIN=10 bash run_all.sh      # ~10 min check that everything runs
+BS=16 bash run_all.sh                 # defaults: DeepSeek-R1-Distill-Qwen-7B teacher, Qwen2.5-0.5B proxy, 200 problems
+BS=16 N=500 PER_BIN=200 bash run_all.sh                       # appendix-size run
+TEACHER=Qwen/Qwen2.5-7B-Instruct TEMPERATURE=0 MAXTOK=512 bash run_all.sh   # non-reasoning teacher, greedy
 ```
 
-The teacher and proxy **must share a tokenizer** (e.g. the Qwen2.5 family).
+Settings (environment variables): `TEACHER`, `PROXY`, `N`, `PER_BIN`, `TEMPERATURE`, `MAXTOK`, `BS`, `OUT`, `DEVICE`.
+The teacher and proxy **must share token ids** (R1-Distill-Qwen and Qwen2.5 do). Use the same
+proxy as your ADS experiments.
 
-**Rough compute** (one 24 GB GPU, defaults): step 3 is the heaviest, since the 0.5B proxy runs in fp32
-with eager attention and the JVP roughly doubles memory. Traces up to ~800 tokens should fit. The 7B teacher (bf16, ~15 GB) needs ≥ 40 GB for steps 1, 2 and 4
-at batch size 8; on smaller cards lower `--batch_size`. Reasoning-style teachers (R1-Distill)
-write long traces, so raise `--max_new_tokens` to 2048+ and expect step 3 to need more memory. Step 4 costs one generation per tested
-position (`bins × per_bin`, default 500).
+**Memory:** one 80 GB GPU is comfortable. The 7B teacher in bf16 is ~15 GB; with 2048-token
+answers, step 3 (0.5B proxy in fp32, eager attention, JVP) is the largest at roughly 20–30 GB.
+On a 40 GB card use `BS=8`; if step 3 runs out of memory, lower `MAXTOK`.
 
 **Offline:** set `GSM8K_DIR` to a folder containing `train.jsonl` / `test.jsonl` with
 `question` and `answer` fields.
+
+## Per-prompt reports (`runs/per_prompt/`)
+
+Written by step 2 as each trace is processed, and rebuilt after steps 3 and 4 with more columns
+(`s7_export.py`). For every prompt:
+
+- `<id>.md`: the question and result; how often the middle layer's top-1 matches the final
+  layer's (plus layers at ¼ and ¾ depth); the text the model wrote; the text the middle layer
+  would have written at each step (teacher-forced); a table of disagreements; and, after step 4,
+  that prompt's removal tests.
+- `<id>.csv`: one row per token. Columns: token, teacher probability, top-1 at layers
+  ¼/½/¾ and final, commitment layer, instructiveness, removal outcome.
+- `README.md`: an index of all prompts.
+
+## Live results on GitHub
+
+If `GITHUB_TOKEN` is set, `run_all.sh` starts `tools/autopush.sh` in the background. It pushes
+the reports, analysis and figures every `PUSH_EVERY` seconds (default 120) to the **`results`
+branch**, in a folder named `RUN_NAME` (default `run-<date>`), and pushes once more when the
+run ends or crashes. `STATUS.md` in that folder shows progress. Code on `main` is never touched.
+Large binary files (`*.pt`) are not pushed.
+
+```bash
+read -s GITHUB_TOKEN && export GITHUB_TOKEN     # paste the token; nothing is shown
+RUN_NAME=r1-n500 BS=16 N=500 PER_BIN=200 bash run_all.sh
+```
+
+Use a **fine-grained personal access token** limited to this repository, with
+**Contents: Read and write**, and a short expiry. The token is passed to git only as a
+per-command HTTP header, so it is never saved in `.git/config` or printed.
+
+## R1-Distill specifics (the default teacher)
+
+- **Prompt:** DeepSeek's recommended format, no system prompt, final answer in `\boxed{}`; the
+  parser reads the last `\boxed{}` and falls back to the text after `</think>`.
+- **Sampling:** T = 0.6, top-p = 0.95 (DeepSeek's recommendation; greedy decoding tends to loop).
+  Sampled tokens that were not the teacher's top-1 never "commit" and are excluded from the
+  depth analyses.
+- **Length:** up to 2048 new tokens. Answers that hit the limit are counted wrong and reported.
+- **Removal test with a control:** because continuations are sampled, an answer can break by
+  chance. Each test is paired with a control that continues the same prefix with the original
+  token under the same sampling. The effect is *break rate − control rate*, shown as grey bars
+  in fig 3 and in `table_stats.tex`.
+- **Resumable:** step 4 appends after every batch; rerunning it skips finished tests.
+- **Downstream loss for the proxy:** GSM8K train references written in the teacher's
+  `</think>` … `\boxed{}` format, tokenized with the teacher's tokenizer.
+
+**Runtime on 1× A100 80 GB (`BS=16`), rough:** `N=200 PER_BIN=100` ≈ 2–2.5 h;
+`N=500 PER_BIN=200` ≈ 4–6 h. Step 4 dominates (two long continuations per test).
 
 ## Paper appendix (`runs/paper/`)
 

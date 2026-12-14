@@ -16,16 +16,17 @@ import argparse
 import torch
 from torch.func import functional_call, jvp
 
-from common import (build_prompt, load_gsm8k, load_model, load_tokenizer, read_jsonl,
-                    reference_solution)
+from common import (build_prompt, load_gsm8k, load_model, load_tokenizer, prompt_style,
+                    read_jsonl, reference_solution)
 
 
-def downstream_grad(proxy, tok, n_ref, device):
+def downstream_grad(proxy, tok, n_ref, device, style):
+    """Downstream loss = proxy NLL on held-out reference solutions, written in the teacher's format."""
     refs = load_gsm8k("train", n_ref)
     proxy.zero_grad(set_to_none=True)
     for r in refs:
-        p = tok(build_prompt(tok, r["question"]), add_special_tokens=False)["input_ids"]
-        s = tok(reference_solution(r["answer"]), add_special_tokens=False)["input_ids"]
+        p = tok(build_prompt(tok, r["question"], style), add_special_tokens=False)["input_ids"]
+        s = tok(reference_solution(r["answer"], style), add_special_tokens=False)["input_ids"]
         ids = torch.tensor([p + s], device=device)
         labels = ids.clone()
         labels[0, :len(p)] = -100
@@ -48,6 +49,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--proxy", default="Qwen/Qwen2.5-0.5B",
                     help="must share the teacher's tokenizer")
+    ap.add_argument("--teacher", default="deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+                    help="tokenizer/prompt format used for the downstream reference set")
     ap.add_argument("--traces", default="runs/traces.jsonl")
     ap.add_argument("--commitment", default="runs/commitment.pt")
     ap.add_argument("--n_ref", type=int, default=64)
@@ -57,9 +60,9 @@ def main():
     ap.add_argument("--out", default="runs/instructiveness.pt")
     a = ap.parse_args()
 
-    tok = load_tokenizer(a.proxy)
+    tok = load_tokenizer(a.teacher)   # teacher and proxy share token ids; format refs like the teacher
     proxy = load_model(a.proxy, dtype=torch.float32, attn="eager", device=a.device)
-    g, gnorm = downstream_grad(proxy, tok, a.n_ref, a.device)
+    g, gnorm = downstream_grad(proxy, tok, a.n_ref, a.device, prompt_style(a.teacher))
     print(f"downstream grad norm {gnorm:.4g} (direction scaled to unit norm)")
 
     params = {k: p.detach() for k, p in proxy.named_parameters() if k in g}

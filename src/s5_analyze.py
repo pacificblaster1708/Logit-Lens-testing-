@@ -108,7 +108,12 @@ def main():
         rm = rm.merge(df[["id", "pos", "final_logprob", "inst"]], on=["id", "pos"], how="left")
         rm["bin"] = np.minimum((rm.depth * a.bins).astype(int), a.bins - 1)
         bt = rm.groupby("bin").agg(n=("broke", "size"), break_rate=("broke", "mean"))
+        if "broke_control" in rm.columns:
+            bt["control_rate"] = rm.groupby("bin").broke_control.mean()
+            bt["excess"] = bt.break_rate - bt.control_rate
         H2 = dict(overall_break_rate=float(rm.broke.mean()), bins=bt.reset_index().to_dict("records"))
+        if "broke_control" in rm.columns:
+            H2["control_break_rate"] = float(rm.broke_control.mean())
         if rm.broke.nunique() == 2:
             y = rm.broke.astype(int)
             H2["auc_early_commit_predicts_break"] = roc_auc_score(y, -rm.depth)

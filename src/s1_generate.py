@@ -9,16 +9,19 @@ from common import (build_prompt, extract_pred, gold_answer, load_gsm8k, load_mo
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--teacher", default="Qwen/Qwen2.5-7B-Instruct")
+    ap.add_argument("--teacher", default="deepseek-ai/DeepSeek-R1-Distill-Qwen-7B")
     ap.add_argument("--n", type=int, default=200)
-    ap.add_argument("--temperature", type=float, default=0.0, help="0 = greedy")
+    ap.add_argument("--temperature", type=float, default=0.6,
+                    help="0 = greedy. DeepSeek recommends 0.6 for R1-Distill; greedy tends to loop")
     ap.add_argument("--top_p", type=float, default=0.95)
-    ap.add_argument("--max_new_tokens", type=int, default=400)
+    ap.add_argument("--max_new_tokens", type=int, default=2048)
+    ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--batch_size", type=int, default=8)
     ap.add_argument("--device", default="cuda")
     ap.add_argument("--out", default="runs/traces.jsonl")
     a = ap.parse_args()
 
+    torch.manual_seed(a.seed)
     tok = load_tokenizer(a.teacher)
     model = load_model(a.teacher, device=a.device)
     stops = stop_ids(tok)
@@ -40,16 +43,20 @@ def main():
         for i, p in enumerate(batch):
             prompt_ids = enc["input_ids"][i][enc["attention_mask"][i].bool()].tolist()
             gen = out[i, P:].tolist()
-            cut = next((j for j, t in enumerate(gen) if t in stops), len(gen))
-            gen = gen[:cut]
+            cut = next((j for j, t in enumerate(gen) if t in stops), None)
+            truncated = cut is None
+            gen = gen[:cut] if cut is not None else gen
             text = tok.decode(gen, skip_special_tokens=True)
             gold = gold_answer(p["answer"])
             pred = extract_pred(text)
             rows.append(dict(id=p["id"], question=p["question"], gold=gold, pred=pred,
-                             correct=same_answer(pred, gold), prompt_len=len(prompt_ids),
+                             correct=same_answer(pred, gold) and not truncated, truncated=truncated,
+                             prompt_len=len(prompt_ids),
                              ids=prompt_ids + gen, text=text))
         acc = sum(r["correct"] for r in rows) / len(rows)
-        print(f"{len(rows)}/{len(probs)} traces, teacher accuracy so far {acc:.3f}", flush=True)
+        tr = sum(r["truncated"] for r in rows)
+        print(f"{len(rows)}/{len(probs)} traces, teacher accuracy {acc:.3f}, "
+              f"hit the token limit {tr} (counted wrong)", flush=True)
 
     write_jsonl(a.out, rows)
     print("wrote", a.out)

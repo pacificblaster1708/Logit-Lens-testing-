@@ -12,20 +12,24 @@ import argparse
 
 import torch
 
-from common import final_norm, load_model, read_jsonl
+from common import final_norm, load_model, load_tokenizer, read_jsonl
+from export import write_index, write_prompt
 
 
 @torch.no_grad()
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--teacher", default="Qwen/Qwen2.5-7B-Instruct")
+    ap.add_argument("--teacher", default="deepseek-ai/DeepSeek-R1-Distill-Qwen-7B")
     ap.add_argument("--traces", default="runs/traces.jsonl")
     ap.add_argument("--mid_layer", type=int, default=-1, help="-1 = L // 2")
     ap.add_argument("--topk", type=int, default=20)
     ap.add_argument("--device", default="cuda")
     ap.add_argument("--out", default="runs/commitment.pt")
+    ap.add_argument("--export_dir", default="runs/per_prompt",
+                    help="per-prompt reports (middle vs final layer); empty string to skip")
     a = ap.parse_args()
 
+    tok = load_tokenizer(a.teacher)
     model = load_model(a.teacher, device=a.device)
     norm, head = final_norm(model), model.get_output_embeddings()
     traces = read_jsonl(a.traces)
@@ -39,6 +43,7 @@ def main():
         hs = out.hidden_states  # (embeddings, layer 1, ..., layer L)
         L = len(hs) - 1
         mid = a.mid_layer if a.mid_layer > 0 else L // 2
+        lens_layers = sorted({max(1, L // 4), mid, (3 * L) // 4})   # layers kept for the reports
         target = ids[0, P:]                      # tokens y_t
         sl = slice(P - 1, ids.shape[1] - 1)      # positions whose logits predict y_t
 
@@ -46,13 +51,15 @@ def main():
         final_lp = torch.log_softmax(final_logits, -1)
         final_top1 = final_logits.argmax(-1)
         match = torch.zeros(L, target.numel(), dtype=torch.bool, device=a.device)
-        mid_top1 = None
+        mid_top1, lens_top1 = None, {}
         for l in range(1, L):
             z = head(norm(hs[l][0, sl]))
             top1 = z.argmax(-1)
             match[l - 1] = top1 == target
             if l == mid:
                 mid_top1 = top1
+            if l in lens_layers:
+                lens_top1[l] = top1.cpu()
         match[L - 1] = final_top1 == target
 
         # earliest l such that match[l:] is all True
@@ -71,9 +78,16 @@ def main():
             entropy=-(final_lp.exp() * final_lp).sum(-1).cpu(),
             mid_disagree=(mid_top1 != final_top1).cpu(),
             topk_ids=topi.cpu(), topk_logprobs=topv.cpu(),
+            lens_layers=lens_layers, lens_top1=torch.stack([lens_top1[l] for l in lens_layers]),
         ))
+        if a.export_dir:
+            write_prompt(a.export_dir, tr, results[-1], tok)
+            if (k + 1) % 10 == 0:
+                write_index(a.export_dir)
         if (k + 1) % 20 == 0:
             print(f"{k + 1}/{len(traces)}", flush=True)
+    if a.export_dir:
+        write_index(a.export_dir)
     torch.save(results, a.out)
     print("wrote", a.out)
 

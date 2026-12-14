@@ -190,15 +190,31 @@ def fig_inst_depth(d, L, outdir, min_n):
 def fig_removal(rm, outdir, bins):
     fig, ax = plt.subplots(1, 2, figsize=(W_FULL, 2.1), gridspec_kw=dict(width_ratios=[1.25, 1]))
     rm = rm.assign(bin=np.minimum((rm.depth * bins).astype(int), bins - 1))
-    stats = [wilson(int(g.broke.sum()), len(g)) + (len(g),) for _, g in rm.groupby("bin")]
     idx = sorted(rm.bin.unique())
-    p = np.array([s[0] for s in stats]) * 100
-    lo = np.array([s[1] for s in stats]) * 100
-    hi = np.array([s[2] for s in stats]) * 100
-    ax[0].bar(idx, p, width=0.62, color=BLUE, linewidth=0)
-    ax[0].errorbar(idx, p, yerr=[p - lo, hi - p], fmt="none", ecolor=INK, elinewidth=0.7, capsize=2)
-    ax[0].axhline(rm.broke.mean() * 100, color=MUTED, linewidth=0.7, linestyle=(0, (3, 2)))
-    ax[0].text(idx[-1] + 0.45, rm.broke.mean() * 100, "all", color=MUTED, fontsize=6.5, va="bottom", ha="right")
+    grp = dict(list(rm.groupby("bin")))
+    ctrl = "broke_control" in rm.columns
+    w = 0.34 if ctrl else 0.62
+
+    def bars(col, xoff, color, label):
+        st = [wilson(int(grp[i][col].sum()), len(grp[i])) for i in idx]
+        p = np.array([t[0] for t in st]) * 100
+        lo = np.array([t[1] for t in st]) * 100
+        hi = np.array([t[2] for t in st]) * 100
+        x = np.array(idx) + xoff
+        ax[0].bar(x, p, width=w, color=color, linewidth=0, label=label)
+        ax[0].errorbar(x, p, yerr=[p - lo, hi - p], fmt="none", ecolor=INK, elinewidth=0.7, capsize=1.8)
+
+    if ctrl:
+        bars("broke", -0.18, BLUE, "Token removed")
+        bars("broke_control", 0.18, "#b5b5b5", "Control (original token)")
+        ax[0].legend(loc="lower right", bbox_to_anchor=(1.0, 1.0), ncol=2, handlelength=1.0,
+                     borderaxespad=0.1, columnspacing=1.0)
+    else:
+        bars("broke", 0.0, BLUE, None)
+        ax[0].axhline(rm.broke.mean() * 100, color=MUTED, linewidth=0.7, linestyle=(0, (3, 2)))
+        ax[0].text(idx[-1] + 0.45, rm.broke.mean() * 100, "all", color=MUTED, fontsize=6.5,
+                   va="bottom", ha="right")
+    stats = [(None, None, None, len(grp[i])) for i in idx]
     edges = np.linspace(0, 1, bins + 1)
     ax[0].set_xticks(idx, [f"{edges[i]:.1f}–{edges[i + 1]:.1f}\nn={s[3]}" for i, s in zip(idx, stats)])
     ax[0].set(xlabel="Commitment depth (layer / L)", ylabel="Answers broken (%)")
@@ -245,7 +261,8 @@ def token_strings(tok, ids):
 
 
 def fig_tokens(df, meta, tok, outdir, example_id, max_tokens, inst_q):
-    cand = df[df.correct].groupby("id").agg(n=("pos", "size"), late=("depth", lambda x: (x > 0.75).mean()))
+    pool = df[df.correct] if df.correct.any() else df      # fall back if no answer was correct
+    cand = pool.groupby("id").agg(n=("pos", "size"), late=("depth", lambda x: (x > 0.75).mean()))
     if example_id is None:
         ok = cand[(cand.n >= 40) & (cand.n <= max_tokens)]
         example_id = (ok if len(ok) else cand).late.idxmax()
@@ -385,13 +402,16 @@ TEX_LABEL = {
     "H2 AUC instructiveness -> broken": r"H2: AUC, instructiveness $\to$ broken",
     "H2 AUC gain, depth over confidence": r"H2: AUC gain, depth over confidence",
     "H2 break rate, earliest - latest bin": r"H2: break rate, earliest $-$ latest depth bin",
+    "H2 excess break rate over control, all": r"H2: break rate $-$ control, all positions",
+    "H2 excess break rate over control, earliest bin": r"H2: break rate $-$ control, earliest bin",
+    "H2 excess break rate over control, latest bin": r"H2: break rate $-$ control, latest bin",
 }
 
 
 # ---------------------------------------------------------------- main
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--tokenizer", default="Qwen/Qwen2.5-7B-Instruct")
+    ap.add_argument("--tokenizer", default="deepseek-ai/DeepSeek-R1-Distill-Qwen-7B")
     ap.add_argument("--commitment", default="runs/commitment.pt")
     ap.add_argument("--instructiveness", default="runs/instructiveness.pt")
     ap.add_argument("--removal", default="runs/removal.jsonl")
@@ -446,6 +466,15 @@ def main():
         if len(lo_b) and len(hi_b):
             S["H2 break rate, earliest - latest bin"] = cluster_boot(
                 rm, lambda x: x.broke[x.depth < 1 / a.bins].mean() - x.broke[x.depth >= 1 - 1 / a.bins].mean(), B)
+        if "broke_control" in rm.columns:
+            ex = lambda x: x.broke.mean() - x.broke_control.mean()
+            S["H2 excess break rate over control, all"] = cluster_boot(rm, ex, B)
+            if len(lo_b):
+                S["H2 excess break rate over control, earliest bin"] = cluster_boot(
+                    rm, lambda x: ex(x[x.depth < 1 / a.bins]), B)
+            if len(hi_b):
+                S["H2 excess break rate over control, latest bin"] = cluster_boot(
+                    rm, lambda x: ex(x[x.depth >= 1 - 1 / a.bins]), B)
 
     # table
     lines = ["% requires \\usepackage{booktabs}", "\\begin{tabular}{@{}lr@{}}", "\\toprule",
@@ -475,8 +504,11 @@ Spearman {g('H1 Spearman(depth, inst)')}; partial, controlling for confidence
 {g('H1 partial, controlling confidence')}. CIs resample whole traces.
 
 **Figure 3.** Removing a single token. (a) Fraction of originally correct answers that become
-wrong when the emitted token is banned and the teacher continues greedily, by commitment depth
-(error bars: Wilson 95% CI; dashed: all positions). (b) ROC for predicting a broken answer.
+wrong when the emitted token is banned and the teacher continues, by commitment depth; grey bars
+are the control, continuing from the same prefix with the original token under the same sampling
+(error bars: Wilson 95% CI). Excess over control, earliest bin
+{g('H2 excess break rate over control, earliest bin')}; latest bin
+{g('H2 excess break rate over control, latest bin')}. (b) ROC for predicting a broken answer.
 AUC, early commitment {g('H2 AUC early commitment -> broken')}; teacher confidence
 {g('H2 AUC confidence -> broken')}; instructiveness {g('H2 AUC instructiveness -> broken')}.
 

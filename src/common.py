@@ -5,7 +5,15 @@ import re
 import torch
 from datasets import load_dataset
 
-PROMPT_SUFFIX = "\nSolve the problem step by step. End with the line: The answer is <number>."
+PROMPT_SUFFIX = {
+    "instruct": "\nSolve the problem step by step. End with the line: The answer is <number>.",
+    # DeepSeek's recommended prompt for R1-Distill models (no system prompt)
+    "r1": "\nPlease reason step by step, and put your final answer within \\boxed{}.",
+}
+
+
+def prompt_style(name):
+    return "r1" if "r1" in name.lower() else "instruct"
 
 
 def load_gsm8k(split, n, offset=0):
@@ -23,22 +31,45 @@ def gold_answer(answer_field):
     return answer_field.split("####")[-1].strip().replace(",", "")
 
 
-def reference_solution(answer_field):
-    """GSM8K reference reasoning rewritten to end in our answer format."""
+def reference_solution(answer_field, style="instruct"):
+    """GSM8K reference reasoning rewritten to end in the teacher's answer format."""
     body = answer_field.split("####")[0]
     body = re.sub(r"<<[^>]*>>", "", body).strip()
-    return f"{body}\nThe answer is {gold_answer(answer_field)}."
+    g = gold_answer(answer_field)
+    if style == "r1":
+        return f"{body}\n</think>\n\nThe answer is \\boxed{{{g}}}."
+    return f"{body}\nThe answer is {g}."
 
 
-def build_prompt(tok, question):
-    msgs = [{"role": "user", "content": question + PROMPT_SUFFIX}]
+def build_prompt(tok, question, style=None):
+    style = style or prompt_style(tok.name_or_path)
+    msgs = [{"role": "user", "content": question + PROMPT_SUFFIX[style]}]
     return tok.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True)
 
 
 _NUM = r"-?\$?\s?[\d,]*\.?\d+"
 
 
+def _last_boxed(text):
+    i = text.rfind("\\boxed{")
+    if i < 0:
+        return None
+    j, depth = i + 7, 1
+    while j < len(text) and depth:
+        depth += {"{": 1, "}": -1}.get(text[j], 0)
+        j += 1
+    return text[i + 7:j - 1] if depth == 0 else None
+
+
 def extract_pred(text):
+    b = _last_boxed(text)
+    if b is not None:
+        b = b.replace("\\!", "").replace("\\,", "").replace("\\$", "")
+        m = re.findall(_NUM, b)
+        if m:
+            return m[-1].replace("$", "").replace(",", "").replace(" ", "").rstrip(".")
+    if "</think>" in text:               # answer section only
+        text = text.split("</think>")[-1]
     m = re.findall(r"answer is[:\s]*(" + _NUM + ")", text, flags=re.I)
     if not m:
         m = re.findall(_NUM, text)
