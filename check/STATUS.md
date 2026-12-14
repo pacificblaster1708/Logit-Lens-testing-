@@ -1,12 +1,12 @@
 # check
 
-Last update: 2026-12-14 12:37:16 UTC
+Last update: 2026-12-14 12:39:16 UTC
 
 | Stage | Progress |
 |---|---|
-| Prompts generated (step 1) | running |
-| Per-prompt reports (step 2) | 0 |
-| Instructiveness (step 3) | - |
+| Prompts generated (step 1) | 20 |
+| Per-prompt reports (step 2) | 20 |
+| Instructiveness (step 3) | done |
 | Removal tests (step 4) | - |
 | Figures (step 6) | - |
 
