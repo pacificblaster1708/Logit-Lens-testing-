@@ -1,0 +1,9 @@
+% requires \usepackage{booktabs,tabularx}
+\begin{tabularx}{\textwidth}{@{}X c c c c@{}}
+\toprule
+Context before the removed token & Removed $\to$ used & Depth & Answer (orig.\,/\,new) & Broken \\
+\midrule
+\ldots{}before, sold half, so she's left with half of that. So, the remaining is \textbackslash{}( \textbackslash{}frac\{1\}\{2\} & \texttt{\textbackslash{}} $\to$ \texttt{(\textbackslash{}} & 1.00 & 18\,/\,18 & no \\
+\ldots{}eggs taken out of the total. Then, she bakes muffins every day with four eggs. So, that's & \texttt{another} $\to$ \texttt{four} & 1.00 & 18\,/\,18 & no \\
+\bottomrule
+\end{tabularx}
